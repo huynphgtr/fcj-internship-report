@@ -78,6 +78,7 @@ During my internship, I participated in five events. Each one was a memorable ex
 &emsp;**Description:** 
 
 &emsp;**Key highlight:**
+
 ---
 
 ### [Event 5](4.5-Event5/)  
@@ -93,6 +94,7 @@ During my internship, I participated in five events. Each one was a memorable ex
 &emsp;**Description:** 
 
 &emsp;**Key highlight:**
+
 ---
 
 ### [Event 6](4.6-Event6/)  
