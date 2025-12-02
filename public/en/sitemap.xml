@@ -2,6 +2,12 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>http://localhost:1313/repo-name/3-blogstranslated/3.1-blog1/</loc>
+  </url><url>
+    <loc>http://localhost:1313/repo-name/3-blogstranslated/3.2-blog2/</loc>
+  </url><url>
+    <loc>http://localhost:1313/repo-name/3-blogstranslated/3.3-blog3/</loc>
+  </url><url>
     <loc>http://localhost:1313/repo-name/5-workshop/5.3-s3-vpc/5.3.1-create-gwe/</loc>
     <xhtml:link
                 rel="alternate"

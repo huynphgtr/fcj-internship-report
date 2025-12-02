@@ -25,7 +25,6 @@ chapter: false
 
 <img src="/images/aws_profile.jpg" alt="Ảnh hồ sơ" width="50%">
 
-
 ### Nội dung báo cáo
 
 1.  [Worklog](1-Worklog/)
