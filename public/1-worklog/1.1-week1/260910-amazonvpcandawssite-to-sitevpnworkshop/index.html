@@ -1,0 +1,2602 @@
+<!DOCTYPE html>
+<html lang="en" class="js csstransforms3d">
+  <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="generator" content="Hugo 0.150.0">
+    <meta
+  name="description"
+  content=""
+/>
+<meta name="author" content="thienlh@thienlu.com" />
+
+    <link rel="icon" href="../../../images/favicon.png" type="image/png">
+
+    <title>Amazon VPC and AWS Site-to-Site VPN Workshop :: Internship Report</title>
+
+    
+    <link href="../../../css/nucleus.css?1764646192" rel="stylesheet">
+    <link href="../../../css/fontawesome-all.min.css?1764646192" rel="stylesheet">
+    <link href="../../../css/hybrid.css?1764646192" rel="stylesheet">
+    <link href="../../../css/featherlight.min.css?1764646192" rel="stylesheet">
+    <link href="../../../css/perfect-scrollbar.min.css?1764646192" rel="stylesheet">
+    <link href="../../../css/auto-complete.css?1764646192" rel="stylesheet">
+    <link href="../../../css/atom-one-dark-reasonable.css?1764646192" rel="stylesheet">
+    <link href="../../../css/theme.css?1764646192" rel="stylesheet">
+    <link href="../../../css/hugo-theme.css?1764646192" rel="stylesheet">
+    
+    <link href="../../../css/theme-workshop.css?1764646192" rel="stylesheet">
+    
+    
+
+    <script src="../../../js/jquery-3.3.1.min.js?1764646192"></script>
+
+    <style>
+      :root #header + #content > #left > #rlblock_left{
+          display:none !important;
+      }
+      
+    </style>
+    
+
+  </head>
+  <body class="" data-url="../../../1-worklog/1.1-week1/260910-amazonvpcandawssite-to-sitevpnworkshop/">
+    <nav
+  id="sidebar"
+  class="showVisitedLinks"
+>
+   
+  <div id="header-wrapper">
+    <div id="header"><a id="logo" href="../../../">
+  <svg
+    id="Layer_1"
+    data-name="Layer 1"
+    xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 0 60 30"
+    width="30%"
+  >
+    <defs>
+      <style>
+        .cls-1 {
+          fill: #fff;
+        }
+        .cls-2 {
+          fill: #f90;
+          fill-rule: evenodd;
+        }
+      </style>
+    </defs>
+    <title>AWS-Logo_White-Color</title>
+    <path
+      class="cls-1"
+      d="M14.09,10.85a4.7,4.7,0,0,0,.19,1.48,7.73,7.73,0,0,0,.54,1.19.77.77,0,0,1,.12.38.64.64,0,0,1-.32.49l-1,.7a.83.83,0,0,1-.44.15.69.69,0,0,1-.49-.23,3.8,3.8,0,0,1-.6-.77q-.25-.42-.51-1a6.14,6.14,0,0,1-4.89,2.3,4.54,4.54,0,0,1-3.32-1.19,4.27,4.27,0,0,1-1.22-3.2A4.28,4.28,0,0,1,3.61,7.75,6.06,6.06,0,0,1,7.69,6.46a12.47,12.47,0,0,1,1.76.13q.92.13,1.91.36V5.73a3.65,3.65,0,0,0-.79-2.66A3.81,3.81,0,0,0,7.86,2.3a7.71,7.71,0,0,0-1.79.22,12.78,12.78,0,0,0-1.79.57,4.55,4.55,0,0,1-.58.22l-.26,0q-.35,0-.35-.52V2a1.09,1.09,0,0,1,.12-.58,1.2,1.2,0,0,1,.47-.35A10.88,10.88,0,0,1,5.77.32,10.19,10.19,0,0,1,8.36,0a6,6,0,0,1,4.35,1.35,5.49,5.49,0,0,1,1.38,4.09ZM7.34,13.38a5.36,5.36,0,0,0,1.72-.31A3.63,3.63,0,0,0,10.63,12,2.62,2.62,0,0,0,11.19,11a5.63,5.63,0,0,0,.16-1.44v-.7a14.35,14.35,0,0,0-1.53-.28,12.37,12.37,0,0,0-1.56-.1,3.84,3.84,0,0,0-2.47.67A2.34,2.34,0,0,0,5,11a2.35,2.35,0,0,0,.61,1.76A2.4,2.4,0,0,0,7.34,13.38Zm13.35,1.8a1,1,0,0,1-.64-.16,1.3,1.3,0,0,1-.35-.65L15.81,1.51a3,3,0,0,1-.15-.67.36.36,0,0,1,.41-.41H17.7a1,1,0,0,1,.65.16,1.4,1.4,0,0,1,.33.65l2.79,11,2.59-11A1.17,1.17,0,0,1,24.39.6a1.1,1.1,0,0,1,.67-.16H26.4a1.1,1.1,0,0,1,.67.16,1.17,1.17,0,0,1,.32.65L30,12.39,32.88,1.25A1.39,1.39,0,0,1,33.22.6a1,1,0,0,1,.65-.16h1.54a.36.36,0,0,1,.41.41,1.36,1.36,0,0,1,0,.26,3.64,3.64,0,0,1-.12.41l-4,12.86a1.3,1.3,0,0,1-.35.65,1,1,0,0,1-.64.16H29.25a1,1,0,0,1-.67-.17,1.26,1.26,0,0,1-.32-.67L25.67,3.64,23.11,14.34a1.26,1.26,0,0,1-.32.67,1,1,0,0,1-.67.17Zm21.36.44a11.28,11.28,0,0,1-2.56-.29,7.44,7.44,0,0,1-1.92-.67,1,1,0,0,1-.61-.93v-.84q0-.52.38-.52a.9.9,0,0,1,.31.06l.42.17a8.77,8.77,0,0,0,1.83.58,9.78,9.78,0,0,0,2,.2,4.48,4.48,0,0,0,2.43-.55,1.76,1.76,0,0,0,.86-1.57,1.61,1.61,0,0,0-.45-1.16A4.29,4.29,0,0,0,43,9.22l-2.41-.76A5.15,5.15,0,0,1,38,6.78a3.94,3.94,0,0,1-.83-2.41,3.7,3.7,0,0,1,.45-1.85,4.47,4.47,0,0,1,1.19-1.37A5.27,5.27,0,0,1,40.51.29,7.4,7.4,0,0,1,42.6,0a8.87,8.87,0,0,1,1.12.07q.57.07,1.08.19t.95.26a4.27,4.27,0,0,1,.7.29,1.59,1.59,0,0,1,.49.41.94.94,0,0,1,.15.55v.79q0,.52-.38.52a1.76,1.76,0,0,1-.64-.2,7.74,7.74,0,0,0-3.2-.64,4.37,4.37,0,0,0-2.21.47,1.6,1.6,0,0,0-.79,1.48,1.58,1.58,0,0,0,.49,1.18,4.94,4.94,0,0,0,1.83.92L44.55,7a5.08,5.08,0,0,1,2.57,1.6A3.76,3.76,0,0,1,47.9,11a4.21,4.21,0,0,1-.44,1.93,4.4,4.4,0,0,1-1.21,1.47,5.43,5.43,0,0,1-1.85.93A8.25,8.25,0,0,1,42.05,15.62Z"
+    ></path>
+    <path
+      class="cls-2"
+      d="M45.19,23.81C39.72,27.85,31.78,30,25,30A36.64,36.64,0,0,1,.22,20.57c-.51-.46-.06-1.09.56-.74A49.78,49.78,0,0,0,25.53,26.4,49.23,49.23,0,0,0,44.4,22.53C45.32,22.14,46.1,23.14,45.19,23.81Z"
+    ></path>
+    <path
+      class="cls-2"
+      d="M47.47,21.21c-.7-.9-4.63-.42-6.39-.21-.53.06-.62-.4-.14-.74,3.13-2.2,8.27-1.57,8.86-.83s-.16,5.89-3.09,8.35c-.45.38-.88.18-.68-.32C46.69,25.8,48.17,22.11,47.47,21.21Z"
+    ></path>
+  </svg>
+</a>
+</div>
+     <div class="searchbox">
+    <label for="search-by"><i class="fas fa-search"></i></label>
+    <input data-search-input id="search-by" type="search" placeholder="Search...">
+    <span data-search-clear=""><i class="fas fa-times"></i></span>
+</div>
+
+<script type="text/javascript" src="../../../js/lunr.min.js?1764646192"></script>
+<script type="text/javascript" src="../../../js/auto-complete.js?1764646192"></script>
+<script type="text/javascript">
+    
+        var baseurl = "\/\/localhost:1313\/";
+    
+</script>
+<script type="text/javascript" src="../../../js/search.js?1764646192"></script>
+ 
+  </div>
+
+  <div class="highlightable">
+    <ul class="topics">
+               
+<li
+  data-nav-id="/1-worklog/"
+  title="Worklog"
+  class="dd-item 
+        parent
+        
+        
+        "
+>
+  <a href="../../../1-worklog/">
+     <b> 1. </b> Worklog 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+  <ul>
+          
+            
+<li
+  data-nav-id="/1-worklog/1.1-week1/"
+  title="Week 1 Worklog"
+  class="dd-item 
+        parent
+        
+        
+        "
+>
+  <a href="../../../1-worklog/1.1-week1/">
+     <b> 1.1. </b> Week 1 Worklog 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+  <ul>
+          
+            
+<li
+  data-nav-id="/1-worklog/1.1-week1/250908-createawsaccount/"
+  title="Create AWS Account"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../1-worklog/1.1-week1/250908-createawsaccount/">
+     <b> 1.1.1 </b> Create AWS Account 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/1-worklog/1.1-week1/250909-costmanagement/"
+  title="Cost Management with AWS Budgets"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../1-worklog/1.1-week1/250909-costmanagement/">
+     <b> 1.1.2 </b> Cost Management with AWS Budgets 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/1-worklog/1.1-week1/260910-accessmanagementwithiam/"
+  title="Access Management with IAM"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../1-worklog/1.1-week1/260910-accessmanagementwithiam/">
+     <b> 1.1.3 </b> Access Management with IAM 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/1-worklog/1.1-week1/260910-amazonvpcandawssite-to-sitevpnworkshop/"
+  title="Amazon VPC and AWS Site-to-Site VPN Workshop"
+  class="dd-item 
+        
+        active
+        
+        "
+>
+  <a href="../../../1-worklog/1.1-week1/260910-amazonvpcandawssite-to-sitevpnworkshop/">
+     <b> 1.1.4 </b> Amazon VPC and AWS Site-to-Site VPN Workshop 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/1-worklog/1.1-week1/260910-awssupport/"
+  title="Request Support with AWS Support"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../1-worklog/1.1-week1/260910-awssupport/">
+     <b> 1.1.5 </b> Request Support with AWS Support 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/1-worklog/1.1-week1/260910-installhugo/"
+  title="Install Hugo"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../1-worklog/1.1-week1/260910-installhugo/">
+     <b> 1.1.6 </b> Install Hugo 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+     
+  </ul>
+  
+</li>
+    
+            
+<li
+  data-nav-id="/1-worklog/1.2-week2/"
+  title="Week 2 Worklog"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../1-worklog/1.2-week2/">
+     <b> 1.2. </b> Week 2 Worklog 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+  <ul>
+          
+            
+<li
+  data-nav-id="/1-worklog/1.2-week2/250915-gettingstartedanddeployingapplicationsonec2/"
+  title="Getting Started and Deploying Applications on EC2"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../1-worklog/1.2-week2/250915-gettingstartedanddeployingapplicationsonec2/">
+     <b> 1.2.1 </b> Getting Started and Deploying Applications on EC2 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/1-worklog/1.2-week2/250916-grantapplicationpermissionstoaccessawsservicesthroughiam/"
+  title="Grant application permissions to access AWS services through IAM Role"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../1-worklog/1.2-week2/250916-grantapplicationpermissionstoaccessawsservicesthroughiam/">
+     <b> 1.2.2 </b> Grant application permissions to access AWS services through IAM Role 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/1-worklog/1.2-week2/250916-hostingstaticwebwiths3/"
+  title="Hosting static website with Amazon S3 "
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../1-worklog/1.2-week2/250916-hostingstaticwebwiths3/">
+     <b> 1.2.3 </b> Hosting static website with Amazon S3  
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/1-worklog/1.2-week2/250916-usethecloudideinthebrowserwithawscloud9/"
+  title="Use the cloud IDE in the browser with AWS Cloud"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../1-worklog/1.2-week2/250916-usethecloudideinthebrowserwithawscloud9/">
+     <b> 1.2.4 </b> Use the cloud IDE in the browser with AWS Cloud 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/1-worklog/1.2-week2/250917-createdatabaseonrds/"
+  title="Create Database on Amazon RDS"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../1-worklog/1.2-week2/250917-createdatabaseonrds/">
+     <b> 1.2.5 </b> Create Database on Amazon RDS 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+     
+  </ul>
+  
+</li>
+    
+            
+<li
+  data-nav-id="/1-worklog/1.3-week3/"
+  title="Week 3 Worklog"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../1-worklog/1.3-week3/">
+     <b> 1.3. </b> Week 3 Worklog 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/1-worklog/1.4-week4/"
+  title="Week 4 Worklog"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../1-worklog/1.4-week4/">
+     <b> 1.4. </b> Week 4 Worklog 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/1-worklog/1.5-week5/"
+  title="Week 5 Worklog"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../1-worklog/1.5-week5/">
+     <b> 1.5. </b> Week 5 Worklog 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/1-worklog/1.6-week6/"
+  title="Week 6 Worklog"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../1-worklog/1.6-week6/">
+     <b> 1.6. </b> Week 6 Worklog 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/1-worklog/1.7-week7/"
+  title="Week 7 Worklog"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../1-worklog/1.7-week7/">
+     <b> 1.7. </b> Week 7 Worklog 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/1-worklog/1.8-week8/"
+  title="Week 8 Worklog"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../1-worklog/1.8-week8/">
+     <b> 1.8. </b> Week 8 Worklog 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/1-worklog/1.9-week9/"
+  title="Week 9 Worklog"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../1-worklog/1.9-week9/">
+     <b> 1.9. </b> Week 9 Worklog 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/1-worklog/1.10-week10/"
+  title="Week 10 Worklog"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../1-worklog/1.10-week10/">
+     <b> 1.10. </b> Week 10 Worklog 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/1-worklog/1.11-week11/"
+  title="Week 11 Worklog"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../1-worklog/1.11-week11/">
+     <b> 1.11. </b> Week 11 Worklog 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/1-worklog/1.12-week12/"
+  title="Week 12 Worklog"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../1-worklog/1.12-week12/">
+     <b> 1.12. </b> Week 12 Worklog 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+     
+  </ul>
+  
+</li>
+           
+<li
+  data-nav-id="/2-proposal/"
+  title="Proposal"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../2-proposal/">
+     <b> 2. </b> Proposal 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+           
+<li
+  data-nav-id="/3-blogstranslated/"
+  title="Translated Blogs"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../3-blogstranslated/">
+     <b> 3. </b> Translated Blogs 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+  <ul>
+          
+            
+<li
+  data-nav-id="/3-blogstranslated/3.1-blog1/"
+  title="Blog 1"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../3-blogstranslated/3.1-blog1/">
+     <b> 3.1. </b> Blog 1 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/3-blogstranslated/3.2-blog2/"
+  title="Blog 2"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../3-blogstranslated/3.2-blog2/">
+     <b> 3.2. </b> Blog 2 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/3-blogstranslated/3.3-blog3/"
+  title="Blog 3"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../3-blogstranslated/3.3-blog3/">
+     <b> 3.3. </b> Blog 3 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/3-blogstranslated/3.4-blog4/"
+  title="Blog 4"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../3-blogstranslated/3.4-blog4/">
+     <b> 3.4. </b> Blog 4 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/3-blogstranslated/3.5-blog5/"
+  title="Blog 5"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../3-blogstranslated/3.5-blog5/">
+     <b> 3.5. </b> Blog 5 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/3-blogstranslated/3.6-blog6/"
+  title="Blog 6"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../3-blogstranslated/3.6-blog6/">
+     <b> 3.6. </b> Blog 6 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+     
+  </ul>
+  
+</li>
+           
+<li
+  data-nav-id="/4-eventparticipated/"
+  title="Events Participated"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../4-eventparticipated/">
+     <b> 4. </b> Events Participated 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+  <ul>
+          
+            
+<li
+  data-nav-id="/4-eventparticipated/4.1-event1/"
+  title="Event 1"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../4-eventparticipated/4.1-event1/">
+     <b> 4.1. </b> Event 1 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/4-eventparticipated/4.2-event2/"
+  title="Event 2"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../4-eventparticipated/4.2-event2/">
+     <b> 4.2. </b> Event 2 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+     
+  </ul>
+  
+</li>
+           
+<li
+  data-nav-id="/5-workshop/"
+  title="Workshop"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../5-workshop/">
+     <b> 5. </b> Workshop 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+  <ul>
+          
+            
+<li
+  data-nav-id="/5-workshop/5.1-workshop-overview/"
+  title="Introduction"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../5-workshop/5.1-workshop-overview/">
+     <b> 5.1. </b> Introduction 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/5-workshop/5.2-prerequiste/"
+  title="Prerequiste"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../5-workshop/5.2-prerequiste/">
+     <b> 5.2. </b> Prerequiste 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/5-workshop/5.3-s3-vpc/"
+  title="Access S3 from VPC"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../5-workshop/5.3-s3-vpc/">
+     <b> 5.3. </b> Access S3 from VPC 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+  <ul>
+          
+            
+<li
+  data-nav-id="/5-workshop/5.3-s3-vpc/5.3.1-create-gwe/"
+  title="Create a gateway endpoint"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../5-workshop/5.3-s3-vpc/5.3.1-create-gwe/">
+     <b> 5.3.1 </b> Create a gateway endpoint 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/5-workshop/5.3-s3-vpc/5.3.2-test-gwe/"
+  title="Test the Gateway Endpoint"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../5-workshop/5.3-s3-vpc/5.3.2-test-gwe/">
+     <b> 5.3.2 </b> Test the Gateway Endpoint 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+     
+  </ul>
+  
+</li>
+    
+            
+<li
+  data-nav-id="/5-workshop/5.4-s3-onprem/"
+  title="Access S3 from on-premises"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../5-workshop/5.4-s3-onprem/">
+     <b> 5.4. </b> Access S3 from on-premises 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+  <ul>
+          
+            
+<li
+  data-nav-id="/5-workshop/5.4-s3-onprem/5.4.1-prepare/"
+  title="Prepare the environment"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../5-workshop/5.4-s3-onprem/5.4.1-prepare/">
+     <b> 5.4.1 </b> Prepare the environment 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/5-workshop/5.4-s3-onprem/5.4.2-create-interface-enpoint/"
+  title="Create an S3 Interface endpoint"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../5-workshop/5.4-s3-onprem/5.4.2-create-interface-enpoint/">
+     <b> 5.4.2 </b> Create an S3 Interface endpoint 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/5-workshop/5.4-s3-onprem/5.4.3-test-endpoint/"
+  title="Test the Interface Endpoint"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../5-workshop/5.4-s3-onprem/5.4.3-test-endpoint/">
+     <b> 5.4.3 </b> Test the Interface Endpoint 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/5-workshop/5.4-s3-onprem/5.4.4-dns-simulation/"
+  title="On-premises DNS Simulation"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../5-workshop/5.4-s3-onprem/5.4.4-dns-simulation/">
+     <b> 5.4.4 </b> On-premises DNS Simulation 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+     
+  </ul>
+  
+</li>
+    
+            
+<li
+  data-nav-id="/5-workshop/5.5-policy/"
+  title="VPC Endpoint Policies"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../5-workshop/5.5-policy/">
+     <b> 5.5. </b> VPC Endpoint Policies 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/5-workshop/5.6-cleanup/"
+  title="Clean up"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../5-workshop/5.6-cleanup/">
+     <b> 5.6. </b> Clean up 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+     
+  </ul>
+  
+</li>
+           
+<li
+  data-nav-id="/6-self-evaluation/"
+  title="Self-Assessment"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../6-self-evaluation/">
+     <b> 6. </b> Self-Assessment 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+           
+<li
+  data-nav-id="/7-feedback/"
+  title="Sharing and Feedback"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="../../../7-feedback/">
+     <b> 7. </b> Sharing and Feedback 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+    </ul>
+
+     
+    <section id="shortcuts">
+      <h3>
+        More
+      </h3>
+      <ul>
+        
+        <li>
+          <a class="padding" href="https://www.facebook.com/groups/awsstudygroupfcj/"
+            ><i class='fab fa-facebook'></i> AWS Study Group</a
+          >
+        </li>
+        
+      </ul>
+    </section>
+     
+    <section id="prefooter">
+      <hr />
+      <ul>
+        
+        <li>
+          <a class="padding">
+            <i class="fas fa-language fa-fw"></i>
+            <div class="select-style">
+              <select id="select-language" onchange="location = this.value;">
+                       
+                <option
+                  id="en"
+                  value="//localhost:1313/1-worklog/1.1-week1/260910-amazonvpcandawssite-to-sitevpnworkshop/"
+                  selected
+                >
+                  English
+                </option>
+                     
+              </select>
+              <svg
+                version="1.1"
+                id="Capa_1"
+                xmlns="http://www.w3.org/2000/svg"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+                x="0px"
+                y="0px"
+                width="255px"
+                height="255px"
+                viewBox="0 0 255 255"
+                style="enable-background: new 0 0 255 255"
+                xml:space="preserve"
+              >
+                <g>
+                  <g id="arrow-drop-down">
+                    <polygon points="0,63.75 127.5,191.25 255,63.75 		" />
+                  </g>
+                </g>
+              </svg>
+            </div>
+          </a>
+        </li>
+         
+        <li>
+          <a class="padding" href="#" data-clear-history-toggle=""
+            ><i class="fas fa-history fa-fw"></i> Clear History</a
+          >
+        </li>
+        
+      </ul>
+    </section>
+    
+    <section id="footer"><left>
+    
+    <b> Workshop</b> <br>
+    <img src="https://hitwebcounter.com/counter/counter.php?page=7920860&style=0038&nbdigits=9&type=page&initCount=0"
+        title="Migrate" Alt="web counter" border="0" /></a> <br>
+    <b> <a href="https://cloudjourney.awsstudygroup.com/">Cloud Journey</a></b> <br>
+    <img src="https://hitwebcounter.com/counter/counter.php?page=7830807&style=0038&nbdigits=9&type=page&initCount=0"
+        title="Total CLoud Journey" Alt="web counter" border="0" />
+
+</left>
+<left>
+    <br>
+    <br>
+    <b>Last Updated</b><br>
+    <i>
+        <span id="lastUpdated" style="color:orange;"></span>
+    </i>
+
+    <script>
+        
+        const today = new Date();
+        
+        const formattedDate = today.toLocaleDateString('en-GB');
+        
+        document.getElementById('lastUpdated').textContent = formattedDate;
+    </script>
+</left>
+<left>
+    <br>
+    <br>
+    <b> Team </b> <br>
+
+    <i> <a href="https://www.facebook.com/groups/660548818043427" style="color:orange">First Cloud Journey </a> <br>
+
+    </i>
+</left>
+
+<script async defer src="https://buttons.github.io/buttons.js"></script></section>
+  </div>
+</nav>
+
+
+
+
+        <section id="body">
+        <div id="overlay"></div>
+        <div class="padding highlightable">
+              
+              <div>
+                <div id="top-bar">
+                
+                
+                <div id="breadcrumbs" itemscope="" itemtype="http://data-vocabulary.org/Breadcrumb">
+                    <span id="sidebar-toggle-span">
+                        <a href="#" id="sidebar-toggle" data-sidebar-toggle="">
+                          <i class="fas fa-bars"></i>
+                        </a>
+                    </span>
+                  
+                  <span id="toc-menu"><i class="fas fa-list-alt"></i></span>
+                  
+                  <span class="links">
+                 
+                 
+                    
+          
+          
+            
+            
+          
+          
+            
+            
+          
+          
+            
+            
+          
+          
+            <a href='../../../'>Internship Report</a> > <a href='../../../1-worklog/'>Worklog</a> > <a href='../../../1-worklog/1.1-week1/'>Week 1 Worklog</a> > Amazon VPC and AWS Site-to-Site VPN Workshop
+          
+        
+          
+        
+          
+        
+          
+        
+                 
+                  </span>
+                </div>
+                
+                    <div class="progress">
+  <div class="wrapper"><nav id="TableOfContents">
+  <ul>
+    <li>
+      <ul>
+        <li><a href="#note">Note:</a></li>
+        <li><a href="#youtube-video">Youtube Video</a></li>
+        <li><a href="#amazon-virtual-private-cloud">AMAZON VIRTUAL PRIVATE CLOUD</a></li>
+        <li><a href="#peering--direct-connect--elastic-load-balancing">PEERING + DIRECT CONNECT + ELASTIC LOAD BALANCING</a></li>
+        <li><a href="#vpc-security-and-multi-vpc-features"><strong>VPC Security and Multi-VPC features</strong></a></li>
+      </ul>
+    </li>
+  </ul>
+
+  <ul>
+    <li>
+      <ul>
+        <li><a href="#overview-1">Overview</a></li>
+        <li><a href="#workshop-modules">Workshop Modules</a></li>
+      </ul>
+    </li>
+  </ul>
+
+  <ul>
+    <li>
+      <ul>
+        <li><a href="#introduction-to-amazon-vpc-1">Introduction to Amazon VPC</a></li>
+        <li><a href="#key-capabilities">Key Capabilities</a></li>
+        <li><a href="#vpc-architecture-fundamentals">VPC Architecture Fundamentals</a></li>
+        <li><a href="#vpc-evolution">VPC Evolution</a></li>
+      </ul>
+    </li>
+  </ul>
+
+  <ul>
+    <li>
+      <ul>
+        <li><a href="#understanding-vpc-security-controls">Understanding VPC Security Controls</a></li>
+        <li><a href="#security-groups">Security Groups</a></li>
+        <li><a href="#network-access-control-lists-nacls">Network Access Control Lists (NACLs)</a></li>
+      </ul>
+    </li>
+  </ul>
+
+  <ul>
+    <li>
+      <ul>
+        <li><a href="#create-vpc">Create VPC</a></li>
+        <li><a href="#create-subnets">Create subnets</a></li>
+        <li><a href="#create-internet-gateway">Create internet gateway</a></li>
+        <li><a href="#create-route-table">Create route table</a></li>
+        <li><a href="#create-security-group">Create security group</a></li>
+        <li><a href="#enable-vcp-flow-logs">Enable VCP Flow Logs</a></li>
+      </ul>
+    </li>
+  </ul>
+
+  <ul>
+    <li>
+      <ul>
+        <li><a href="#create-ec2-server">Create EC2 Server</a></li>
+        <li><a href="#test-connection">Test Connection</a></li>
+        <li><a href="#create-nat-gateway">Create NAT Gateway</a></li>
+        <li><a href="#using-reachability-analyzer">Using Reachability Analyzer</a></li>
+        <li><a href="#aws-systems-manager-session-manager"><strong>AWS Systems Manager Session Manager</strong></a></li>
+        <li><a href="#benefits-of-session-manager">Benefits of Session Manager</a></li>
+        <li><a href="#cloudwatch-monitoring-and-alerting">CloudWatch Monitoring and Alerting</a></li>
+      </ul>
+    </li>
+  </ul>
+
+  <ul>
+    <li><a href="#1-virtual-private-gateway-vpg-and-customer-gateway-cgw-setup">1. Virtual Private Gateway (VPG) and Customer Gateway (CGW) Setup</a></li>
+    <li><a href="#2-vpn-tunnel-establishment">2. VPN Tunnel Establishment</a></li>
+    <li><a href="#3-vpg-cgw-and-vpn-features">3. VPG, CGW, and VPN Features</a></li>
+    <li><a href="#4-lab-setup-and-configuration">4. Lab Setup and Configuration</a>
+      <ul>
+        <li><a href="#create-a-vpn-environment">Create a VPN environment</a></li>
+        <li><a href="#create-a-vpn-environment-1">Create a VPN environment</a></li>
+        <li><a href="#create-ec2-as-a-customer-gateway"><strong>Create EC2 as a Customer Gateway</strong></a></li>
+        <li><a href="#configure-vpn-connection">Configure VPN Connection</a></li>
+        <li><a href="#vpn-connection-using-strongswan-with-transit-gateway-optional">VPN Connection using Strongswan with Transit Gateway (Optional)</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav></div>
+</div>
+
+                
+              </div>
+            </div>
+            
+        <div id="head-tags">
+        
+        </div>
+        
+        <div id="body-inner">
+          
+            <h1>
+              
+              Amazon VPC and AWS Site-to-Site VPN Workshop
+            </h1>
+          
+
+        
+
+
+
+	<h3 id="note">Note:</h3>
+<ul>
+<li>Chưa test được connection</li>
+<li>Lỗi time out</li>
+</ul>
+<h3 id="youtube-video">Youtube Video</h3>
+<p><a href="https://www.youtube.com/watch?v=O9Ac_vGHquM&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=25">https://www.youtube.com/watch?v=O9Ac_vGHquM&amp;list=PLahN4TLWtox2a3vElknwzU_urND8hLn1i&amp;index=25</a></p>
+<h3 id="amazon-virtual-private-cloud">AMAZON VIRTUAL PRIVATE CLOUD</h3>
+<p><strong>1. Khái niệm chung về Subnet:</strong></p>
+<ul>
+<li><strong>Subnet</strong> (lớp mạng con) là một phần của không gian mạng CIDR của VPC.</li>
+<li><strong>Mỗi subnet sẽ nằm trong một Availability Zone (AZ) cụ thể</strong>.</li>
+<li>Không gian mạng của subnet phải là tập hợp con của không gian mạng CIDR của VPC ban đầu.</li>
+<li>Về bản chất, Public subnet và Private subnet <strong>là như nhau</strong>; sự khác biệt nằm ở <strong>cách chúng ta cấu hình</strong> chúng.</li>
+</ul>
+<p><strong>2. Public Subnet:</strong></p>
+<ul>
+<li><strong>Mục đích</strong>: Là subnet chứa các tài nguyên (máy chủ ảo) được phép <strong>truy cập ra ngoài Internet</strong>.</li>
+<li><strong>Điều kiện cấu hình để trở thành Public Subnet</strong>:
+<ul>
+<li><strong>Internet Gateway (IGW)</strong>: Cần tạo một Internet Gateway và gắn nó vào VPC của bạn. IGW là một thành phần do AWS quản lý, có khả năng mở rộng quy mô theo chiều ngang, cho phép các máy chủ trong VPC truy cập Internet mà không cần lo lắng về băng thông hay tính sẵn sàng.</li>
+<li><strong>Bảng định tuyến tùy chỉnh (Custom Route Table)</strong>:
+<ul>
+<li>Bạn phải tạo một Custom Route Table.</li>
+<li>Bảng định tuyến này phải chứa một định tuyến dẫn tất cả lưu lượng đi ra ngoài (Destination <code>0.0.0.0/0</code>) tới Internet Gateway đã tạo.</li>
+<li>Sau đó, bảng định tuyến này phải được <strong>gán vào Public subnet</strong>.</li>
+</ul>
+</li>
+<li><strong>Địa chỉ IP Public</strong>: Các máy chủ ảo trong Public subnet muốn truy cập Internet cần phải được gán một <strong>địa chỉ IP public</strong> (thường là Elastic IP Address – EIP), một địa chỉ public IPv4 tĩnh, không thay đổi khi khởi động lại máy chủ.</li>
+</ul>
+</li>
+<li><strong>Đặc điểm</strong>:
+<ul>
+<li>Tài nguyên trong Public subnet có thể nhận kết nối trực tiếp từ Internet nếu được cấu hình phù hợp (ví dụ: mở cổng trên tường lửa).</li>
+<li>Việc cấu hình Public subnet và Internet Gateway đơn giản hóa việc quản lý mạng so với môi trường truyền thống.</li>
+</ul>
+</li>
+</ul>
+<p><strong>3. Private Subnet:</strong></p>
+<ul>
+<li><strong>Mục đích</strong>: Là subnet chứa các tài nguyên mà <strong>không được phép truy cập trực tiếp từ Internet</strong>, nhưng vẫn có thể cần truy cập ra ngoài Internet một chiều (ví dụ: để tải bản vá, gọi API bên ngoài).</li>
+<li><strong>Điều kiện cấu hình để trở thành Private Subnet (và cho phép truy cập Internet một chiều):</strong>
+<ul>
+<li><strong>NAT Gateway (NGW)</strong>: Cần tạo một NAT Gateway.
+<ul>
+<li><strong>NAT Gateway phải nằm trong một Public subnet</strong>.</li>
+<li>NAT Gateway chỉ chấp nhận kết nối chiều ra và không chấp nhận kết nối chiều vào trực tiếp từ Internet.</li>
+</ul>
+</li>
+<li><strong>Bảng định tuyến tùy chỉnh (Custom Route Table)</strong>:
+<ul>
+<li>Bạn phải tạo một Custom Route Table riêng cho Private subnet.</li>
+<li>Bảng định tuyến này phải chứa một định tuyến dẫn tất cả lưu lượng đi ra ngoài (Destination <code>0.0.0.0/0</code>) thông qua <strong>NAT Gateway đã tạo</strong>.</li>
+<li>Sau đó, bảng định tuyến này phải được <strong>gán vào Private subnet</strong>.</li>
+</ul>
+</li>
+<li><strong>Yêu cầu khác</strong>: Để NGW hoạt động, vẫn cần có một <strong>Internet Gateway</strong> trong VPC, vì lưu lượng từ NGW sẽ đi qua IGW để ra ngoài Internet.</li>
+</ul>
+</li>
+<li><strong>Đặc điểm</strong>:
+<ul>
+<li>Máy chủ trong Private subnet không có địa chỉ IP public trực tiếp.</li>
+<li>Từ bên ngoài Internet, không thể kết nối trực tiếp vào các máy chủ trong Private subnet. Tuy nhiên, nếu một phiên làm việc (session) được khởi tạo từ bên trong Private subnet đi ra ngoài, dữ liệu từ bên ngoài có thể đi vào trong cùng một phiên đó.</li>
+<li>Thường được sử dụng cho các máy chủ backend, cơ sở dữ liệu hoặc các ứng dụng nội bộ cần bảo mật cao hơn.</li>
+</ul>
+</li>
+</ul>
+<p><strong>Tóm tắt sự khác biệt chính:</strong></p>
+<table>
+  <thead>
+      <tr>
+          <th>Tính năng</th>
+          <th>Public Subnet</th>
+          <th>Private Subnet</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td><strong>Truy cập Internet</strong></td>
+          <td>Có thể truy cập ra ngoài và nhận kết nối từ Internet trực tiếp</td>
+          <td>Chỉ truy cập ra ngoài Internet một chiều</td>
+      </tr>
+      <tr>
+          <td><strong>Cần IP Public</strong></td>
+          <td>Các tài nguyên bên trong cần IP Public (EIP)</td>
+          <td>Các tài nguyên bên trong chỉ có IP Private</td>
+      </tr>
+      <tr>
+          <td><strong>Cần Internet Gateway</strong></td>
+          <td>Bảng định tuyến trỏ trực tiếp tới IGW</td>
+          <td>Lưu lượng đi ra ngoài cần qua NAT Gateway, rồi mới tới IGW</td>
+      </tr>
+      <tr>
+          <td><strong>Cần NAT Gateway</strong></td>
+          <td>Không bắt buộc</td>
+          <td>Bắt buộc nếu muốn truy cập Internet một chiều</td>
+      </tr>
+      <tr>
+          <td><strong>Vị trí NAT Gateway</strong></td>
+          <td>Không liên quan trực tiếp đến public subnet, nhưng NGW phải nằm trong một public subnet.</td>
+          <td>Bản thân subnet là private, nhưng lưu lượng đi ra sẽ được định tuyến qua NAT Gateway nằm ở một public subnet khác.</td>
+      </tr>
+      <tr>
+          <td><strong>Mức độ bảo mật</strong></td>
+          <td>Thường dùng cho các máy chủ công khai (web server)</td>
+          <td>Thường dùng cho các máy chủ backend, cơ sở dữ liệu cần cô lập và bảo mật cao</td>
+      </tr>
+  </tbody>
+</table>
+<h3 id="peering--direct-connect--elastic-load-balancing">PEERING + DIRECT CONNECT + ELASTIC LOAD BALANCING</h3>
+<h3 id="vpc-security-and-multi-vpc-features"><strong>VPC Security and Multi-VPC features</strong></h3>
+<ol>
+<li><strong>Security Group (SG)</strong>:</li>
+</ol>
+<p>◦ Là một <strong>tường lửa ảo có khả năng lưu giữ trạng thái (stateful)</strong>, nghĩa là nếu truy cập vào được cho phép, thì chiều ra trong cùng phiên làm việc cũng tự động được phép mà không cần cấu hình riêng. Ví dụ, nếu bạn cho phép cổng 80 (HTTP) đi vào một web server, bạn không cần phải cấu hình chiều ra.</p>
+<p>◦ Kiểm soát lưu lượng truy cập đến và đi cho các tài nguyên AWS trong một VPC.</p>
+<p>◦ Có thể hạn chế theo giao thức, địa chỉ IP nguồn, cổng kết nối hoặc một Security Group khác.</p>
+<p>◦ Đặc biệt, <strong>chỉ cho phép tạo các quy tắc allow (cho phép)</strong>, không hỗ trợ quy tắc <code>deny</code> (từ chối).</p>
+<p>◦ Được áp dụng ở <strong>mức card mạng ảo (Elastic Network Interface - ENI)</strong>, không phải trực tiếp trên máy chủ ảo.</p>
+<p>◦ Mặc định, một Security Group mới sẽ <strong>chặn mọi truy cập đến (inbound) và cho phép mọi truy cập đi (outbound)</strong>.</p>
+<p>◦ Có thể cấu hình để chỉ cho phép các máy chủ trong một Security Group nhất định kết nối đến các tài nguyên khác (ví dụ: web server SG kết nối đến database SG), điều này hữu ích khi địa chỉ IP thay đổi (ví dụ do auto-scaling).</p>
+<ol start="2">
+<li><strong>Network Access Control List (NACL)</strong>:</li>
+</ol>
+<p>◦ Là một <strong>tường lửa không lưu giữ trạng thái (stateless)</strong>, nghĩa là bạn phải cấu hình các quy tắc cho cả chiều đến và chiều đi.</p>
+<p>◦ Cũng hạn chế theo giao thức, địa chỉ nguồn, cổng kết nối.</p>
+<p>◦ Được áp dụng ở <strong>mức subnet</strong>, do đó, thay đổi cấu hình NACL sẽ ảnh hưởng đến tất cả các tài nguyên (máy chủ ảo, cơ sở dữ liệu, v.v.) trong subnet đó. Điều này khác với Security Group chỉ ảnh hưởng đến tài nguyên được gán cụ thể.</p>
+<p>◦ Mặc định, một NACL mới sẽ <strong>cho phép mọi truy cập đến và đi</strong>.</p>
+<p>◦ Các quy tắc được đọc từ trên xuống dưới theo số thứ tự; quy tắc nào thỏa mãn trước sẽ được áp dụng. Nếu không có quy tắc nào khớp, truy cập sẽ bị từ chối (quy tắc từ chối cuối cùng - rule 1000 mặc định).</p>
+<ol start="3">
+<li><strong>VPC Flow Logs</strong>:</li>
+</ol>
+<p>◦ Là tính năng cho phép <strong>nắm bắt thông tin về lưu lượng mạng</strong> giữa các Elastic Network Interface (ENI) trong VPC.</p>
+<p>◦ Các log này có thể được xuất bản lên CloudWatch Logs và Amazon S3.</p>
+<p>◦ VPC Flow Logs chỉ ghi lại <strong>thông tin metadata của gói tin</strong> (như account ID, ENI ID, IP nguồn/đích, cổng nguồn/đích, protocol, số lượng packet, kích thước byte, thời gian, trạng thái accept/reject), <strong>không ghi lại nội dung của gói tin</strong>.</p>
+<p>◦ Hữu ích cho việc giám sát mạng, phát hiện các cuộc tấn công mạng hoặc hành vi bất thường trong hệ thống.</p>
+<ol start="4">
+<li><strong>VPC Peering</strong>:</li>
+</ol>
+<p>◦ Tính năng giúp <strong>kết nối trực tiếp hai hay nhiều VPC</strong> với nhau, cho phép các tài nguyên bên trong các VPC liên lạc bằng địa chỉ IP riêng mà không cần thông qua Internet.</p>
+<p>◦ Đây là một <strong>kết nối 1-1</strong> giữa hai VPC. Khi tạo kết nối peering, cần cấu hình thủ công bảng định tuyến (route table) cho từng subnet liên quan.</p>
+<p>◦ <strong>Không hỗ trợ định tuyến bắc cầu (transitive routing)</strong>: nếu VPC A kết nối peering với B, và B kết nối peering với C, thì A không thể liên lạc trực tiếp với C thông qua B. Cần phải tạo kết nối peering riêng giữa A và C.</p>
+<p>◦ <strong>Không thể thiết lập nếu hai VPC có không gian địa chỉ IP trùng lặp (overlap IP address Space)</strong>.</p>
+<p>◦ Có thể kết nối các VPC nằm trong các vùng (region) hoặc tài khoản (account) AWS khác nhau.</p>
+<p>◦ Trở nên rất phức tạp và khó quản lý khi có nhiều VPC (số lượng kết nối peering tăng theo cấp số nhân), ví dụ 30 VPC cần 435 kết nối.</p>
+<ol start="5">
+<li><strong>Transit Gateway (TGW)</strong>:</li>
+</ol>
+<p>◦ Là một giải pháp thay thế cho VPC Peering khi xử lý với <strong>số lượng lớn VPC hoặc kiến trúc mạng phức tạp</strong>.</p>
+<p>◦ Hoạt động như một <strong>Hub trung tâm</strong> để kết nối nhiều VPC, cũng như môi trường mạng tại chỗ (on-premises).</p>
+<p>◦ Giúp <strong>đơn giản hóa mô hình mạng (topology)</strong> và giảm sự phức tạp trong việc cấu hình bảng định tuyến.</p>
+<p>◦ Được sử dụng bởi các tổ chức lớn.</p>
+<p>◦ Sử dụng <strong>Transit Gateway Attachment</strong> để gắn vào các subnet của từng VPC cần kết nối. Mỗi Availability Zone (AZ) mà VPC có subnet cần kết nối sẽ cần một attachment.</p>
+<p>◦ Tương tự VPC Peering, sau khi tạo Transit Gateway và các attachment, cần cấu hình bảng định tuyến để định hướng lưu lượng truy cập qua Transit Gateway.</p>
+<h1 id="overview">Overview</h1>
+<h3 id="overview-1">Overview</h3>
+<p>This hands-on workshop guides you through the fundamentals of Amazon Virtual Private Cloud (Amazon VPC) and AWS Site-to-Site VPN connections. You’ll gain practical experience with core VPC concepts and features while building a complete networking environment from scratch.</p>
+<p><strong>Security Note</strong></p>
+<p>This workshop demonstrates secure connectivity between on-premises environments and AWS using industry-standard encryption protocols and AWS best practices for network security.</p>
+<h3 id="workshop-modules">Workshop Modules</h3>
+<ol>
+<li><a href="https://000003.awsstudygroup.com/1-introduce/">Introduction to Amazon VPC</a></li>
+<li><a href="https://000003.awsstudygroup.com/2-firewallinvpc/">Network Security with VPC Security Groups and Network ACLs</a></li>
+<li><a href="https://000003.awsstudygroup.com/3-prerequisite/">Environment Preparation</a></li>
+<li><a href="https://000003.awsstudygroup.com/4-createec2server/">Deploying Amazon EC2 Instances</a></li>
+<li><a href="https://000003.awsstudygroup.com/5-vpnsitetosite/">Configuring AWS Site-to-Site VPN</a></li>
+<li><a href="https://000003.awsstudygroup.com/6-cleanup/">Resource Cleanup and Best Practices</a></li>
+<li><a href="https://000003.awsstudygroup.com/7-infrastructureascode/">Infrastructure as Code Templates</a></li>
+</ol>
+<p><strong>Production-Ready Features</strong></p>
+<p>This workshop now includes production-grade implementations including multi-AZ NAT Gateways, VPC Flow Logs, CloudWatch monitoring, Systems Manager Session Manager, and Infrastructure as Code templates for automated deployment.</p>
+<p><strong>Pro Tip</strong></p>
+<p>Throughout this workshop, you’ll learn techniques for designing secure, scalable VPC architectures that can be applied to your own production environments.</p>
+<h1 id="introduction-to-amazon-vpc">Introduction to Amazon VPC</h1>
+<h3 id="introduction-to-amazon-vpc-1">Introduction to Amazon VPC</h3>
+<p><strong>What is Amazon VPC?</strong></p>
+<ul>
+<li>a service that lets you provision a logically isolated section of the AWS Cloud where you can launch AWS resources in a virtual network that you define.</li>
+<li>This virtual network closely resembles a traditional network that you’d operate in your own data center, with the benefits of using the scalable infrastructure of AWS.</li>
+</ul>
+<h3 id="key-capabilities">Key Capabilities</h3>
+<p>With Amazon VPC, you have complete control over your virtual networking environment, including:</p>
+<ul>
+<li>Selection of your own IP address range</li>
+<li>Creation of subnets</li>
+<li>Configuration of route tables and network gateways</li>
+<li>Implementation of both IPv4 and IPv6 for secure access to resources and applications</li>
+</ul>
+<h3 id="vpc-architecture-fundamentals">VPC Architecture Fundamentals</h3>
+<p><strong>Security Note</strong></p>
+<ul>
+<li>Each VPC is logically isolated from other virtual networks in the AWS Cloud, providing a secure foundation for workloads running on AWS.</li>
+<li>VPCs are region-specific resources, meaning you can create multiple VPCs within a single AWS Region. Each VPC is identified by its unique IP address range (CIDR block), such as 10.0.0.0/16. Once created, a VPC’s primary CIDR block cannot be changed.</li>
+<li>VPC CIDR blocks can range from:</li>
+<li>As large as /16 (65,536 IP addresses)</li>
+<li>As small as /28 (16 IP addresses)</li>
+</ul>
+<h3 id="vpc-evolution">VPC Evolution</h3>
+<p>Amazon VPC was introduced after Amazon EC2. For a period, AWS offered two networking platforms:</p>
+<ul>
+<li>EC2-Classic: A single, flat network shared by all AWS customers</li>
+<li>EC2-VPC: The current model with isolated virtual networks</li>
+</ul>
+<p>As of December 2013, AWS exclusively supports EC2-VPC. Each AWS Region includes a default VPC with a default subnet using a CIDR block of 172.31.0.0/16.</p>
+<p>💡 <strong>Pro Tip</strong></p>
+<p>While the default VPC is convenient for getting started quickly, creating custom VPCs allows for more precise network design and better security controls for production workloads.</p>
+<hr>
+<p><strong>1. Subnet (Lớp mạng con)</strong></p>
+<ul>
+<li><strong>Subnet là một lớp mạng con</strong>, một phần nhỏ hơn của không gian địa chỉ IP mà bạn đã định nghĩa cho VPC của mình.</li>
+<li><strong>Mỗi subnet sẽ nằm trong một Availability Zone (AZ) cụ thể</strong>.</li>
+<li>Không gian mạng của subnet bắt buộc phải là <strong>tập hợp con</strong> của không gian mạng CIDR (Classless Inter-Domain Routing) của VPC ban đầu.</li>
+<li>Ví dụ, nếu một VPC được ví như một quận, thì một subnet có thể được ví như một phường trong quận đó.</li>
+<li>AWS sẽ <strong>giữ lại năm địa chỉ IP</strong> trong mỗi subnet để phục vụ cho các mục đích mạng nội bộ của AWS (ví dụ: địa chỉ network, broadcast, bộ định tuyến, DNS).</li>
+<li>Về bản chất, Public subnet và Private subnet là như nhau; <strong>sự khác biệt nằm ở cách chúng ta cấu hình</strong> chúng.</li>
+</ul>
+<p><strong>2. Route Table (Bảng định tuyến)</strong></p>
+<ul>
+<li><strong>Route Table là tập hợp các quy tắc định tuyến (roots)</strong> được sử dụng để xác định đường đi cho lưu lượng mạng bên trong VPC.</li>
+<li>Khi tạo một VPC, AWS sẽ tự động tạo một <strong>Default Route Table</strong>. Bảng định tuyến mặc định này không thể xóa và chỉ chứa một root duy nhất cho phép <strong>tất cả các subnet trong VPC liên lạc với nhau</strong>.</li>
+<li>Bạn có thể tạo các <strong>Custom Route Table (bảng định tuyến tùy chỉnh)</strong> để định nghĩa các đường đi khác cho lưu lượng truy cập.</li>
+<li>Các bảng định tuyến này sẽ được <strong>gán vào các subnet</strong> để điều khiển lưu lượng đi ra hoặc đi vào subnet đó.</li>
+<li>Trong Custom Route Table, bạn <strong>không thể xóa root mặc định</strong> nhưng có thể thêm các root mới.</li>
+</ul>
+<p><strong>3. Internet Gateway (IGW)</strong></p>
+<ul>
+<li><strong>Internet Gateway là một thành phần của Amazon VPC được quản lý bởi AWS</strong>.</li>
+<li>Có khả năng <strong>mở rộng quy mô theo chiều ngang (scale out)</strong> để đảm bảo các máy chủ trong VPC có thể <strong>truy cập Internet</strong>.</li>
+<li>Khi sử dụng Internet Gateway, bạn <strong>không cần phải lo lắng về băng thông, lưu lượng, số lượng kết nối, cũng như việc cấu hình tự động mở rộng hay tính sẵn sàng</strong>.</li>
+<li>IGW giúp <strong>đơn giản hóa việc cấu hình mạng</strong> so với môi trường truyền thống.</li>
+<li>Để một Public Subnet có thể truy cập Internet, cần có một <strong>Internet Gateway được gắn vào VPC</strong>, và bảng định tuyến của Public Subnet phải có một root dẫn tất cả lưu lượng ra ngoài (0.0.0.0/0) tới IGW đó. Các máy chủ trong Public Subnet cũng cần có địa chỉ IP public (ví dụ: Elastic IP Address).</li>
+</ul>
+<p><strong>4. NAT Gateway (NGW)</strong></p>
+<ul>
+<li><strong>NAT Gateway là một tính năng của Amazon Virtual Private Cloud</strong> cho phép các máy chủ ảo trong Private Subnet có thể <strong>truy cập Internet hoặc các dịch vụ AWS khác</strong>.</li>
+<li>Đặc điểm quan trọng của NAT Gateway là nó <strong>chỉ chấp nhận kết nối chiều ra (outbound)</strong> và <strong>không chấp nhận kết nối chiều vào (inbound) trực tiếp từ Internet</strong>. Điều này có nghĩa là các máy chủ bên trong Private Subnet có thể đi ra ngoài để tải bản vá hoặc gọi API, nhưng người dùng bên ngoài Internet không thể kết nối trực tiếp vào chúng.</li>
+<li><strong>NAT Gateway phải được đặt trong một Public Subnet</strong>.</li>
+<li>Để các máy chủ trong Private Subnet truy cập Internet thông qua NAT Gateway, bảng định tuyến của Private Subnet phải được cấu hình để dẫn tất cả lưu lượng đi ra ngoài (0.0.0.0/0) tới NAT Gateway. Lưu lượng này sau đó sẽ đi qua NAT Gateway, rồi tới Internet Gateway và ra ngoài Internet.</li>
+<li>Mặc dù Private Subnet sử dụng NAT Gateway, nhưng <strong>VPC vẫn cần có Internet Gateway</strong> để NAT Gateway có thể định tuyến lưu lượng ra Internet.</li>
+</ul>
+<h1 id="firewall-in-vpc">Firewall in VPC</h1>
+<h3 id="understanding-vpc-security-controls">Understanding VPC Security Controls</h3>
+<p><strong>What are VPC Security Controls?</strong></p>
+<ul>
+<li>Provides multiple security features that function as virtual firewalls</li>
+<li>allowing you to precisely control network traffic at different layers of your infrastructure</li>
+<li>the two primary security mechanisms are Security Groups and Network Access Control Lists (NACLs).</li>
+</ul>
+<h3 id="security-groups">Security Groups</h3>
+<ul>
+<li>A Security Group acts as a virtual firewall at the instance level,</li>
+<li>Controlling inbound and outbound traffic for your Amazon EC2 instances.</li>
+<li>Provide stateful filtering, meaning return traffic is automatically allowed regardless of outbound rules.</li>
+</ul>
+<p>⚠️ <strong>Important Considerations</strong></p>
+<ul>
+<li>Each EC2 instance can be associated with up to 5 Security Groups</li>
+<li>Security Groups operate at the instance level, not at the subnet level</li>
+<li>By default, all outbound traffic is allowed and all inbound traffic is denied</li>
+<li>Security Group rules can reference other Security Groups, AWS services, or IP ranges</li>
+</ul>
+<p>🔒 <strong>Security Note</strong></p>
+<p>Security Groups are stateful, meaning if you send a request from your instance, the response traffic for that request is allowed to flow in regardless of inbound security group rules.</p>
+<h3 id="network-access-control-lists-nacls">Network Access Control Lists (NACLs)</h3>
+<p><strong>What is a Network ACL?</strong></p>
+<p>A Network ACL functions as an optional security layer for your VPC that acts as a firewall controlling traffic in and out of one or more subnets. Unlike Security Groups, NACLs operate at the subnet level and provide stateless filtering.</p>
+<p><strong>Pro Tip</strong></p>
+<p>While Security Groups and NACLs can have similar rules, they work best together as complementary controls. Use Security Groups for fine-grained instance-level control and NACLs for broader subnet-level protection.</p>
+<p><strong>Important Considerations</strong></p>
+<ul>
+<li>Each subnet must be associated with exactly one NACL (default or custom)</li>
+<li>NACLs are stateless, requiring explicit rules for both inbound and outbound traffic</li>
+<li>Rules are evaluated in numerical order, with lower numbers processed first</li>
+<li>The default NACL allows all inbound and outbound traffic</li>
+</ul>
+<hr>
+<p>Trong kiến trúc VPC trên AWS, <strong>Security Group (SG)</strong> và <strong>Network Access Control List (Network ACLs hay NACLs)</strong> là hai tính năng tường lửa chính giúp kiểm soát lưu lượng mạng, đảm bảo an toàn cho các tài nguyên của bạn.</p>
+<p><strong>1. Security Group (SG)</strong></p>
+<ul>
+<li><strong>Tường lửa ảo có trạng thái (Stateful)</strong>: Tự động cho phép lưu lượng trả về nếu lưu lượng đi vào được cho phép.</li>
+<li><strong>Quy tắc &ldquo;cho phép&rdquo; (Allow Rules) duy nhất</strong>: Chỉ có thể tạo quy tắc cho phép, không thể từ chối.</li>
+<li><strong>Áp dụng ở cấp độ ENI/Máy chủ ảo</strong>: Kiểm soát riêng lẻ từng tài nguyên (ví dụ: máy chủ EC2).</li>
+<li><strong>Mặc định</strong>: Chặn mọi truy cập đến (inbound) và cho phép mọi truy cập đi (outbound).</li>
+<li><strong>Nguồn</strong>: Có thể dùng địa chỉ IP, cổng, giao thức hoặc <strong>tên Security Group khác</strong> để tự động cập nhật.</li>
+</ul>
+<p><strong>2. Network ACLs (NACLs)</strong></p>
+<ul>
+<li><strong>Tường lửa ảo không trạng thái (Stateless)</strong>: Yêu cầu cấu hình rõ ràng cho cả chiều đến và chiều đi.</li>
+<li><strong>Quy tắc &ldquo;cho phép&rdquo; (Allow) và &ldquo;từ chối&rdquo; (Deny)</strong>: Xử lý quy tắc theo thứ tự số (từ trên xuống dưới), có quy tắc từ chối ẩn ở cuối (Rule 1000).</li>
+<li><strong>Áp dụng ở cấp độ Subnet</strong>: Ảnh hưởng đến <strong>tất cả các tài nguyên</strong> trong subnet đó.</li>
+<li><strong>Mặc định</strong>: Cho phép mọi truy cập đến và đi khi mới tạo.</li>
+</ul>
+<p>Sự khác biệt cốt lõi giữa Security Group và Network ACL nằm ở <strong>tính chất lưu giữ trạng thái (stateful/stateless)</strong>, <strong>loại quy tắc được hỗ trợ (chỉ allow/allow và deny)</strong>, và <strong>mức độ áp dụng (ENI vs. Subnet)</strong>. Security Group thường được dùng để kiểm soát lưu lượng cho từng tài nguyên cụ thể, trong khi Network ACL cung cấp một lớp bảo mật rộng hơn ở cấp độ subnet.</p>
+<ul>
+<li>Create VPC</li>
+</ul>
+<h1 id="preparation-step">Preparation Step</h1>
+<h3 id="create-vpc">Create VPC</h3>
+<h3 id="create-subnets">Create subnets</h3>
+<h3 id="create-internet-gateway">Create internet gateway</h3>
+<h3 id="create-route-table">Create route table</h3>
+<h3 id="create-security-group">Create security group</h3>
+<h3 id="enable-vcp-flow-logs">Enable VCP Flow Logs</h3>
+<p>VPC Flow Logs capture information about the IP traffic going to and from network interfaces in your VPC. This data is essential for security monitoring, network troubleshooting, and compliance auditing.</p>
+<h1 id="deploy-amazon-ec2-instances">Deploy Amazon EC2 Instances</h1>
+<h3 id="create-ec2-server">Create EC2 Server</h3>
+<h3 id="test-connection">Test Connection</h3>
+<p>SSH (Secure Shell) <strong>là một giao thức mạng dùng để thiết lập kết nối từ xa an toàn và mã hóa giữa hai máy tính</strong>, cho phép người dùng truy cập và quản lý máy chủ hoặc thiết bị mạng một cách bảo mật qua mạng Internet không tin cậy. SSH sử dụng các kỹ thuật như xác thực người dùng và mã hóa dữ liệu để bảo vệ thông tin nhạy cảm khỏi bị đánh cắp hoặc thay đổi, thay thế các giao thức không an toàn như Telnet. </p>
+<h3 id="create-nat-gateway">Create NAT Gateway</h3>
+<h3 id="using-reachability-analyzer">Using Reachability Analyzer</h3>
+<h3 id="aws-systems-manager-session-manager"><strong>AWS Systems Manager Session Manager</strong></h3>
+<p>AWS Systems Manager Session Manager provides secure, auditable, browser-based interactive shell access to EC2 instances without the need for SSH keys, bastion hosts, or open inbound ports in security groups.</p>
+<h3 id="benefits-of-session-manager">Benefits of Session Manager</h3>
+<p>🔒 <strong>Enhanced Security</strong>:</p>
+<ul>
+<li>No SSH keys to manage or rotate</li>
+<li>No open inbound ports required</li>
+<li>All sessions are logged and auditable</li>
+<li>IAM-based access control</li>
+</ul>
+<p>💰 <strong>Cost Optimization</strong>:</p>
+<ul>
+<li>Eliminates need for bastion hosts</li>
+<li>Reduces NAT Gateway data transfer costs</li>
+<li>No additional infrastructure required</li>
+</ul>
+<p>⚡ <strong>Operational Excellence</strong>:</p>
+<ul>
+<li>Centralized access management</li>
+<li>Session recording capabilities</li>
+<li>Integration with CloudTrail for compliance</li>
+</ul>
+<h3 id="cloudwatch-monitoring-and-alerting">CloudWatch Monitoring and Alerting</h3>
+<h1 id="setting-up-site-to-site-vpn">Setting up site to site VPN</h1>
+<p><strong>VPN Site-to-Site là kết nối được mã hóa, tạo ra một &ldquo;đường hầm&rdquo; an toàn giữa hai hoặc nhiều mạng riêng biệt (như các chi nhánh của một công ty) để chia sẻ tài nguyên và dữ liệu một cách bảo mật qua Internet, hoạt động như một mạng WAN duy nhất.</strong> </p>
+<p>To connect an On-premise data center to Amazon VPC using a hard or soft VPN, depending on the specific requirements. To establish a Site-to-Site VPN connection, the following steps need to be taken:</p>
+<h2 id="1-virtual-private-gateway-vpg-and-customer-gateway-cgw-setup">1. Virtual Private Gateway (VPG) and Customer Gateway (CGW) Setup</h2>
+<ul>
+<li><strong>Virtual Private Gateway (VPG)</strong>: This serves as the control center that connects the virtual private network (VPN) within AWS.</li>
+<li><strong>Customer Gateway (CGW)</strong>: This component represents the hard or soft VPN device located at the Client’s end.</li>
+</ul>
+<h2 id="2-vpn-tunnel-establishment">2. VPN Tunnel Establishment</h2>
+<p>A VPN tunnel will be initiated as soon as data traffic is exchanged between AWS and the client’s network. It is important to specify the routing type to ensure secure and efficient data transmission:</p>
+<ul>
+<li>If the CGW on the client side supports Border Gateway Protocol (BGP), dynamic routing should be configured for the VPN connection.</li>
+<li>If not, static routing must be set up. For static routing, specific routes must be entered to establish the connection from the client’s side to the VPG at AWS. Additionally, the VPC routing must be configured to allow seamless data exchange within the VPN tunnel.</li>
+</ul>
+<h2 id="3-vpg-cgw-and-vpn-features">3. VPG, CGW, and VPN Features</h2>
+<p>Some key features of VPG, CGW, and VPN include:</p>
+<ul>
+<li><strong>VPG</strong>: The terminal component of the VPN tunnel within AWS.</li>
+<li><strong>CGW</strong>: Can be either a hardware device or a software application located at the Client’s end in the VPN tunnel.</li>
+<li>VPN tunnel connections are initiated from CGW to VPG.</li>
+<li>VPG supports both dynamic routing (BGP) and static routing.</li>
+<li>Each VPN connection comprises two tunnels for high availability.</li>
+</ul>
+<h2 id="4-lab-setup-and-configuration">4. Lab Setup and Configuration</h2>
+<p>The lab provides hands-on experience in setting up a Site-to-Site VPN connection in AWS. This solution is popular due to its cost-effectiveness and ease of configuration, as AWS offers instructions for various types of client devices. The primary responsibility of the customer is to prepare the internet connection, which will establish a secure tunnel (using IPSec) connecting to AWS via the VPN tunnel.</p>
+<p>In the lab scope, there are two VPCs: the Main office (VPC <strong>ASG</strong>) and the Branch office (VPC <strong>ASG VPN</strong>), located in different Availability Zones (AZs) to ensure network diversity. While EC2 instances can be created in each VPC with external SSH access, they cannot communicate or ping each other using private IP addresses. The goal is to configure the VPN to enable private IP addresses to communicate over the Site-to-Site VPN.</p>
+<h3 id="create-a-vpn-environment">Create a VPN environment</h3>
+<h3 id="create-a-vpn-environment-1">Create a VPN environment</h3>
+<ul>
+<li>Create VPC for VPN</li>
+</ul>
+<h3 id="create-ec2-as-a-customer-gateway"><strong>Create EC2 as a Customer Gateway</strong></h3>
+<h3 id="configure-vpn-connection">Configure VPN Connection</h3>
+<ul>
+<li>
+<p>Create virtual Private Gateway</p>
+</li>
+<li>
+<p>Create Customer Gateway</p>
+</li>
+<li>
+<p>Create VPN Connection</p>
+</li>
+</ul>
+<p>Không connect được với EC2 Customer Gateway. lỗi time out</p>
+<h3 id="vpn-connection-using-strongswan-with-transit-gateway-optional">VPN Connection using Strongswan with Transit Gateway (Optional)</h3>
+
+
+
+
+
+<footer class=" footline" >
+	
+</footer>
+
+        
+        </div> 
+        
+
+      </div>
+
+    <div id="navigation">
+        
+        
+        
+        
+            
+            
+                
+                    
+                    
+                
+                
+
+                    
+                    
+                        
+                    
+                    
+
+                    
+                        
+            
+            
+                
+                    
+                    
+                
+                
+
+                    
+                    
+                        
+                    
+                    
+
+                    
+                        
+            
+            
+                
+                    
+                    
+                
+                
+
+                    
+                    
+                        
+                    
+                    
+
+                    
+                        
+            
+            
+                
+                    
+                        
+                        
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                        
+                        
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                        
+                    
+                    
+
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                        
+                    
+                    
+
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                        
+                    
+                    
+
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                        
+                    
+                    
+
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                        
+                    
+                    
+
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                        
+                    
+                    
+
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+            
+        
+        
+        
+
+
+	 
+	 
+		
+			<a class="nav nav-prev" href="../../../1-worklog/1.1-week1/260910-accessmanagementwithiam/" title="Access Management with IAM"> <i class="fa fa-chevron-left"></i></a>
+		
+		
+			<a class="nav nav-next" href="../../../1-worklog/1.1-week1/260910-awssupport/" title="Request Support with AWS Support" style="margin-right: 0px;"><i class="fa fa-chevron-right"></i></a>
+		
+	
+    </div>
+
+    </section>
+    
+    <div style="left: -1000px; overflow: scroll; position: absolute; top: -1000px; border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;">
+      <div style="border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;"></div>
+    </div>
+    <script src="../../../js/clipboard.min.js?1764646192"></script>
+    <script src="../../../js/perfect-scrollbar.min.js?1764646192"></script>
+    <script src="../../../js/perfect-scrollbar.jquery.min.js?1764646192"></script>
+    <script src="../../../js/jquery.sticky.js?1764646192"></script>
+    <script src="../../../js/featherlight.min.js?1764646192"></script>
+    <script src="../../../js/highlight.pack.js?1764646192"></script>
+    <script>hljs.initHighlightingOnLoad();</script>
+    <script src="../../../js/modernizr.custom-3.6.0.js?1764646192"></script>
+    <script src="../../../js/learn.js?1764646192"></script>
+    <script src="../../../js/hugo-learn.js?1764646192"></script>
+
+    <link href="../../../mermaid/mermaid.css?1764646192" rel="stylesheet" />
+    <script src="../../../mermaid/mermaid.js?1764646192"></script>
+    <script>
+        mermaid.initialize({ startOnLoad: true });
+    </script>
+    <script>
+  (function (i, s, o, g, r, a, m) {
+    i["GoogleAnalyticsObject"] = r;
+    ((i[r] =
+      i[r] ||
+      function () {
+        (i[r].q = i[r].q || []).push(arguments);
+      }),
+      (i[r].l = 1 * new Date()));
+    ((a = s.createElement(o)), (m = s.getElementsByTagName(o)[0]));
+    a.async = 1;
+    a.src = g;
+    m.parentNode.insertBefore(a, m);
+  })(
+    window,
+    document,
+    "script",
+    "https://www.google-analytics.com/analytics.js",
+    "ga",
+  );
+
+  ga("create", "UA-158079754-2", "auto");
+  ga("send", "pageview");
+</script>
+
+  </body>
+</html>
