@@ -50,18 +50,6 @@
                 href="http://localhost:1313/repo-name/vi/4-eventparticipated/4.2-event2/"
                 />
   </url><url>
-    <loc>http://localhost:1313/repo-name/vi/4-eventparticipated/4.3-event3/</loc>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="http://localhost:1313/repo-name/4-eventparticipated/4.3-event3/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="vi"
-                href="http://localhost:1313/repo-name/vi/4-eventparticipated/4.3-event3/"
-                />
-  </url><url>
     <loc>http://localhost:1313/repo-name/vi/4-eventparticipated/4.4-event4/</loc>
     <xhtml:link
                 rel="alternate"
@@ -96,6 +84,18 @@
                 rel="alternate"
                 hreflang="vi"
                 href="http://localhost:1313/repo-name/vi/4-eventparticipated/4.6-event6/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/repo-name/vi/4-eventparticipated/4.3-event3/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/repo-name/4-eventparticipated/4.3-event3/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="vi"
+                href="http://localhost:1313/repo-name/vi/4-eventparticipated/4.3-event3/"
                 />
   </url><url>
     <loc>http://localhost:1313/repo-name/vi/5-workshop/5.1-workshop-overview/</loc>
