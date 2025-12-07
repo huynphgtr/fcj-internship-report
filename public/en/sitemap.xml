@@ -330,6 +330,18 @@
                 href="http://localhost:1313/repo-name/5-workshop/5.3-backend-development/"
                 />
   </url><url>
+    <loc>http://localhost:1313/repo-name/5-workshop/5.3-backend-development/5.3.3-configure-serverless/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="vi"
+                href="http://localhost:1313/repo-name/vi/5-workshop/5.3-backend-development/5.3.3-configure-serverless/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/repo-name/5-workshop/5.3-backend-development/5.3.3-configure-serverless/"
+                />
+  </url><url>
     <loc>http://localhost:1313/repo-name/1-worklog/1.2-week2/250916-hostingstaticwebwiths3/</loc>
   </url><url>
     <loc>http://localhost:1313/repo-name/3-blogstranslated/</loc>
@@ -412,18 +424,6 @@
                 rel="alternate"
                 hreflang="en"
                 href="http://localhost:1313/repo-name/7-feedback/"
-                />
-  </url><url>
-    <loc>http://localhost:1313/repo-name/5-workshop/5.3-backend-development/5.3.3-configure-serverless/</loc>
-    <xhtml:link
-                rel="alternate"
-                hreflang="vi"
-                href="http://localhost:1313/repo-name/vi/5-workshop/5.3-backend-development/5.3.3-configure-serverless/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="http://localhost:1313/repo-name/5-workshop/5.3-backend-development/5.3.3-configure-serverless/"
                 />
   </url><url>
     <loc>http://localhost:1313/repo-name/5-workshop/5.3-backend-development/5.3.4-aws-ssm/</loc>
