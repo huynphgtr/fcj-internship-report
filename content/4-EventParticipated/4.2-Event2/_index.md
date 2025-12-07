@@ -5,121 +5,80 @@ chapter: false
 pre: " <b> 4.2. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy it verbatim** into your report, including this warning.
-{{% /notice %}}
+# Vietnam Cloud Day 2025: Vietnam’s Digital Transformation Journey on Cloud & AI
 
-# Summary Report: “GenAI-powered App-DB Modernization workshop”
+## Event Information
 
-### Event Objectives
+* **Date & Time:** Thursday, September 18, 2025, 9:00 AM - 5:00 PM
+* **Location:** Ho Chi Minh City
+* **Role:** Attendee
 
-- Share best practices in modern application design
-- Introduce Domain-Driven Design (DDD) and event-driven architecture
-- Provide guidance on selecting the right compute services
-- Present AI tools to support the development lifecycle
+## Event Purpose
 
-### Speakers
+The event was organized to provide a comprehensive view of Vietnam’s digital transformation journey on the cloud.
 
-- **Jignesh Shah** – Director, Open Source Databases
-- **Erica Liu** – Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** – Assc. Specialist SA, Serverless Amazon Web Services
+* AWS shared its vision and strategy for **Cloud & Generative AI**.
+* Large enterprises such as **Techcombank** and **U2U Network** presented their real-world modernization experiences.
+* Breakout sessions and workshops helped builders gain deeper insights into **Migration, Modernization, Security, and GenAI-powered development**.
 
-### Key Highlights
+## Speakers List
 
-#### Identifying the drawbacks of legacy application architecture
+* Eric Yeo – Country General Manager, AWS
+* Dr. Jens Lottner – CEO, Techcombank
+* Ms. Trang Phung – CEO & Co-Founder, U2U Network
+* Jaime Valles – VP, GM Asia Pacific and Japan, AWS
+* Jeff Johnson – MD, ASEAN, AWS
+* Vu Van – CEO, ELSA Corp
+* Nguyen Hoa Binh – Chairman, Nexttech Group
+* Dieter Botha – CEO, TymeX
+* Hung Nguyen Gia – Head of Solutions Architect, AWS
+* Phuc Nguyen – Solutions Architect, AWS
+* Alex Tran – AI Director, OCB
+* Along with many other experts from LPBank, Ninety Eight, Techcombank, and more.
 
-- Long product release cycles → Lost revenue/missed opportunities  
-- Inefficient operations → Reduced productivity, higher costs  
-- Non-compliance with security regulations → Security breaches, loss of reputation  
+## Key Highlights
 
-#### Transitioning to modern application architecture – Microservices
+* **Opening Keynote:** AWS introduced its strategic vision for Vietnam and opportunities for young builders.
+* **Enterprise Sharing:** Techcombank and U2U Network presented their real-world cloud transformation journeys.
+* **GenAI Revolution Panel:** Leaders discussed innovation and the role of AI in business strategy.
+* **Migration & Modernization Track:**
+    * Case study on migrating large-scale workloads to AWS.
+    * **Amazon Q Developer** demo showcasing automated software development lifecycle (SDLC).
+    * Sessions on application modernization and security in the AI era.
+* **Technical Sessions:**
+    * Roadmap for VMware modernization to AWS (EKS, RDS, serverless).
+    * Large-scale security approaches, from development to production, enhanced by GenAI analysis.
 
-Migrating to a modular system — each function is an **independent service** communicating via **events**, built on three core pillars:
+## Key Learnings
 
-- **Queue Management**: Handle asynchronous tasks  
-- **Caching Strategy**: Optimize performance  
-- **Message Handling**: Flexible inter-service communication  
+* Always start with **business needs**, then select the right technology.
+* Migration requires a **clear, phased roadmap** rather than a one-time move.
+* **Amazon Q Developer** has strong potential to accelerate SDLC.
+* **Security** must be integrated from the beginning (**security by design**).
 
-#### Domain-Driven Design (DDD)
+## Application to My Work
 
-- **Four-step method**: Identify domain events → arrange timeline → identify actors → define bounded contexts  
-- **Bookstore case study**: Demonstrates real-world DDD application  
-- **Context mapping**: 7 patterns for integrating bounded contexts  
+* Organize **event storming sessions** with the team to identify practical GenAI use cases.
+* Experiment with **Amazon Q Developer** within the current workflow.
+* Apply **phased migration** in cloud projects.
+* Integrate **DevSecOps** to ensure security throughout the development lifecycle.
 
-#### Event-Driven Architecture
+## Personal Experience
 
-- **3 integration patterns**: Publish/Subscribe, Point-to-point, Streaming  
-- **Benefits**: Loose coupling, scalability, resilience  
-- **Sync vs async comparison**: Understanding the trade-offs  
+This was my first time attending Vietnam Cloud Day, and it left a strong impression:
 
-#### Compute Evolution
+* Hearing directly from CEOs and CTOs provided real insights into the local challenges and opportunities.
+* The GenAI panel was highly **practical**, highlighting diverse perspectives while reinforcing the importance of aligning AI with business strategy.
+* The **Amazon Q Developer** demo provided a clear picture of how GenAI can accelerate software development.
+* Networking with experts and other builders offered valuable opportunities to exchange ideas and experiences.
 
-- **Shared Responsibility Model**: EC2 → ECS → Fargate → Lambda  
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value  
-- **Functions vs Containers**: Criteria for appropriate choice  
+## Takeaways
 
-#### Amazon Q Developer
+* **GenAI is powerful, but success ultimately depends on people and strategy.**
+* **Migration requires a well-defined roadmap**—rushing is counterproductive.
+* **Cloud + AI will become the foundation for business growth in Vietnam.**
+* Builders must continuously learn and remain open to experimenting with new tools.
 
-- **SDLC automation**: From planning to maintenance  
-- **Code transformation**: Java upgrade, .NET modernization  
-- **AWS Transform agents**: VMware, Mainframe, .NET migration  
-
-### Key Takeaways
-
-#### Design Mindset
-
-- **Business-first approach**: Always start from the business domain, not the technology  
-- **Ubiquitous language**: Importance of a shared vocabulary between business and tech teams  
-- **Bounded contexts**: Identifying and managing complexity in large systems  
-
-#### Technical Architecture
-
-- **Event storming technique**: Practical method for modeling business processes  
-- Use **event-driven communication** instead of synchronous calls  
-- **Integration patterns**: When to use sync, async, pub/sub, streaming  
-- **Compute spectrum**: Criteria for choosing between VM, containers, and serverless  
-
-#### Modernization Strategy
-
-- **Phased approach**: No rushing — follow a clear roadmap  
-- **7Rs framework**: Multiple modernization paths depending on the application  
-- **ROI measurement**: Cost reduction + business agility  
-
-### Applying to Work
-
-- **Apply DDD** to current projects: Event storming sessions with business teams  
-- **Refactor microservices**: Use bounded contexts to define service boundaries  
-- **Implement event-driven patterns**: Replace some sync calls with async messaging  
-- **Adopt serverless**: Pilot AWS Lambda for suitable use cases  
-- **Try Amazon Q Developer**: Integrate into the dev workflow to boost productivity  
-
-### Event Experience
-
-Attending the **“GenAI-powered App-DB Modernization”** workshop was extremely valuable, giving me a comprehensive view of modernizing applications and databases using advanced methods and tools. Key experiences included:
-
-#### Learning from highly skilled speakers
-- Experts from AWS and major tech organizations shared **best practices** in modern application design.  
-- Through real-world case studies, I gained a deeper understanding of applying **DDD** and **Event-Driven Architecture** to large projects.  
-
-#### Hands-on technical exposure
-- Participating in **event storming** sessions helped me visualize how to **model business processes** into domain events.  
-- Learned how to **split microservices** and define **bounded contexts** to manage large-system complexity.  
-- Understood trade-offs between **synchronous and asynchronous communication** and integration patterns like **pub/sub, point-to-point, streaming**.  
-
-#### Leveraging modern tools
-- Explored **Amazon Q Developer**, an AI tool for SDLC support from planning to maintenance.  
-- Learned to **automate code transformation** and pilot serverless with **AWS Lambda** to improve productivity.  
-
-#### Networking and discussions
-- The workshop offered opportunities to exchange ideas with experts, peers, and business teams, enhancing the **ubiquitous language** between business and tech.  
-- Real-world examples reinforced the importance of the **business-first approach** rather than focusing solely on technology.  
-
-#### Lessons learned
-- Applying DDD and event-driven patterns reduces **coupling** while improving **scalability** and **resilience**.  
-- Modernization requires a **phased approach** with **ROI measurement**; rushing the process can be risky.  
-- AI tools like Amazon Q Developer can significantly **boost productivity** when integrated into the current workflow.  
-
-#### Some event photos
-*Add your event photos here*  
-
-> Overall, the event not only provided technical knowledge but also helped me reshape my thinking about application design, system modernization, and cross-team collaboration.
+### Event photo
+<img src="/images/CloudDay1.jpg" alt="Figure 1">
+<img src="/images/CloudDay2.jpg" alt="Figure 2">

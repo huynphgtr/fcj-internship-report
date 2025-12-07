@@ -4,121 +4,56 @@ weight: 1
 chapter: false
 pre: " <b> 4.1. </b> "
 ---
+# Báo cáo tóm tắt: “Khởi động chương trình AWS First Cloud Journey Workforce - FPTU OJT FALL 2025”
 
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
+### Mục tiêu sự kiện
 
-# Bài thu hoạch “GenAI-powered App-DB Modernization workshop”
+Các mục tiêu chính của buổi Kick-off gồm:
 
-### Mục Đích Của Sự Kiện
+* **Khởi động chính thức chương trình:** Chính thức phát động chương trình AWS First Cloud Journey (FCJ) Workforce – Training on the Job (OJT FALL 2025) cho các sinh viên đã trúng tuyển.
+* **Định hướng nghề nghiệp:** Cung cấp hướng dẫn chiến lược và định hướng nghề nghiệp trong các lĩnh vực Cloud Computing, DevOps, AI/ML, Security và Data & Analytics từ các chuyên gia trong ngành.
+* **Kiến thức & Truyền cảm hứng:** Thu hẹp khoảng cách giữa kiến thức học thuật và công nghệ thực tế, truyền cảm hứng để sinh viên trở thành những AWS Builder chất lượng cho Việt Nam.
+* **Kết nối:** Kết nối sinh viên với chuyên gia AWS, cố vấn, cộng đồng AWS Study Group và các đối tác doanh nghiệp của AWS.
 
-- Chia sẻ best practices trong thiết kế ứng dụng hiện đại
-- Giới thiệu phương pháp DDD và event-driven architecture
-- Hướng dẫn lựa chọn compute services phù hợp
-- Giới thiệu công cụ AI hỗ trợ development lifecycle
+---
 
-### Danh Sách Diễn Giả
+### Diễn giả
 
-- **Jignesh Shah** - Director, Open Source Databases
-- **Erica Liu** - Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** - Assc. Specialist SA, Serverless Amazon Web Services
+Sự kiện có sự góp mặt của nhiều chuyên gia hàng đầu và cựu học viên thành công:
 
-### Nội Dung Nổi Bật
+| Vai trò | Diễn giả | Chức danh/Vị trí | Công ty |
+| :--- | :--- | :--- | :--- |
+| **Khai mạc** | Mr. Nguyễn Trần Phước Bảo | Trưởng phòng Quan hệ Doanh nghiệp | Đại diện trường |
+| **Diễn thuyết chính** | Mr. Nguyễn Gia Hưng | Trưởng nhóm Kiến trúc sư giải pháp | AWS Vietnam |
+| **Chia sẻ chuyên môn** | Mr. Đỗ Huy Thắng | Trưởng nhóm DevOps | VNG |
+| **Chia sẻ cựu học viên** | Mr. Danh Hoàng Hiếu Nghị | Kỹ sư GenAI | Renova |
+| **Chia sẻ cựu học viên** | Ms. Bùi Hồ Linh Nhi | Kỹ sư AI | SoftwareOne |
+| **Chia sẻ cựu học viên** | Mr. Phạm Nguyễn Hải Anh | Kỹ sư Cloud | G-Asia Pacific |
+| **Chia sẻ cựu học viên** | Mr. Nguyễn Đồng Thanh Hiệp | Kỹ sư Cloud | G-Asia Pacific |
 
-#### Đưa ra các ảnh hưởng tiêu cực của kiến trúc ứng dụng cũ
+---
 
-- Thời gian release sản phẩm lâu → Mất doanh thu/bỏ lỡ cơ hội
-- Hoạt động kém hiệu quả → Mất năng suất, tốn kém chi phí
-- Không tuân thủ các quy định về bảo mật → Mất an ninh, uy tín
+### Điểm nổi bật chính
 
-#### Chuyển đổi sang kiến trúc ứng dụng mới - Microservice Architecture
+* **Tầm nhìn chiến lược từ AWS:** Mr. Nguyễn Gia Hưng trình bày chính về lộ trình AWS First Cloud Journey và định hướng tương lai của ngành Cloud.
+* **Những hiểu biết nghề nghiệp thực tế:** Các phiên chia sẻ tập trung vào các vai trò có nhu cầu cao như DevOps (VNG) và trải nghiệm thực tế của Kỹ sư Cloud (G-Asia Pacific).
+* **Câu chuyện cựu học viên**: Các cựu học viên thành công chia sẻ hành trình của họ, bao gồm chuyển đổi "Từ First Cloud Journey thành Kỹ sư GenAI" (Renova) và hành trình nghề nghiệp của một "Nữ trong ngành công nghệ" (SoftwareOne).
+* **Địa điểm:** Sự kiện được tổ chức tại Tòa nhà Bitexco Financial Tower, Tầng 26.
 
-Chuyển đổi thành hệ thống modular – từng chức năng là một **dịch vụ độc lập** giao tiếp với nhau qua **sự kiện** với 3 trụ cột cốt lõi:
+---
 
-- **Queue Management**: Xử lý tác vụ bất đồng bộ
-- **Caching Strategy:** Tối ưu performance
-- **Message Handling:** Giao tiếp linh hoạt giữa services
+### Những điểm rút ra chính
 
-#### Domain-Driven Design (DDD)
+* **Kỹ năng có giá trị cao:** Chương trình được thiết kế để trang bị cho sinh viên những kỹ năng thực tế, được thị trường ưa chuộng trong mảng Cloud, AI và DevOps, giúp họ sẵn sàng cho cơ hội nghề nghiệp ngay lập tức.
+* **Lộ trình nghề nghiệp:** Sinh viên được giới thiệu các lộ trình nghề nghiệp rõ ràng và các bước cần thiết để trở thành AWS Builder được chứng nhận và có năng lực.
+* **Tầm quan trọng của cộng đồng:** Nhấn mạnh việc tận dụng cộng đồng AWS Study Group (hơn 47.000 thành viên) cho việc học liên tục và kết nối chuyên nghiệp.
+* **Ứng dụng thực tế:** Các bài thuyết trình của cựu học viên khẳng định hiệu quả của chương trình như một mối liên kết quan trọng giữa lý thuyết và cơ hội nghề nghiệp quốc tế thực tế.
 
-- **Phương pháp 4 bước**: Xác định domain events → sắp xếp timeline → identify actors → xác định bounded contexts
-- **Case study bookstore**: Minh họa cách áp dụng DDD thực tế
-- **Context mapping**: 7 patterns tích hợp bounded contexts
+---
 
-#### Event-Driven Architecture
+### Trải nghiệm sự kiện
 
-- **3 patterns tích hợp**: Publish/Subscribe, Point-to-point, Streaming
-- **Lợi ích**: Loose coupling, scalability, resilience
-- **So sánh sync vs async**: Hiểu rõ trade-offs (sự đánh đổi)
+Buổi Kick-off diễn ra sôi nổi và chuyên nghiệp. Phiên kết nối (networking) tạo cơ hội quý giá để sinh viên giao lưu với diễn giả, cố vấn và bạn học. Toàn bộ chương trình, từ khai mạc chính thức đến phần hỏi đáp cuối cùng, được diễn ra suôn sẻ và kết thúc bằng một buổi chụp hình kỷ niệm. Tổng thể, sự kiện đã khơi dậy tinh thần hứng khởi và cung cấp nền tảng vững chắc, chính thức đánh dấu chặng đầu trong hành trình của sinh viên hướng tới trở thành những chuyên gia Cloud hàng đầu.
 
-#### Compute Evolution
-
-- **Shared Responsibility Model**: Từ EC2 → ECS → Fargate → Lambda
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value
-- **Functions vs Containers**: Criteria lựa chọn phù hợp
-
-#### Amazon Q Developer
-
-- **SDLC automation**: Từ planning đến maintenance
-- **Code transformation**: Java upgrade, .NET modernization
-- **AWS Transform agents**: VMware, Mainframe, .NET migration
-
-### Những Gì Học Được
-
-#### Tư Duy Thiết Kế
-
-- **Business-first approach**: Luôn bắt đầu từ business domain, không phải technology
-- **Ubiquitous language**: Importance của common vocabulary giữa business và tech teams
-- **Bounded contexts**: Cách identify và manage complexity trong large systems
-
-#### Kiến Trúc Kỹ Thuật
-
-- **Event storming technique**: Phương pháp thực tế để mô hình hóa quy trình kinh doanh
-- Sử dụng **Event-driven communication** thay vì synchronous calls
-- **Integration patterns**: Hiểu khi nào dùng sync, async, pub/sub, streaming
-- **Compute spectrum**: Criteria chọn từ VM → containers → serverless
-
-#### Chiến Lược Hiện Đại Hóa
-
-- **Phased approach**: Không rush, phải có roadmap rõ ràng
-- **7Rs framework**: Nhiều con đường khác nhau tùy thuộc vào đặc điểm của mỗi ứng dụng
-- **ROI measurement**: Cost reduction + business agility
-
-### Ứng Dụng Vào Công Việc
-
-- **Áp dụng DDD** cho project hiện tại: Event storming sessions với business team
-- **Refactor microservices**: Sử dụng bounded contexts để identify service boundaries
-- **Implement event-driven patterns**: Thay thế một số sync calls bằng async messaging
-- **Serverless adoption**: Pilot AWS Lambda cho một số use cases phù hợp
-- **Try Amazon Q Developer**: Integrate vào development workflow để boost productivity
-
-### Trải nghiệm trong event
-
-Tham gia workshop **“GenAI-powered App-DB Modernization”** là một trải nghiệm rất bổ ích, giúp tôi có cái nhìn toàn diện về cách hiện đại hóa ứng dụng và cơ sở dữ liệu bằng các phương pháp và công cụ hiện đại. Một số trải nghiệm nổi bật:
-
-#### Học hỏi từ các diễn giả có chuyên môn cao
-- Các diễn giả đến từ AWS và các tổ chức công nghệ lớn đã chia sẻ **best practices** trong thiết kế ứng dụng hiện đại.
-- Qua các case study thực tế, tôi hiểu rõ hơn cách áp dụng **Domain-Driven Design (DDD)** và **Event-Driven Architecture** vào các project lớn.
-
-#### Trải nghiệm kỹ thuật thực tế
-- Tham gia các phiên trình bày về **event storming** giúp tôi hình dung cách **mô hình hóa quy trình kinh doanh** thành các domain events.
-- Học cách **phân tách microservices** và xác định **bounded contexts** để quản lý sự phức tạp của hệ thống lớn.
-- Hiểu rõ trade-offs giữa **synchronous và asynchronous communication** cũng như các pattern tích hợp như **pub/sub, point-to-point, streaming**.
-
-#### Ứng dụng công cụ hiện đại
-- Trực tiếp tìm hiểu về **Amazon Q Developer**, công cụ AI hỗ trợ SDLC từ lập kế hoạch đến maintenance.
-- Học cách **tự động hóa code transformation** và pilot serverless với **AWS Lambda**, từ đó nâng cao năng suất phát triển.
-
-#### Kết nối và trao đổi
-- Workshop tạo cơ hội trao đổi trực tiếp với các chuyên gia, đồng nghiệp và team business, giúp **nâng cao ngôn ngữ chung (ubiquitous language)** giữa business và tech.
-- Qua các ví dụ thực tế, tôi nhận ra tầm quan trọng của **business-first approach**, luôn bắt đầu từ nhu cầu kinh doanh thay vì chỉ tập trung vào công nghệ.
-
-#### Bài học rút ra
-- Việc áp dụng DDD và event-driven patterns giúp giảm **coupling**, tăng **scalability** và **resilience** cho hệ thống.
-- Chiến lược hiện đại hóa cần **phased approach** và đo lường **ROI**, không nên vội vàng chuyển đổi toàn bộ hệ thống.
-- Các công cụ AI như Amazon Q Developer có thể **boost productivity** nếu được tích hợp vào workflow phát triển hiện tại.
-
-#### Một số hình ảnh khi tham gia sự kiện
-* Thêm các hình ảnh của các bạn tại đây
-> Tổng thể, sự kiện không chỉ cung cấp kiến thức kỹ thuật mà còn giúp tôi thay đổi cách tư duy về thiết kế ứng dụng, hiện đại hóa hệ thống và phối hợp hiệu quả hơn giữa các team.
+### Ảnh sự kiện
+<img src="/images/Kicked_off.jpg" alt="Figure 1">

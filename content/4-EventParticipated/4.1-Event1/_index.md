@@ -5,121 +5,57 @@ chapter: false
 pre: " <b> 4.1. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy it verbatim** into your report, including this warning.
-{{% /notice %}}
-
-# Summary Report: “GenAI-powered App-DB Modernization workshop”
+# Summary Report: “Kick-off AWS First Cloud Journey Workforce - FPTU OJT FALL 2025”
 
 ### Event Objectives
 
-- Share best practices in modern application design
-- Introduce Domain-Driven Design (DDD) and event-driven architecture
-- Provide guidance on selecting the right compute services
-- Present AI tools to support the development lifecycle
+The primary objectives of the Kick-off event were:
 
-### Speakers
+* **Official Program Launch:** To formally initiate the AWS First Cloud Journey (FCJ) Workforce – Training on the Job (OJT FALL 2025) program for successfully admitted students.
+* **Career Orientation:** To provide students with strategic guidance and future career direction in Cloud Computing, DevOps, AI/ML, Security, and Data & Analytics from industry leaders.
+* **Knowledge & Inspiration:** To bridge the gap between academic knowledge and real-world technology, inspiring students to become high-quality AWS Builders for Vietnam.
+* **Networking:** To connect students with AWS experts, mentors, and the wider AWS Study Group community and AWS partner businesses.
 
-- **Jignesh Shah** – Director, Open Source Databases
-- **Erica Liu** – Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** – Assc. Specialist SA, Serverless Amazon Web Services
+---
+
+### Speakers 
+
+The event featured an impressive lineup of industry professionals, including key leaders and successful program alumni:
+
+| Role | Speaker | Title/Role | Company |
+| :--- | :--- | :--- | :--- |
+| **Opening** | Mr. Nguyễn Trần Phước Bảo | Head of Corporate Relations Dept. | University Representative |
+| **Keynote** | Mr. Nguyễn Gia Hưng | Head of Solutions Architect | AWS Vietnam |
+| **Industry Sharing** | Mr. Đỗ Huy Thắng | DevOps Lead | VNG |
+| **Alumni Sharing** | Mr. Danh Hoàng Hiếu Nghị | GenAI Engineer | Renova |
+| **Alumni Sharing** | Ms. Bùi Hồ Linh Nhi | AI Engineer | SoftwareOne |
+| **Alumni Sharing** | Mr. Phạm Nguyễn Hải Anh | Cloud Engineer | G-Asia Pacific |
+| **Alumni Sharing** | Mr. Nguyễn Đồng Thanh Hiệp | Principal Cloud Engineer | G-Asia Pacific |
+
+---
 
 ### Key Highlights
 
-#### Identifying the drawbacks of legacy application architecture
+* **Strategic Vision from AWS:** Mr. Nguyễn Gia Hưng provided an essential keynote on the **AWS First Cloud Journey** roadmap and the future direction of the Cloud industry.
+* **Practical Career Insights:** Sessions focused on high-demand roles like **DevOps** (VNG) and real-life experiences of a **Cloud Engineer** (G-Asia Pacific).
+* **Inspiring Alumni Stories:** Successful FCJ graduates shared their personal journeys, including transitioning "From First Cloud Journey to **GenAI Engineer**" (Renova) and navigating a career path as a "**She in Tech**" (SoftwareOne).
+* **Premier Venue:** The event was held at a prestigious location, the **Bitexco Financial Tower, Level 26**, providing a professional and motivating environment for the launch.
 
-- Long product release cycles → Lost revenue/missed opportunities  
-- Inefficient operations → Reduced productivity, higher costs  
-- Non-compliance with security regulations → Security breaches, loss of reputation  
-
-#### Transitioning to modern application architecture – Microservices
-
-Migrating to a modular system — each function is an **independent service** communicating via **events**, built on three core pillars:
-
-- **Queue Management**: Handle asynchronous tasks  
-- **Caching Strategy**: Optimize performance  
-- **Message Handling**: Flexible inter-service communication  
-
-#### Domain-Driven Design (DDD)
-
-- **Four-step method**: Identify domain events → arrange timeline → identify actors → define bounded contexts  
-- **Bookstore case study**: Demonstrates real-world DDD application  
-- **Context mapping**: 7 patterns for integrating bounded contexts  
-
-#### Event-Driven Architecture
-
-- **3 integration patterns**: Publish/Subscribe, Point-to-point, Streaming  
-- **Benefits**: Loose coupling, scalability, resilience  
-- **Sync vs async comparison**: Understanding the trade-offs  
-
-#### Compute Evolution
-
-- **Shared Responsibility Model**: EC2 → ECS → Fargate → Lambda  
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value  
-- **Functions vs Containers**: Criteria for appropriate choice  
-
-#### Amazon Q Developer
-
-- **SDLC automation**: From planning to maintenance  
-- **Code transformation**: Java upgrade, .NET modernization  
-- **AWS Transform agents**: VMware, Mainframe, .NET migration  
+---
 
 ### Key Takeaways
 
-#### Design Mindset
+* **High-Value Skills:** The program is designed to equip students with highly practical, **in-demand skills** in Cloud, AI, and DevOps, positioning them for immediate career success.
+* **Career Pathway:** Students were introduced to clear career paths and the necessary steps to become a certified and competent AWS Builder.
+* **The Importance of Community:** The emphasis was placed on leveraging the **AWS Study Group community** (over 47,000 members) for continuous learning and professional connection.
+* **Real-World Application:** Alumni presentations underscored the program's effectiveness as a **critical link** between theoretical knowledge and practical, international career opportunities.
 
-- **Business-first approach**: Always start from the business domain, not the technology  
-- **Ubiquitous language**: Importance of a shared vocabulary between business and tech teams  
-- **Bounded contexts**: Identifying and managing complexity in large systems  
-
-#### Technical Architecture
-
-- **Event storming technique**: Practical method for modeling business processes  
-- Use **event-driven communication** instead of synchronous calls  
-- **Integration patterns**: When to use sync, async, pub/sub, streaming  
-- **Compute spectrum**: Criteria for choosing between VM, containers, and serverless  
-
-#### Modernization Strategy
-
-- **Phased approach**: No rushing — follow a clear roadmap  
-- **7Rs framework**: Multiple modernization paths depending on the application  
-- **ROI measurement**: Cost reduction + business agility  
-
-### Applying to Work
-
-- **Apply DDD** to current projects: Event storming sessions with business teams  
-- **Refactor microservices**: Use bounded contexts to define service boundaries  
-- **Implement event-driven patterns**: Replace some sync calls with async messaging  
-- **Adopt serverless**: Pilot AWS Lambda for suitable use cases  
-- **Try Amazon Q Developer**: Integrate into the dev workflow to boost productivity  
+---
 
 ### Event Experience
 
-Attending the **“GenAI-powered App-DB Modernization”** workshop was extremely valuable, giving me a comprehensive view of modernizing applications and databases using advanced methods and tools. Key experiences included:
+The Kick-off was highly energetic and professional. The networking session provided invaluable opportunities for students to interact with speakers, mentors, and peers. The full agenda, spanning from the official opening to the final Q&A session, was executed smoothly, concluding with a memorable photo opportunity. Overall, the event successfully ignited excitement and provided a strong foundational orientation, officially marking the start of the students' journey toward becoming leading Cloud professionals.
 
-#### Learning from highly skilled speakers
-- Experts from AWS and major tech organizations shared **best practices** in modern application design.  
-- Through real-world case studies, I gained a deeper understanding of applying **DDD** and **Event-Driven Architecture** to large projects.  
+### Event photo
+<img src="/images/Kicked_off.jpg" alt="Figure 1">
 
-#### Hands-on technical exposure
-- Participating in **event storming** sessions helped me visualize how to **model business processes** into domain events.  
-- Learned how to **split microservices** and define **bounded contexts** to manage large-system complexity.  
-- Understood trade-offs between **synchronous and asynchronous communication** and integration patterns like **pub/sub, point-to-point, streaming**.  
-
-#### Leveraging modern tools
-- Explored **Amazon Q Developer**, an AI tool for SDLC support from planning to maintenance.  
-- Learned to **automate code transformation** and pilot serverless with **AWS Lambda** to improve productivity.  
-
-#### Networking and discussions
-- The workshop offered opportunities to exchange ideas with experts, peers, and business teams, enhancing the **ubiquitous language** between business and tech.  
-- Real-world examples reinforced the importance of the **business-first approach** rather than focusing solely on technology.  
-
-#### Lessons learned
-- Applying DDD and event-driven patterns reduces **coupling** while improving **scalability** and **resilience**.  
-- Modernization requires a **phased approach** with **ROI measurement**; rushing the process can be risky.  
-- AI tools like Amazon Q Developer can significantly **boost productivity** when integrated into the current workflow.  
-
-#### Some event photos
-*Add your event photos here*  
-
-> Overall, the event not only provided technical knowledge but also helped me reshape my thinking about application design, system modernization, and cross-team collaboration.

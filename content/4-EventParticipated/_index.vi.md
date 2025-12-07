@@ -5,41 +5,63 @@ chapter: false
 pre: " <b> 4. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
-> Trong phần này, các bạn cần liệt kê và mô tả chi tiết các sự kiện (event) mà mình đã tham gia trong suốt quá trình thực tập hoặc làm việc. 
-> 
-> Mỗi sự kiện nên được trình bày theo định dạng Event 1, Event 2, Event 3…, kèm theo các thông tin:
-> * Tên sự kiện
-> * Thời gian tổ chức
-> * Địa điểm (nếu có)
-> * Vai trò của bạn trong sự kiện (người tham dự, hỗ trợ tổ chức, diễn giả, v.v.)
-> * Mô tả ngắn gọn nội dung và hoạt động chính trong sự kiện
-> * Kết quả hoặc giá trị đạt được (bài học, kỹ năng mới, đóng góp cho nhóm/dự án)
-> * Việc liệt kê này giúp thể hiện rõ sự tham gia thực tế của bạn, cũng như các kỹ năng mềm và kinh nghiệm bạn đã tích lũy qua từng sự kiện.
+Trong suốt kỳ thực tập của mình, em đã tham gia sáu sự kiện. Mỗi sự kiện là một trải nghiệm đáng nhớ, cho em thêm kiến thức mới, thú vị và hữu ích, cùng với những món quà và những khoảnh khắc tuyệt vời.
 
 
-Trong quá trình thực tập, em đã tham gia 2 events, với mỗi event là một trải nghiệm đáng nhớ với những kiến thức mới, hay và bổ ích, cùng với đó là nhứng món quà và những khoảnh khắc rất tuyệt vời.
+### [Sự kiện 1](4.1-Event1/)
 
-### [Event 1](4.1-Event1/)
-&emsp;**Tên sự kiện:** GenAI-powered App-DB Modernization workshop
-
-&emsp;**Thời gian:** 09:00 ngày 13/08/2025
-
-&emsp;**Địa điểm:** Tầng 26, tòa nhà Bitexco, số 02 đường Hải Triều, phường Sài Gòn, thành phố Hồ Chí Minh
-
-&emsp;**Vai trò trong sự kiện:** Người tham dự 
+**Tên Sự kiện:** Khai giảng AWS FCJ Workforce - FPTU OJT FALL 2025 <br>
+**Ngày & Giờ:** Thứ Bảy, ngày 6 tháng 9 năm 2025, 8:30 AM - 12:00 AM <br>
+**Địa điểm:** Tầng 26, Tòa nhà Bitexco, 02 Hải Triều, Phường Bến Nghé, Thành phố Hồ Chí Minh <br>
+**Vai trò:** Người tham dự <br>
+**Mô tả:** Sự kiện khai giảng là sự kiện đầu tiên nhằm hỗ trợ sinh viên FPTU có sự chuẩn bị tốt cho Chương trình AWS FCJ Workforce trong Học kỳ Fall 2025. <br>
 
 
 
-### [Event 2](4.2-Event2/)
-&emsp;**Tên sự kiện:** GenAI-powered App-DB Modernization workshop
+### [Sự kiện 2](4.2-Event2/)
 
-&emsp;**Thời gian:** 09:00 ngày 13/08/2025
+**Tên Sự kiện:** Vietnam Cloud Day 2025: Ho Chi Minh City Connect Edition for Builders <br>
+**Ngày & Giờ:** Thứ Năm, ngày 18 tháng 9 năm 2025, 9:00 AM - 17:00 PM <br>
+**Địa điểm:** Tầng 26, Tòa nhà Bitexco, 02 Hải Triều, Phường Bến Nghé, Thành phố Hồ Chí Minh <br>
+**Vai trò:** Người tham dự <br>
+**Mô tả:** Sự kiện cung cấp góc nhìn toàn diện về hành trình chuyển đổi số trên đám mây của Việt Nam, với các cuộc thảo luận về Di chuyển hạ tầng, Hiện đại hóa, Bảo mật và phát triển dựa trên GenAI. <br>
 
-&emsp;**Địa điểm:** Tầng 26, tòa nhà Bitexco, số 02 đường Hải Triều, phường Sài Gòn, thành phố Hồ Chí Minh
 
-&emsp;**Vai trò trong sự kiện:** Người tham dự 
 
+### [Sự kiện 3](4.3-Event3/)
+
+**Tên Sự kiện:** Workshop Khoa học Dữ liệu trên AWS <br>
+**Ngày & Giờ:** Thứ Năm, ngày 16 tháng 10 năm 2025, 9:00 AM - 12:00 AM <br>
+**Địa điểm:** Trường Đại học FPT, Phường Linh Trung, Thành phố Thủ Đức <br>
+**Vai trò:** Người tham dự <br>
+**Mô tả:** Một buổi workshop để sinh viên làm quen với các dịch vụ AWS, Amazon SageMaker,...
+
+
+
+### [Sự kiện 4](4.4-Event4/)
+
+**Tên Sự kiện:** AWS Cloud Mastery Series \#1 - ​AI/ML/GenAI trên AWS <br>
+**Ngày & Giờ:** Thứ Bảy, ngày 15 tháng 11 năm 2025, 8:30 AM – 12:00 PM <br>
+**Địa điểm:** Tầng 26, Tòa nhà Bitexco, 02 Hải Triều, Phường Bến Nghé, Thành phố Hồ Chí Minh <br>
+**Vai trò:** Người tham dự <br>
+**Mô tả:** Workshop về việc sử dụng Amazon SageMaker cho các quy trình học máy truyền thống và Amazon Bedrock cho các trường hợp sử dụng trí tuệ nhân tạo tạo sinh.
+
+
+
+### [Sự kiện 5](4.5-Event5/)
+
+**Tên Sự kiện:** AWS Cloud Mastery Series \#2 - ​DevOps trên AWS <br>
+**Ngày & Giờ:** Thứ Hai, ngày 17 tháng 11 năm 2025, 8:30 AM – 5:00 PM <br>
+**Địa điểm:** Tầng 26, Tòa nhà Bitexco, 02 Hải Triều, Phường Bến Nghé, Thành phố Hồ Chí Minh <br>
+**Vai trò:** Người tham dự <br>
+**Mô tả:** Một buổi workshop chi tiết về các công cụ AWS DevOps, bao gồm quy trình CI/CD qua CodePipeline/CodeBuild/CodeDeploy, Cơ sở hạ tầng dưới dạng Mã (Infrastructure as Code) sử dụng CloudFormation và CDK, các dịch vụ container hóa, và giám sát & quan sát được (monitoring & observability) thông qua CloudWatch và X-Ray.
+
+
+
+### [Sự kiện 6](4.6-Event6/)
+
+**Tên Sự kiện:** AWS Cloud Mastery Series \#3 - ​Trụ cột Bảo mật AWS Well-Architected <br>
+**Ngày & Giờ:** Thứ Bảy, ngày 29 tháng 11 năm 2025, 08:30 AM – 12:00 PM <br>
+**Địa điểm:** Tầng 26, Tòa nhà Bitexco, 02 Hải Triều, Phường Bến Nghé, Thành phố Hồ Chí Minh <br>
+**Vai trò:** Người tham dự <br>
+**Mô tả:** Phiên học chuyên sâu buổi sáng nghiên cứu kỹ lưỡng Trụ cột Bảo mật của Khung AWS Well-Architected, đề cập đến năm lĩnh vực bảo mật cốt lõi của nó: Quản lý Danh tính và Truy cập (Identity and Access Management), Phát hiện (Detection), Bảo vệ Cơ sở hạ tầng (Infrastructure Protection), Bảo vệ Dữ liệu (Data Protection), và Ứng phó Sự cố (Incident Response).

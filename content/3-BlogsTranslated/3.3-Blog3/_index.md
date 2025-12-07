@@ -4,122 +4,39 @@ weight: 1
 chapter: false
 pre: " <b> 3.3. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy verbatim** for your report, including this warning.
-{{% /notice %}}
 
-# Getting Started with Healthcare Data Lakes: Using Microservices
+# Công bố tích hợp lưu trữ của bên thứ ba AWS Outposts với Dell và HPE
 
-Data lakes can help hospitals and healthcare facilities turn data into business insights, maintain business continuity, and protect patient privacy. A **data lake** is a centralized, managed, and secure repository to store all your data, both in its raw and processed forms for analysis. Data lakes allow you to break down data silos and combine different types of analytics to gain insights and make better business decisions.
+bởi Micah Walter | vào 30 THÁNG 9 NĂM 2025 | [Chia sẻ](https://aws.amazon.com/blogs/aws/announcing-aws-outposts-third-party-storage-integration-with-dell-and-hpe/#)
 
-This blog post is part of a larger series on getting started with setting up a healthcare data lake. In my final post of the series, *“Getting Started with Healthcare Data Lakes: Diving into Amazon Cognito”*, I focused on the specifics of using Amazon Cognito and Attribute Based Access Control (ABAC) to authenticate and authorize users in the healthcare data lake solution. In this blog, I detail how the solution evolved at a foundational level, including the design decisions I made and the additional features used. You can access the code samples for the solution in this Git repo for reference.
+[Công bố tích hợp lưu trữ của bên thứ ba AWS Outposts với Dell và HPE.mp3](https://drive.google.com/file/d/15nyTBIdT7wNysfbQ74ONW-FnNivnbeL9/view?usp=drive_link)
 
----
+Kể từ khi [công bố giá đỡ AWS Outposts thế hệ thứ hai](https://aws.amazon.com/blogs/aws/announcing-second-generation-aws-outposts-racks-with-breakthrough-performance-and-scalability-on-premises/) vào tháng 4 với hiệu suất và khả năng mở rộng đột phá, chúng tôi đã liên tục đổi mới vì lợi ích của khách hàng tại biên giới đám mây. Hôm nay, chúng tôi đang mở rộng chương trình tích hợp lưu trữ của bên thứ ba [AWS Outposts để bao gồm các hệ thống ](https://aws.amazon.com/outposts/)[Dell PowerStore](https://www.dell.com/en-us/shop/storage-servers-and-networking-for-business/sf/power-store) và [HPE Alletra Storage MP B10000](https://www.hpe.com/us/en/storage/alletra.html) , gia nhập danh sách các tích hợp hiện có của chúng tôi với [mảng lưu trữ doanh nghiệp tại chỗ NetApp](https://www.netapp.com/data-management/ontap-data-management-software/) và [Pure Storage FlashArray](https://www.purestorage.com/products/nvme/flasharray-x.html) . Chương trình này giúp khách hàng dễ dàng sử dụng AWS Outposts với mảng lưu trữ của bên thứ ba thông qua công cụ gốc của AWS. Việc tích hợp giải pháp này đặc biệt quan trọng đối với các tổ chức di chuyển khối lượng công việc VMware sang AWS, những tổ chức cần duy trì cơ sở hạ tầng lưu trữ hiện có trong quá trình chuyển đổi và đối với những tổ chức phải đáp ứng các yêu cầu nghiêm ngặt về lưu trữ dữ liệu bằng cách giữ dữ liệu tại chỗ trong khi sử dụng các dịch vụ AWS.
 
-## Architecture Guidance
+<img src="/images/Blog3_Figure1.png" alt="Figure 1">
 
-The main change since the last presentation of the overall architecture is the decomposition of a single service into a set of smaller services to improve maintainability and flexibility. Integrating a large volume of diverse healthcare data often requires specialized connectors for each format; by keeping them encapsulated separately as microservices, we can add, remove, and modify each connector without affecting the others. The microservices are loosely coupled via publish/subscribe messaging centered in what I call the “pub/sub hub.”
 
-This solution represents what I would consider another reasonable sprint iteration from my last post. The scope is still limited to the ingestion and basic parsing of **HL7v2 messages** formatted in **Encoding Rules 7 (ER7)** through a REST interface.
+Thông báo này được xây dựng dựa trên hai cột mốc quan trọng về tích hợp lưu trữ mà chúng tôi đã đạt được trong năm qua. Vào tháng 12 năm 2024, chúng tôi đã giới thiệu [khả năng gắn khối dữ liệu từ](https://aws.amazon.com/blogs/compute/new-simplifying-the-use-of-third-party-block-storage-with-aws-outposts/) các mảng lưu trữ của bên thứ ba vào các phiên bản Amazon EC2 trên Outposts trực tiếp thông qua AWS Management Console. Sau đó, vào tháng 7 năm 2025, chúng tôi đã cho phép [khởi động các phiên bản Amazon EC2 trực tiếp](https://aws.amazon.com/blogs/compute/deploying-external-boot-volumes-with-aws-outposts/) từ các mảng lưu trữ ngoài này. Giờ đây, với sự bổ sung của Dell và HPE, khách hàng có nhiều lựa chọn hơn về cách tích hợp các khoản đầu tư lưu trữ tại chỗ của mình với [AWS Outposts](https://aws.amazon.com/outposts/) .
 
-**The solution architecture is now as follows:**
+## Khả năng tích hợp lưu trữ nâng cao
 
-> *Figure 1. Overall architecture; colored boxes represent distinct services.*
+Tích hợp lưu trữ của bên thứ ba của chúng tôi hỗ trợ cả dữ liệu và ổ đĩa khởi động, cung cấp hai phương thức khởi động: iSCSI SANboot và Localboot. Tùy chọn iSCSI SANboot cho phép cả ổ đĩa khởi động chỉ đọc và đọc-ghi, trong khi Localboot hỗ trợ ổ đĩa khởi động chỉ đọc sử dụng giao thức iSCSI hoặc NVMe-over-TCP. Với phương pháp toàn diện này, khách hàng có thể quản lý tập trung tài nguyên lưu trữ của mình trong khi vẫn duy trì trải nghiệm kết hợp nhất quán mà Outposts cung cấp.
 
----
+Thông qua Trình hướng dẫn Khởi chạy Phiên bản [Amazon EC2](https://aws.amazon.com/ec2/) trong AWS Management Console, khách hàng có thể cấu hình phiên bản của mình để sử dụng bộ nhớ ngoài từ bất kỳ đối tác nào được chúng tôi hỗ trợ. Đối với ổ đĩa khởi động, chúng tôi cung cấp [các AMI](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AMIs.html) đã được AWS xác minh cho [Windows Server 2022](https://www.microsoft.com/en-us/windows-server) và [Red Hat Enterprise Linux 9](https://www.redhat.com/en/technologies/linux-platforms/enterprise-linux) , với các tập lệnh tự động hóa có sẵn thông qua [AWS Samples](https://github.com/aws-samples/sample-outposts-third-party-storage-integration) để đơn giản hóa quy trình thiết lập.
 
-While the term *microservices* has some inherent ambiguity, certain traits are common:  
-- Small, autonomous, loosely coupled  
-- Reusable, communicating through well-defined interfaces  
-- Specialized to do one thing well  
-- Often implemented in an **event-driven architecture**
+## Hỗ trợ nhiều cấu hình Outposts khác nhau
 
-When determining where to draw boundaries between microservices, consider:  
-- **Intrinsic**: technology used, performance, reliability, scalability  
-- **Extrinsic**: dependent functionality, rate of change, reusability  
-- **Human**: team ownership, managing *cognitive load*
+Tất cả các tính năng tích hợp lưu trữ của bên thứ ba đều được hỗ trợ trên máy chủ Outposts 2U và cả hai thế hệ tủ rack Outposts. Việc hỗ trợ tủ rack Outposts thế hệ thứ hai cho phép khách hàng kết hợp hiệu suất nâng cao của các phiên bản EC2 mới nhất của chúng tôi trên Outposts—bao gồm gấp đôi vCPU, bộ nhớ và băng thông mạng—với các giải pháp lưu trữ ưa thích của họ. Việc tích hợp này hoạt động liền mạch với cả khả năng mở rộng mạng được đơn giản hóa mới của chúng tôi và các phiên bản Amazon EC2 chuyên dụng được thiết kế cho khối lượng công việc có độ trễ cực thấp và thông lượng cao.
 
----
+## Những điều cần biết
 
-## Technology Choices and Communication Scope
+Khách hàng có thể bắt đầu sử dụng các tính năng này ngay hôm nay với các triển khai Outposts hiện có hoặc khi đặt hàng Outposts mới thông qua [Bảng điều khiển Quản lý AWS](https://aws.amazon.com/console/) . Nếu bạn đang sử dụng tích hợp lưu trữ của bên thứ ba với máy chủ Outposts, bạn có thể nhờ nhân viên tại chỗ hoặc nhà cung cấp CNTT bên thứ ba cài đặt máy chủ cho bạn. Sau khi máy chủ Outposts được kết nối với mạng của bạn, AWS sẽ cung cấp tài nguyên tính toán và lưu trữ từ xa để bạn có thể bắt đầu khởi chạy ứng dụng. Đối với việc triển khai tủ rack Outposts, quy trình bao gồm việc thiết lập, trong đó các kỹ thuật viên AWS sẽ xác minh tình trạng cơ sở và kết nối mạng trước khi lắp đặt và kích hoạt tủ rack. Các đối tác lưu trữ sẽ hỗ trợ triển khai các thành phần lưu trữ của bên thứ ba.
 
-| Communication scope                       | Technologies / patterns to consider                                                        |
-| ----------------------------------------- | ------------------------------------------------------------------------------------------ |
-| Within a single microservice              | Amazon Simple Queue Service (Amazon SQS), AWS Step Functions                               |
-| Between microservices in a single service | AWS CloudFormation cross-stack references, Amazon Simple Notification Service (Amazon SNS) |
-| Between services                          | Amazon EventBridge, AWS Cloud Map, Amazon API Gateway                                      |
+Việc tích hợp lưu trữ của bên thứ ba cho Outposts với tất cả các nhà cung cấp lưu trữ tương thích đều được cung cấp miễn phí tại tất cả các Khu vực AWS hỗ trợ Outposts. Xem phần Câu hỏi thường gặp về [máy chủ Outposts](https://aws.amazon.com/outposts/servers/faqs/) và [tủ rack Outposts](https://aws.amazon.com/outposts/rack/faqs/) để biết danh sách mới nhất các Khu vực được hỗ trợ.
 
----
+Việc mở rộng chương trình tích hợp lưu trữ của bên thứ ba Outposts thể hiện cam kết liên tục của chúng tôi trong việc cung cấp các giải pháp đám mây lai linh hoạt, cấp doanh nghiệp, đáp ứng mọi nhu cầu của khách hàng trong hành trình chuyển đổi lên đám mây. Để tìm hiểu thêm về khả năng này và các nhà cung cấp lưu trữ được chúng tôi hỗ trợ, vui lòng truy cập [trang đối tác AWS Outposts](https://aws.amazon.com/outposts/partners) và tài liệu kỹ thuật của chúng tôi dành cho [máy chủ Outposts](https://docs.aws.amazon.com/outposts/latest/server-userguide/outpost-third-party-block-storage.html) , [tủ rack Outposts thế hệ thứ hai](https://docs.aws.amazon.com/outposts/latest/network-userguide/outpost-third-party-block-storage.html) và [tủ rack Outposts thế hệ đầu tiên.](https://docs.aws.amazon.com/outposts/latest/userguide/outpost-third-party-block-storage.html) Để tìm hiểu thêm về các giải pháp đối tác, vui lòng xem [bài viết về tích hợp Dell PowerStore với AWS Outposts](https://www.dell.com/en-us/blog/unleashing-hybrid-cloud-power-dell-powerstore-now-validated-for-aws-outposts/) và [bài viết về tích hợp HPE Alletra Storage MP B10000 với AWS Outposts](https://community.hpe.com/t5/around-the-storage-block/hpe-and-aws-extend-the-value-of-aws-outposts-with-hpe-alletra-mp/ba-p/7255845) .
 
-## The Pub/Sub Hub
+## Về tác giả
 
-Using a **hub-and-spoke** architecture (or message broker) works well with a small number of tightly related microservices.  
-- Each microservice depends only on the *hub*  
-- Inter-microservice connections are limited to the contents of the published message  
-- Reduces the number of synchronous calls since pub/sub is a one-way asynchronous *push*
+Micah Walter  Micah Walter là Kiến trúc sư Giải pháp Cấp cao, chuyên hỗ trợ khách hàng doanh nghiệp tại khu vực Thành phố New York và các khu vực lân cận. Anh tư vấn cho các giám đốc điều hành, kỹ sư và kiến ​​trúc sư trong từng bước trên hành trình chuyển đổi sang điện toán đám mây, với trọng tâm sâu sắc vào tính bền vững và thiết kế thực tế. Trong thời gian rảnh rỗi, Micah thích hoạt động ngoài trời, chụp ảnh và chơi đùa cùng con cái trong nhà.
 
-Drawback: **coordination and monitoring** are needed to avoid microservices processing the wrong message.
-
----
-
-## Core Microservice
-
-Provides foundational data and communication layer, including:  
-- **Amazon S3** bucket for data  
-- **Amazon DynamoDB** for data catalog  
-- **AWS Lambda** to write messages into the data lake and catalog  
-- **Amazon SNS** topic as the *hub*  
-- **Amazon S3** bucket for artifacts such as Lambda code
-
-> Only allow indirect write access to the data lake through a Lambda function → ensures consistency.
-
----
-
-## Front Door Microservice
-
-- Provides an API Gateway for external REST interaction  
-- Authentication & authorization based on **OIDC** via **Amazon Cognito**  
-- Self-managed *deduplication* mechanism using DynamoDB instead of SNS FIFO because:  
-  1. SNS deduplication TTL is only 5 minutes  
-  2. SNS FIFO requires SQS FIFO  
-  3. Ability to proactively notify the sender that the message is a duplicate  
-
----
-
-## Staging ER7 Microservice
-
-- Lambda “trigger” subscribed to the pub/sub hub, filtering messages by attribute  
-- Step Functions Express Workflow to convert ER7 → JSON  
-- Two Lambdas:  
-  1. Fix ER7 formatting (newline, carriage return)  
-  2. Parsing logic  
-- Result or error is pushed back into the pub/sub hub  
-
----
-
-## New Features in the Solution
-
-### 1. AWS CloudFormation Cross-Stack References
-Example *outputs* in the core microservice:
-```yaml
-Outputs:
-  Bucket:
-    Value: !Ref Bucket
-    Export:
-      Name: !Sub ${AWS::StackName}-Bucket
-  ArtifactBucket:
-    Value: !Ref ArtifactBucket
-    Export:
-      Name: !Sub ${AWS::StackName}-ArtifactBucket
-  Topic:
-    Value: !Ref Topic
-    Export:
-      Name: !Sub ${AWS::StackName}-Topic
-  Catalog:
-    Value: !Ref Catalog
-    Export:
-      Name: !Sub ${AWS::StackName}-Catalog
-  CatalogArn:
-    Value: !GetAtt Catalog.Arn
-    Export:
-      Name: !Sub ${AWS::StackName}-CatalogArn
