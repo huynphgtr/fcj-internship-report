@@ -5,102 +5,110 @@ chapter : false
 pre : " <b> 5.3.2 </b> "
 ---
 
-## PHẦN 2: THIẾT LẬP MÔI TRƯỜNG LOCAL
+### Bước 1: Khởi tạo Project & Cài đặt Thư viện
 
-### Bước 1: Khởi tạo Project
-
-Tạo thư mục và cài đặt các thư viện cốt lõi.
+Tạo thư mục dự án và cài đặt tất cả các dependencies cốt lõi cần thiết.
 
 ```bash
-
+# Tạo thư mục chính cho Backend
 mkdir my-serverless-backend && cd my-serverless-backend
 
+# Khởi tạo gói Node.js
 npm init -y
 
+# Cài đặt Dependencies chính: Express, Prisma Client, Serverless-HTTP, v.v.
 npm install express cors dotenv @prisma/client axios serverless-http
 
+# Cài đặt Dependencies Phát triển: TypeScript, Types cho Node/Express, Prisma CLI, Serverless-Offline
 npm install -D typescript @types/node @types/express serverless-offline prisma serverless-dotenv-plugin
-
-npx tsc --init
-
 ```
 
+### Bước 2: Thiết lập TypeScript & Cấu trúc Thư mục
 
-### Bước 2: Cấu trúc lại Code (Express -> Lambda)
+Cấu hình TypeScript và tạo cấu trúc thư mục tiêu chuẩn.
 
-Khác với server truyền thống, Lambda không "lắng nghe" cổng.
+1.  **Khởi tạo `tsconfig.json`:**
+    ```bash
+    npx tsc --init
+    ```
+2.  **Chỉnh sửa `tsconfig.json`:** Mở file `tsconfig.json` và điều chỉnh các thiết lập sau để đảm bảo mã nguồn Node.js hiện đại và tương thích với Lambda:
+      * `"target": "ES2020"` (Hoặc mới hơn)
+      * `"module": "commonjs"`
+      * `"outDir": "./dist"` (Đầu ra của mã đã biên dịch)
+      * `"rootDir": "./src"` (Thư mục chứa mã nguồn)
+      * `"esModuleInterop": true`
+      * `"strict": true`
+3.  **Tạo Cấu trúc Thư mục:**
+    ```bash
+    mkdir src src/routes src/services src/controllers
+    ```
 
-**File `src/app.ts`:**
+### Bước 3: Cấu trúc lại Code (Express -> Lambda)
 
-```typescript
+Vì Lambda không "lắng nghe" cổng thông thường, chúng ta dùng `serverless-http` để đóng gói Express.
 
-import express from 'express';
+  * **File `src/app.ts` (Core Express App):**
 
-import cors from 'cors';
+    ```typescript
+    import express from 'express';
+    import cors from 'cors';
+    import routes from './routes/index'; // Thay đổi thành index nếu bạn dùng routes/index.ts
 
-import routes from './routes'; 
+    const app = express();
 
-const app = express();
+    // 1. Middlewares cơ bản
+    app.use(cors({ origin: process.env.FRONTEND_URL || '*' }));
+    app.use(express.json());
 
-app.use(cors({ origin: process.env.FRONTEND_URL || '*' }));
+    // 2. Định tuyến API (Endpoint chính sẽ là /api/...)
+    app.use('/api', routes);
 
-app.use(express.json());
+    // QUAN TRỌNG: Không dùng app.listen(), loại bỏ logic web server truyền thống.
+    export default app;
+    ```
 
-app.use('/api', routes);
+  * **File `src/handler.ts` (Cầu nối Lambda):**
 
-// QUAN TRỌNG: Không dùng app.listen()
+    ```typescript
+    import serverless from "serverless-http";
+    import app from "./app";
 
-export default app;
+    // Xuất handler chính mà AWS Lambda sẽ gọi
+    export const handler = serverless(app);
+    ```
 
-```
+### Bước 4: Cấu hình Prisma & Kết nối NeonDB 
 
+Để kết nối với **NeonDB** và đảm bảo **Prisma Client** hoạt động trên môi trường Linux của AWS Lambda, cần cấu hình `binaryTargets`.
 
+1.  **Tạo File Schema & Cấu hình `binaryTargets`:**
+    ```bash
+    npx prisma init
+    ```
+    *Mở file `prisma/schema.prisma`* và thêm cấu hình:
+    ```prisma
+    generator client {
+      provider        = "prisma-client-js"
+      // native: Cho máy dev (Mac/Win)
+      // rhel-openssl-3.0.x: Cho AWS Lambda (Node 20)
+      binaryTargets   = ["native", "rhel-openssl-3.0.x"] 
+    }
 
-**File `src/handler.ts` (Cầu nối):**
+    datasource db {
+      provider = "postgresql"
+      url      = env("DATABASE_URL")
+    }
 
-```typescript
+    // ... model definitions (User, Partner, Reminder, v.v.)
+    ```
+2.  **Tạo file `.env` Local:** Tạo file `.env` và dán chuỗi kết nối **NeonDB** của bạn vào.
+    ```env
+    # Lấy chuỗi kết nối PostgreSQL từ Neon Console
+    DATABASE_URL="postgresql://[user]:[password]@[endpoint]/[dbname]?sslmode=require"
+    ```
+3.  **Generate Prisma Client:** Chạy lệnh sau để tạo Prisma Client và tải xuống các binary cần thiết.
+    ```bash
+    npx prisma generate
+    ```
 
-import serverless from "serverless-http";
-
-import app from "./app";
-
-export const handler = serverless(app);
-
-```
-
-
-
-### Bước 3: Cấu hình Prisma (Quan trọng)
-
-Để Prisma chạy được trên AWS Lambda (Linux), cần cấu hình `binaryTargets`.
-
-
-
-**File `prisma/schema.prisma`:**
-
-```prisma
-
-generator client {
-
-  provider      = "prisma-client-js"
-
-  // native: Cho máy dev (Mac/Win)
-
-  // rhel-openssl-3.0.x: Cho AWS Lambda (Node 20)
-
-  binaryTargets = ["native", "rhel-openssl-3.0.x"]
-
-}
-
-// ... model definitions
-
-```
-
-*Chạy lệnh:* `npx prisma generate`
-
-
-
-
-
-
-
+**Hoàn tất:** Giờ đây, môi trường local của bạn đã sẵn sàng. Bạn có thể biên dịch code (`npm run build`) và chạy thử nghiệm cục bộ với `serverless-offline`.
