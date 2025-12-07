@@ -5,7 +5,7 @@ chapter : false
 pre : " <b> 5.3.7 </b> "
 ---
 
-## PHẦN 7: EMAIL & DOMAIN (AWS SES)
+## PHẦN 7: EMAIL (AWS SES)
 
 
 
