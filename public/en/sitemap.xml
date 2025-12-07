@@ -364,18 +364,6 @@
                 href="http://localhost:1313/repo-name/5-workshop/"
                 />
   </url><url>
-    <loc>http://localhost:1313/repo-name/5-workshop/5.6-cleanup/</loc>
-    <xhtml:link
-                rel="alternate"
-                hreflang="vi"
-                href="http://localhost:1313/repo-name/vi/5-workshop/5.6-cleanup/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="http://localhost:1313/repo-name/5-workshop/5.6-cleanup/"
-                />
-  </url><url>
     <loc>http://localhost:1313/repo-name/1-worklog/1.1-week1/260910-installhugo/</loc>
   </url><url>
     <loc>http://localhost:1313/repo-name/6-self-evaluation/</loc>
@@ -400,6 +388,102 @@
                 rel="alternate"
                 hreflang="en"
                 href="http://localhost:1313/repo-name/7-feedback/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/repo-name/5-workshop/5.3-backend-development/5.3.1-prepare/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="vi"
+                href="http://localhost:1313/repo-name/vi/5-workshop/5.3-backend-development/5.3.1-prepare/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/repo-name/5-workshop/5.3-backend-development/5.3.1-prepare/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/repo-name/5-workshop/5.3-backend-development/5.3.2-set-up/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="vi"
+                href="http://localhost:1313/repo-name/vi/5-workshop/5.3-backend-development/5.3.2-set-up/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/repo-name/5-workshop/5.3-backend-development/5.3.2-set-up/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/repo-name/5-workshop/5.3-backend-development/5.3.3-configure-serverless/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="vi"
+                href="http://localhost:1313/repo-name/vi/5-workshop/5.3-backend-development/5.3.3-configure-serverless/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/repo-name/5-workshop/5.3-backend-development/5.3.3-configure-serverless/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/repo-name/5-workshop/5.3-backend-development/5.3.4-aws-ssm/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="vi"
+                href="http://localhost:1313/repo-name/vi/5-workshop/5.3-backend-development/5.3.4-aws-ssm/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/repo-name/5-workshop/5.3-backend-development/5.3.4-aws-ssm/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/repo-name/5-workshop/5.3-backend-development/5.3.5-cicd/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="vi"
+                href="http://localhost:1313/repo-name/vi/5-workshop/5.3-backend-development/5.3.5-cicd/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/repo-name/5-workshop/5.3-backend-development/5.3.5-cicd/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/repo-name/5-workshop/5.3-backend-development/5.3.6-microservice/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="vi"
+                href="http://localhost:1313/repo-name/vi/5-workshop/5.3-backend-development/5.3.6-microservice/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/repo-name/5-workshop/5.3-backend-development/5.3.6-microservice/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/repo-name/5-workshop/5.3-backend-development/5.4.7-email/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="vi"
+                href="http://localhost:1313/repo-name/vi/5-workshop/5.3-backend-development/5.4.7-email/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/repo-name/5-workshop/5.3-backend-development/5.4.7-email/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/repo-name/5-workshop/5.3-backend-development/5.4.8-summary/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="vi"
+                href="http://localhost:1313/repo-name/vi/5-workshop/5.3-backend-development/5.4.8-summary/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/repo-name/5-workshop/5.3-backend-development/5.4.8-summary/"
                 />
   </url><url>
     <loc>http://localhost:1313/repo-name/categories/</loc>
