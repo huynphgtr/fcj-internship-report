@@ -424,6 +424,18 @@
                 href="http://localhost:1313/repo-name/5-workshop/"
                 />
   </url><url>
+    <loc>http://localhost:1313/repo-name/5-workshop/5.3-backend-development/5.3.6-microservice/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="vi"
+                href="http://localhost:1313/repo-name/vi/5-workshop/5.3-backend-development/5.3.6-microservice/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/repo-name/5-workshop/5.3-backend-development/5.3.6-microservice/"
+                />
+  </url><url>
     <loc>http://localhost:1313/repo-name/1-worklog/1.1-week1/260910-installhugo/</loc>
   </url><url>
     <loc>http://localhost:1313/repo-name/6-self-evaluation/</loc>
@@ -438,30 +450,6 @@
                 href="http://localhost:1313/repo-name/6-self-evaluation/"
                 />
   </url><url>
-    <loc>http://localhost:1313/repo-name/7-feedback/</loc>
-    <xhtml:link
-                rel="alternate"
-                hreflang="vi"
-                href="http://localhost:1313/repo-name/vi/7-feedback/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="http://localhost:1313/repo-name/7-feedback/"
-                />
-  </url><url>
-    <loc>http://localhost:1313/repo-name/5-workshop/5.3-backend-development/5.3.6-microservice/</loc>
-    <xhtml:link
-                rel="alternate"
-                hreflang="vi"
-                href="http://localhost:1313/repo-name/vi/5-workshop/5.3-backend-development/5.3.6-microservice/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="http://localhost:1313/repo-name/5-workshop/5.3-backend-development/5.3.6-microservice/"
-                />
-  </url><url>
     <loc>http://localhost:1313/repo-name/5-workshop/5.3-backend-development/5.4.7-email/</loc>
     <xhtml:link
                 rel="alternate"
@@ -472,6 +460,18 @@
                 rel="alternate"
                 hreflang="en"
                 href="http://localhost:1313/repo-name/5-workshop/5.3-backend-development/5.4.7-email/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/repo-name/7-feedback/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="vi"
+                href="http://localhost:1313/repo-name/vi/7-feedback/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/repo-name/7-feedback/"
                 />
   </url><url>
     <loc>http://localhost:1313/repo-name/5-workshop/5.3-backend-development/5.4.8-summary/</loc>
