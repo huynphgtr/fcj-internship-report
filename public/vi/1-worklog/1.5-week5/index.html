@@ -15,21 +15,21 @@
     <title>Worklog Tuần 5 :: Báo cáo thực tập</title>
 
     
-    <link href="../../../css/nucleus.css?1765267036" rel="stylesheet">
-    <link href="../../../css/fontawesome-all.min.css?1765267036" rel="stylesheet">
-    <link href="../../../css/hybrid.css?1765267036" rel="stylesheet">
-    <link href="../../../css/featherlight.min.css?1765267036" rel="stylesheet">
-    <link href="../../../css/perfect-scrollbar.min.css?1765267036" rel="stylesheet">
-    <link href="../../../css/auto-complete.css?1765267036" rel="stylesheet">
-    <link href="../../../css/atom-one-dark-reasonable.css?1765267036" rel="stylesheet">
-    <link href="../../../css/theme.css?1765267036" rel="stylesheet">
-    <link href="../../../css/hugo-theme.css?1765267036" rel="stylesheet">
+    <link href="../../../css/nucleus.css?1765268387" rel="stylesheet">
+    <link href="../../../css/fontawesome-all.min.css?1765268387" rel="stylesheet">
+    <link href="../../../css/hybrid.css?1765268387" rel="stylesheet">
+    <link href="../../../css/featherlight.min.css?1765268387" rel="stylesheet">
+    <link href="../../../css/perfect-scrollbar.min.css?1765268387" rel="stylesheet">
+    <link href="../../../css/auto-complete.css?1765268387" rel="stylesheet">
+    <link href="../../../css/atom-one-dark-reasonable.css?1765268387" rel="stylesheet">
+    <link href="../../../css/theme.css?1765268387" rel="stylesheet">
+    <link href="../../../css/hugo-theme.css?1765268387" rel="stylesheet">
     
-    <link href="../../../css/theme-workshop.css?1765267036" rel="stylesheet">
+    <link href="../../../css/theme-workshop.css?1765268387" rel="stylesheet">
     
     
 
-    <script src="../../../js/jquery-3.3.1.min.js?1765267036"></script>
+    <script src="../../../js/jquery-3.3.1.min.js?1765268387"></script>
 
     <style>
       :root #header + #content > #left > #rlblock_left{
@@ -88,14 +88,14 @@
     <span data-search-clear=""><i class="fas fa-times"></i></span>
 </div>
 
-<script type="text/javascript" src="../../../js/lunr.min.js?1765267036"></script>
-<script type="text/javascript" src="../../../js/auto-complete.js?1765267036"></script>
+<script type="text/javascript" src="../../../js/lunr.min.js?1765268387"></script>
+<script type="text/javascript" src="../../../js/auto-complete.js?1765268387"></script>
 <script type="text/javascript">
     
         var baseurl = "http:\/\/localhost:1313\/repo-name\/\/vi";
     
 </script>
-<script type="text/javascript" src="../../../js/search.js?1765267036"></script>
+<script type="text/javascript" src="../../../js/search.js?1765268387"></script>
  
   </div>
 
@@ -1189,6 +1189,7 @@
         <li><a href="#mục-tiêu-tuần-5">Mục tiêu tuần 5:</a></li>
         <li><a href="#các-công-việc-cần-triển-khai-trong-tuần-này">Các công việc cần triển khai trong tuần này:</a></li>
         <li><a href="#kết-quả-đạt-được-tuần-5">Kết quả đạt được tuần 5:</a></li>
+        <li><a href="#bài-học-rút-ra">BÀI HỌC RÚT RA</a></li>
       </ul>
     </li>
   </ul>
@@ -1215,113 +1216,88 @@
 
 
 
-	
-<div
-  class="notices warning"
-  
->
-  <p>⚠️ <strong>Lưu ý:</strong> Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng <strong>không sao chép nguyên văn</strong> cho bài báo cáo của bạn kể cả warning này.</p>
-
-</div>
-
-<h3 id="mục-tiêu-tuần-5">Mục tiêu tuần 5:</h3>
+	<h3 id="mục-tiêu-tuần-5">Mục tiêu tuần 5:</h3>
 <ul>
-<li>Kết nối, làm quen với các thành viên trong First Cloud Journey.</li>
-<li>Hiểu dịch vụ AWS cơ bản, cách dùng console &amp; CLI.</li>
+<li>Hiểu rõ và thực hành quy chuẩn phân loại tài nguyên bằng Tagging, quản lý nhóm tài nguyên tập trung với AWS Resource Groups và thao tác qua AWS CLI.</li>
+<li>Triển khai kiến trúc Serverless Automation sử dụng AWS Lambda và Amazon EventBridge để tự động hóa quy trình Bật/Tắt hạ tầng nhằm tối ưu chi phí, kết hợp tích hợp thông báo về Slack.</li>
+<li>Xây dựng hệ thống giám sát trực quan (Monitoring Dashboard) tự chủ bằng Grafana trên EC2, thiết lập kết nối bảo mật tới Amazon CloudWatch thông qua IAM.</li>
 </ul>
 <h3 id="các-công-việc-cần-triển-khai-trong-tuần-này">Các công việc cần triển khai trong tuần này:</h3>
 <table>
   <thead>
       <tr>
-          <th>Thứ</th>
-          <th>Công việc</th>
-          <th>Ngày bắt đầu</th>
-          <th>Ngày hoàn thành</th>
-          <th>Nguồn tài liệu</th>
+          <th style="text-align: left">Thứ</th>
+          <th style="text-align: left">Công việc</th>
+          <th style="text-align: left">Ngày bắt đầu</th>
+          <th style="text-align: left">Ngày hoàn thành</th>
+          <th style="text-align: left">Nguồn tài liệu</th>
       </tr>
   </thead>
   <tbody>
       <tr>
-          <td>2</td>
-          <td>- Làm quen với các thành viên FCJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập</td>
-          <td>11/08/2025</td>
-          <td>11/08/2025</td>
-          <td></td>
+          <td style="text-align: left">2</td>
+          <td style="text-align: left">CHỦ ĐỀ: QUẢN LÝ TÀI NGUYÊN HIỆU QUẢ VỚI TAG &amp; RESOURCE GROUPS <br> - Lý thuyết nền tảng: <br>  + Định nghĩa Tag (Key-Value) và các chiến lược phân loại tài nguyên (Owner, Environment, Cost Center). <br>  + Cơ chế hoạt động của AWS Resource Groups: Gom nhóm dựa trên Tag hoặc CloudFormation Stack để quản lý tập trung. <br> - <strong>Thực hành:</strong> <br>  + Thao tác gắn thẻ (Tagging): Khởi tạo EC2 Instance kèm Tag, thực hiện thêm/xóa Tag hàng loạt (Bulk actions) trên Console. <br>  + Sử dụng AWS CLI: Thực hành lệnh <code>create-tags</code> và lọc tài nguyên qua CLI. <br>  + Quản lý nhóm: Tạo Resource Group (Tag-based) để lọc các Instance theo bộ phận Marketing và dọn dẹp tài nguyên sau Lab.</td>
+          <td style="text-align: left">06/10/2025</td>
+          <td style="text-align: left">06/10/2025</td>
+          <td style="text-align: left"><a href="https://cloudjourney.awsstudygroup.com/">https://cloudjourney.awsstudygroup.com/</a></td>
       </tr>
       <tr>
-          <td>3</td>
-          <td>- Tìm hiểu AWS và các loại dịch vụ <br>  + Compute <br>  + Storage <br>  + Networking <br>  + Database <br>  + &hellip; <br></td>
-          <td>12/08/2025</td>
-          <td>12/08/2025</td>
-          <td><a href="https://cloudjourney.awsstudygroup.com/">https://cloudjourney.awsstudygroup.com/</a></td>
+          <td style="text-align: left">3</td>
+          <td style="text-align: left">CHỦ ĐỀ: TỰ ĐỘNG HÓA TỐI ƯU CHI PHÍ VỚI AWS LAMBDA (PHẦN 1) <br> - Kiến trúc Serverless Automation: <br>  + Phân tích mô hình hoạt động: Lambda (Compute) kết hợp EventBridge (Scheduler). <br>  + Tầm quan trọng của IAM Role trong việc cấp quyền tương tác giữa Lambda và EC2. <br> - <strong>Thực hành:</strong> <br>  + Chuẩn bị hạ tầng mạng: Thiết lập VPC <code>lambda-lab</code>, Public Subnet và Security Group. <br>  + Khởi tạo tài nguyên mẫu: Launch EC2 Instance và gắn Tag định danh <code>environment_auto: true</code> (Critical Step). <br>  + Thiết lập kênh thông báo: Tạo Slack Workspace và Incoming Webhook để tích hợp vào Code. <br>  + Cấu hình bảo mật: Tạo IAM Role <code>dc-common-lambda-role</code> với quyền truy cập EC2 và CloudWatch.</td>
+          <td style="text-align: left">07/10/2025</td>
+          <td style="text-align: left">07/10/2025</td>
+          <td style="text-align: left"><a href="https://cloudjourney.awsstudygroup.com/">https://cloudjourney.awsstudygroup.com/</a></td>
       </tr>
       <tr>
-          <td>4</td>
-          <td>- Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console &amp; AWS CLI <br> - <strong>Thực hành:</strong> <br>  + Tạo AWS account <br>  + Cài AWS CLI &amp; cấu hình <br>   + Cách sử dụng AWS CLI</td>
-          <td>13/08/2025</td>
-          <td>13/08/2025</td>
-          <td><a href="https://cloudjourney.awsstudygroup.com/">https://cloudjourney.awsstudygroup.com/</a></td>
+          <td style="text-align: left">4</td>
+          <td style="text-align: left">CHỦ ĐỀ: TỰ ĐỘNG HÓA TỐI ƯU CHI PHÍ VỚI AWS LAMBDA (PHẦN 2) <br> - <strong>Thực hành:</strong> <br>  + Xây dựng Logic (Coding): Viết Python Function sử dụng thư viện <code>boto3</code> để xử lý việc Start/Stop Instance dựa trên Tag. <br>  + Cấu hình Function: Thiết lập biến môi trường (Environment Variables) và Webhook URL. <br>  + Lên lịch tự động (Scheduling): Tạo Amazon EventBridge Rules để kích hoạt hàm theo chu kỳ (Rate expression). <br>  + Kiểm thử &amp; Vận hành: Chạy Test Event, xác thực trạng thái Instance thay đổi trên Console và kiểm tra thông báo tại Slack channel. <br>  + Dọn dẹp tài nguyên Lab (Cleanup).</td>
+          <td style="text-align: left">08/10/2025</td>
+          <td style="text-align: left">08/10/2025</td>
+          <td style="text-align: left"><a href="https://cloudjourney.awsstudygroup.com/">https://cloudjourney.awsstudygroup.com/</a></td>
       </tr>
       <tr>
-          <td>5</td>
-          <td>- Tìm hiểu EC2 cơ bản: <br>  + Instance types <br>  + AMI <br>  + EBS <br>  + &hellip; <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br></td>
-          <td>14/08/2025</td>
-          <td>15/08/2025</td>
-          <td><a href="https://cloudjourney.awsstudygroup.com/">https://cloudjourney.awsstudygroup.com/</a></td>
+          <td style="text-align: left">5</td>
+          <td style="text-align: left">CHỦ ĐỀ: GIÁM SÁT HỆ THỐNG CHUYÊN SÂU VỚI GRAFANA (PHẦN 1) <br> - Tổng quan về Grafana trên AWS: <br>  + Các tính năng cốt lõi: Visualize, Dynamic Dashboards và Alerting. <br>  + Best Practices: Bảo mật Instance, quản lý Data Sources và mô hình IAM Role vs IAM User. <br> - <strong>Thực hành:</strong> <br>  + Chuẩn bị môi trường: Tạo VPC <code>Grafana-ASG</code> và Security Group mở port 3000 (Web UI) &amp; SSH. <br>  + Quản lý định danh: Tạo IAM User (lấy Access Key cho Data Source) và IAM Role (quyền CloudWatch/EC2) để gán cho Grafana Server.</td>
+          <td style="text-align: left">09/10/2025</td>
+          <td style="text-align: left">09/10/2025</td>
+          <td style="text-align: left"><a href="https://cloudjourney.awsstudygroup.com/">https://cloudjourney.awsstudygroup.com/</a></td>
       </tr>
       <tr>
-          <td>6</td>
-          <td>- <strong>Thực hành:</strong> <br>  + Tạo EC2 instance <br>  + Kết nối SSH <br>  + Gắn EBS volume</td>
-          <td>15/08/2025</td>
-          <td>15/08/2025</td>
-          <td><a href="https://cloudjourney.awsstudygroup.com/">https://cloudjourney.awsstudygroup.com/</a></td>
+          <td style="text-align: left">6</td>
+          <td style="text-align: left">CHỦ ĐỀ: GIÁM SÁT HỆ THỐNG CHUYÊN SÂU VỚI GRAFANA (PHẦN 2) <br> - <strong>Thực hành:</strong> <br>  + Triển khai Grafana: SSH vào EC2, cài đặt qua Yum Repository, kích hoạt và kiểm tra Service status. <br>  + Cấu hình Monitoring: Đăng nhập Web Interface, kết nối CloudWatch Data Source bằng Credential đã tạo. <br>  + Thiết kế Dashboard: Tạo biểu đồ theo dõi Metric <code>CPUUtilization</code>, tùy chỉnh Dimension theo InstanceID. <br>  + Tổng kết tuần: Review lại toàn bộ kiến thức về Automation &amp; Monitoring, thực hiện Terminate toàn bộ tài nguyên để tránh phí.</td>
+          <td style="text-align: left">10/10/2025</td>
+          <td style="text-align: left">10/10/2025</td>
+          <td style="text-align: left"><a href="https://cloudjourney.awsstudygroup.com/">https://cloudjourney.awsstudygroup.com/</a></td>
       </tr>
   </tbody>
 </table>
 <h3 id="kết-quả-đạt-được-tuần-5">Kết quả đạt được tuần 5:</h3>
 <ul>
-<li>
-<p>Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản:</p>
+<li><strong>Về Quản lý hạ tầng (Infrastructure Management):</strong>
 <ul>
-<li>Compute</li>
-<li>Storage</li>
-<li>Networking</li>
-<li>Database</li>
-<li>&hellip;</li>
+<li>Thành thạo kỹ thuật phân loại tài nguyên bằng <strong>Tags (Metadata)</strong> theo chuẩn Key-Value để định danh môi trường (Environment) và chủ sở hữu (Owner).</li>
+<li>Vận dụng thành công <strong>AWS CLI</strong> và <strong>Resource Groups</strong> để thao tác, gom nhóm và quản lý hàng loạt tài nguyên thay vì xử lý thủ công từng resource lẻ tẻ.</li>
 </ul>
 </li>
-<li>
-<p>Đã tạo và cấu hình AWS Free Tier account thành công.</p>
-</li>
-<li>
-<p>Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.</p>
-</li>
-<li>
-<p>Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:</p>
+<li><strong>Về Tự động hóa &amp; Tối ưu chi phí (Automation &amp; Cost Optimization):</strong>
 <ul>
-<li>Access Key</li>
-<li>Secret Key</li>
-<li>Region mặc định</li>
-<li>&hellip;</li>
+<li>Xây dựng thành công quy trình <strong>Serverless Automation</strong> sử dụng AWS Lambda (Python/Boto3) kết hợp Amazon EventBridge để tự động Bật/Tắt EC2 theo lịch trình, giúp loại bỏ chi phí chạy không tải.</li>
+<li>Tích hợp thành công hệ thống cảnh báo vận hành thời gian thực (Real-time Alerting) đẩy thông báo trạng thái Instance về <strong>Slack Channel</strong> qua Webhook.</li>
 </ul>
 </li>
-<li>
-<p>Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:</p>
+<li><strong>Về Giám sát hệ thống (System Monitoring):</strong>
 <ul>
-<li>Kiểm tra thông tin tài khoản &amp; cấu hình</li>
-<li>Lấy danh sách region</li>
-<li>Xem dịch vụ EC2</li>
-<li>Tạo và quản lý key pair</li>
-<li>Kiểm tra thông tin dịch vụ đang chạy</li>
-<li>&hellip;</li>
+<li>Triển khai hoàn chỉnh <strong>Monitoring Dashboard</strong> trên nền tảng Grafana (Self-hosted trên EC2), kết nối thành công Data Source CloudWatch.</li>
+<li>Thiết lập được các biểu đồ trực quan hóa metric quan trọng (<code>CPUUtilization</code>) để theo dõi sức khỏe hệ thống một cách tập trung.</li>
 </ul>
 </li>
-<li>
-<p>Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.</p>
-</li>
-<li>
-<p>&hellip;</p>
-</li>
+</ul>
+<h3 id="bài-học-rút-ra">BÀI HỌC RÚT RA</h3>
+<ul>
+<li><strong>Tư duy &ldquo;Tagging First&rdquo;:</strong> Việc gắn thẻ (Tagging) không chỉ để quản lý mà là nền tảng cốt lõi cho mọi quy trình tự động hóa (Automation) và quản lý chi phí (Cost Allocation). Code tự động hóa nên dựa trên Tag thay vì Hard-code ID tài nguyên để đảm bảo khả năng mở rộng (Scalability).</li>
+<li><strong>Nguyên tắc đặc quyền tối thiểu (Least Privilege):</strong> Trong bài Lab có thể dùng <code>FullAccess</code> cho tiện, nhưng trong môi trường thực tế (Production), cần tách biệt rõ ràng quyền hạn: Lambda chỉ cần quyền <code>Start/Stop</code> và Grafana chỉ cần quyền <code>ReadMetrics</code> để đảm bảo an toàn bảo mật.</li>
+<li><strong>Kiến trúc Serverless:</strong> Sử dụng Lambda kết hợp EventBridge là giải pháp tối ưu hơn hẳn việc chạy script Cronjob trên một EC2 riêng biệt, giúp giảm gánh nặng quản lý server và tiết kiệm chi phí vận hành.</li>
+<li><strong>Cơ chế xác thực (Authentication Strategy):</strong> Hiểu rõ sự khác biệt giữa IAM Role (gán cho Compute Instance để thực thi tác vụ) và IAM User (dùng Access Key cho các ứng dụng bên thứ 3 hoặc Data Source connector), tránh việc lưu trữ Access Key trực tiếp trong Code.</li>
 </ul>
 
 
@@ -2200,19 +2176,19 @@
     <div style="left: -1000px; overflow: scroll; position: absolute; top: -1000px; border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;">
       <div style="border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;"></div>
     </div>
-    <script src="../../../js/clipboard.min.js?1765267036"></script>
-    <script src="../../../js/perfect-scrollbar.min.js?1765267036"></script>
-    <script src="../../../js/perfect-scrollbar.jquery.min.js?1765267036"></script>
-    <script src="../../../js/jquery.sticky.js?1765267036"></script>
-    <script src="../../../js/featherlight.min.js?1765267036"></script>
-    <script src="../../../js/highlight.pack.js?1765267036"></script>
+    <script src="../../../js/clipboard.min.js?1765268387"></script>
+    <script src="../../../js/perfect-scrollbar.min.js?1765268387"></script>
+    <script src="../../../js/perfect-scrollbar.jquery.min.js?1765268387"></script>
+    <script src="../../../js/jquery.sticky.js?1765268387"></script>
+    <script src="../../../js/featherlight.min.js?1765268387"></script>
+    <script src="../../../js/highlight.pack.js?1765268387"></script>
     <script>hljs.initHighlightingOnLoad();</script>
-    <script src="../../../js/modernizr.custom-3.6.0.js?1765267036"></script>
-    <script src="../../../js/learn.js?1765267036"></script>
-    <script src="../../../js/hugo-learn.js?1765267036"></script>
+    <script src="../../../js/modernizr.custom-3.6.0.js?1765268387"></script>
+    <script src="../../../js/learn.js?1765268387"></script>
+    <script src="../../../js/hugo-learn.js?1765268387"></script>
 
-    <link href="../../../mermaid/mermaid.css?1765267036" rel="stylesheet" />
-    <script src="../../../mermaid/mermaid.js?1765267036"></script>
+    <link href="../../../mermaid/mermaid.css?1765268387" rel="stylesheet" />
+    <script src="../../../mermaid/mermaid.js?1765268387"></script>
     <script>
         mermaid.initialize({ startOnLoad: true });
     </script>

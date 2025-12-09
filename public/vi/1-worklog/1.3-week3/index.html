@@ -15,21 +15,21 @@
     <title>Worklog Tuần 3 :: Báo cáo thực tập</title>
 
     
-    <link href="../../../css/nucleus.css?1765267036" rel="stylesheet">
-    <link href="../../../css/fontawesome-all.min.css?1765267036" rel="stylesheet">
-    <link href="../../../css/hybrid.css?1765267036" rel="stylesheet">
-    <link href="../../../css/featherlight.min.css?1765267036" rel="stylesheet">
-    <link href="../../../css/perfect-scrollbar.min.css?1765267036" rel="stylesheet">
-    <link href="../../../css/auto-complete.css?1765267036" rel="stylesheet">
-    <link href="../../../css/atom-one-dark-reasonable.css?1765267036" rel="stylesheet">
-    <link href="../../../css/theme.css?1765267036" rel="stylesheet">
-    <link href="../../../css/hugo-theme.css?1765267036" rel="stylesheet">
+    <link href="../../../css/nucleus.css?1765268387" rel="stylesheet">
+    <link href="../../../css/fontawesome-all.min.css?1765268387" rel="stylesheet">
+    <link href="../../../css/hybrid.css?1765268387" rel="stylesheet">
+    <link href="../../../css/featherlight.min.css?1765268387" rel="stylesheet">
+    <link href="../../../css/perfect-scrollbar.min.css?1765268387" rel="stylesheet">
+    <link href="../../../css/auto-complete.css?1765268387" rel="stylesheet">
+    <link href="../../../css/atom-one-dark-reasonable.css?1765268387" rel="stylesheet">
+    <link href="../../../css/theme.css?1765268387" rel="stylesheet">
+    <link href="../../../css/hugo-theme.css?1765268387" rel="stylesheet">
     
-    <link href="../../../css/theme-workshop.css?1765267036" rel="stylesheet">
+    <link href="../../../css/theme-workshop.css?1765268387" rel="stylesheet">
     
     
 
-    <script src="../../../js/jquery-3.3.1.min.js?1765267036"></script>
+    <script src="../../../js/jquery-3.3.1.min.js?1765268387"></script>
 
     <style>
       :root #header + #content > #left > #rlblock_left{
@@ -88,14 +88,14 @@
     <span data-search-clear=""><i class="fas fa-times"></i></span>
 </div>
 
-<script type="text/javascript" src="../../../js/lunr.min.js?1765267036"></script>
-<script type="text/javascript" src="../../../js/auto-complete.js?1765267036"></script>
+<script type="text/javascript" src="../../../js/lunr.min.js?1765268387"></script>
+<script type="text/javascript" src="../../../js/auto-complete.js?1765268387"></script>
 <script type="text/javascript">
     
         var baseurl = "http:\/\/localhost:1313\/repo-name\/\/vi";
     
 </script>
-<script type="text/javascript" src="../../../js/search.js?1765267036"></script>
+<script type="text/javascript" src="../../../js/search.js?1765268387"></script>
  
   </div>
 
@@ -1189,6 +1189,7 @@
         <li><a href="#mục-tiêu-tuần-3">Mục tiêu tuần 3:</a></li>
         <li><a href="#các-công-việc-cần-triển-khai-trong-tuần-này">Các công việc cần triển khai trong tuần này:</a></li>
         <li><a href="#kết-quả-đạt-được-tuần-3">Kết quả đạt được tuần 3:</a></li>
+        <li><a href="#bài-học-rút-ra">Bài học rút ra:</a></li>
       </ul>
     </li>
   </ul>
@@ -1215,19 +1216,13 @@
 
 
 
-	
-<div
-  class="notices warning"
-  
->
-  <p>⚠️ <strong>Lưu ý:</strong> Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng <strong>không sao chép nguyên văn</strong> cho bài báo cáo của bạn kể cả warning này.</p>
-
-</div>
-
-<h3 id="mục-tiêu-tuần-3">Mục tiêu tuần 3:</h3>
+	<h3 id="mục-tiêu-tuần-3">Mục tiêu tuần 3:</h3>
 <ul>
-<li>Kết nối, làm quen với các thành viên trong First Cloud Journey.</li>
-<li>Hiểu dịch vụ AWS cơ bản, cách dùng console &amp; CLI.</li>
+<li>Nắm vững quy trình triển khai hạ tầng ứng dụng đa tầng bao gồm Lightsail, EC2, RDS Multi-AZ và hệ thống mạng VPC chuẩn Production.</li>
+<li>Vận hành thành thạo Auto Scaling Group kết hợp Application Load Balancer, đảm bảo ứng dụng mở rộng linh hoạt và duy trì tính sẵn sàng cao.</li>
+<li>Thực hành đầy đủ các mô hình scaling: manual, scheduled, dynamic và predictive; hiểu rõ cơ chế hoạt động và tình huống áp dụng.</li>
+<li>Tối ưu hóa bảo mật và chi phí bằng cách triển khai Static IP, Security Group theo nguyên tắc least privilege, snapshot và vertical scaling.</li>
+<li>Thiết lập hệ thống giám sát toàn diện bằng Amazon CloudWatch: theo dõi metrics, logs, tạo metric filter, alarm và xây dựng dashboard theo thời gian thực.</li>
 </ul>
 <h3 id="các-công-việc-cần-triển-khai-trong-tuần-này">Các công việc cần triển khai trong tuần này:</h3>
 <table>
@@ -1242,86 +1237,58 @@
   </thead>
   <tbody>
       <tr>
-          <td>2</td>
-          <td>- Làm quen với các thành viên FCJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập</td>
-          <td>11/08/2025</td>
-          <td>11/08/2025</td>
-          <td></td>
-      </tr>
-      <tr>
-          <td>3</td>
-          <td>- Tìm hiểu AWS và các loại dịch vụ <br>  + Compute <br>  + Storage <br>  + Networking <br>  + Database <br>  + &hellip; <br></td>
-          <td>12/08/2025</td>
-          <td>12/08/2025</td>
+          <td><strong>2</strong></td>
+          <td><strong>Lý thuyết:</strong><br> - Tổng quan kiến trúc Lightsail &amp; cơ chế tối ưu chi phí.<br> - Static IP, DNS, Security Groups và bề mặt tấn công.<br> - Kiến trúc Database tập trung – High Availability.<br><br><strong>Thực hành:</strong><br> - Tạo Lightsail Database (MySQL) cấu hình HA.<br> - Tạo instance WordPress/PrestaShop/Akaunting ở mức blueprint.</td>
+          <td>22/09/2025</td>
+          <td>22/09/2025</td>
           <td><a href="https://cloudjourney.awsstudygroup.com/">https://cloudjourney.awsstudygroup.com/</a></td>
       </tr>
       <tr>
-          <td>4</td>
-          <td>- Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console &amp; AWS CLI <br> - <strong>Thực hành:</strong> <br>  + Tạo AWS account <br>  + Cài AWS CLI &amp; cấu hình <br>   + Cách sử dụng AWS CLI</td>
-          <td>13/08/2025</td>
-          <td>13/08/2025</td>
+          <td><strong>3</strong></td>
+          <td><strong>Lý thuyết:</strong><br> - Snapshot (manual/auto) và chiến lược backup.<br> - Khái niệm Vertical Scaling và Monitoring trong Lightsail.<br><br><strong>Thực hành:</strong><br> - Cấu hình WordPress bằng WP-CLI kết nối DB tập trung.<br> - Cấu hình PrestaShop &amp; Akaunting, quản lý credentials &amp; domain.<br> - Thiết lập Static IP cho toàn bộ instances.</td>
+          <td>23/09/2025</td>
+          <td>23/09/2025</td>
           <td><a href="https://cloudjourney.awsstudygroup.com/">https://cloudjourney.awsstudygroup.com/</a></td>
       </tr>
       <tr>
-          <td>5</td>
-          <td>- Tìm hiểu EC2 cơ bản: <br>  + Instance types <br>  + AMI <br>  + EBS <br>  + &hellip; <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br></td>
-          <td>14/08/2025</td>
-          <td>15/08/2025</td>
+          <td><strong>4</strong></td>
+          <td><strong>Lý thuyết:</strong><br> - Giới thiệu Auto Scaling Group, Launch Template, ALB &amp; Target Group.<br> - Chiến lược Scaling: Manual, Dynamic, Scheduled, Predictive.<br> - Khái niệm Multi-AZ trong RDS và HA.<br><br><strong>Thực hành:</strong><br> - Tạo VPC Lab (3 Public + 3 Private subnet).<br> - Tạo RDS Multi-AZ + Subnet Group + bảo mật SG.<br> - Khởi tạo EC2, cài Node.js, PM2, kết nối RDS.</td>
+          <td>24/09/2025</td>
+          <td>24/09/2025</td>
           <td><a href="https://cloudjourney.awsstudygroup.com/">https://cloudjourney.awsstudygroup.com/</a></td>
       </tr>
       <tr>
-          <td>6</td>
-          <td>- <strong>Thực hành:</strong> <br>  + Tạo EC2 instance <br>  + Kết nối SSH <br>  + Gắn EBS volume</td>
-          <td>15/08/2025</td>
-          <td>15/08/2025</td>
+          <td><strong>5</strong></td>
+          <td><strong>Lý thuyết:</strong><br> - Cơ chế Health Check của ALB &amp; ASG.<br> - Chiến lược tối ưu chi phí khi scaling EC2.<br> - Tư duy stateless khi deploy ứng dụng Web.<br><br><strong>Thực hành:</strong><br> - Tạo AMI → Launch Template → ASG.<br> - Tạo ALB &amp; Target Group (port 5000).<br> - Kiểm thử scaling: Manual, Scheduled, Dynamic, Predictive.<br> - Vertical Scaling WordPress (swap Static IP).</td>
+          <td>25/09/2025</td>
+          <td>25/09/2025</td>
+          <td><a href="https://cloudjourney.awsstudygroup.com/">https://cloudjourney.awsstudygroup.com/</a></td>
+      </tr>
+      <tr>
+          <td><strong>6</strong></td>
+          <td><strong>Lý thuyết:</strong><br> - CloudWatch Metrics, Logs, Log Insights, Metric Filter, Alarm &amp; Dashboard.<br> - Khái niệm giám sát security events qua logs.<br> - Tối ưu chi phí lưu trữ log &amp; quản lý retention.<br><br><strong>Thực hành:</strong><br> - Deploy Stack CloudWatch Workshop bằng CloudFormation.<br> - Xem &amp; phân tích CPU, EBS, annotation, search queries.<br> - Tạo Metric Filter (ERROR) → tạo Alarm (SNS).<br> - Tạo Dashboard tổng hợp logs/alarms.<br> - Cleanup tài nguyên toàn bộ tuần.</td>
+          <td>26/09/2025</td>
+          <td>26/09/2025</td>
           <td><a href="https://cloudjourney.awsstudygroup.com/">https://cloudjourney.awsstudygroup.com/</a></td>
       </tr>
   </tbody>
 </table>
 <h3 id="kết-quả-đạt-được-tuần-3">Kết quả đạt được tuần 3:</h3>
 <ul>
-<li>
-<p>Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản:</p>
-<ul>
-<li>Compute</li>
-<li>Storage</li>
-<li>Networking</li>
-<li>Database</li>
-<li>&hellip;</li>
+<li>Làm chủ triển khai ứng dụng trên AWS Lightsail: đã cấu hình thành công WordPress, PrestaShop và Akaunting sử dụng chung một cơ sở dữ liệu tập trung, đảm bảo tính ổn định và khả năng mở rộng.</li>
+<li>Thực hành đầy đủ quy trình Vertical Scaling: tạo snapshot, khởi tạo instance mới từ snapshot, hoán đổi Static IP và tối ưu chi phí vận hành.</li>
+<li>Xây dựng hạ tầng mạng chuẩn AWS: tạo VPC đa subnet (Public/Private), cấu hình Security Group theo nguyên tắc đặc quyền tối thiểu, thiết lập Subnet Group cho RDS Multi-AZ và kết nối thành công backend với RDS.</li>
+<li>Triển khai hoàn chỉnh cơ chế Auto Scaling &amp; Load Balancing: tạo AMI – Launch Template – Auto Scaling Group – Target Group – Application Load Balancer, thực hành cả 4 mô hình scaling (Manual, Scheduled, Dynamic, Predictive).</li>
+<li>Vận hành CloudWatch toàn diện: đọc &amp; phân tích Metrics, Logs, Log Insights; tạo Metric Filter phát hiện ERROR; thiết lập Alarm gửi email qua SNS; xây dựng Dashboard giám sát ứng dụng theo thời gian thực.</li>
 </ul>
-</li>
-<li>
-<p>Đã tạo và cấu hình AWS Free Tier account thành công.</p>
-</li>
-<li>
-<p>Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.</p>
-</li>
-<li>
-<p>Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:</p>
+<h3 id="bài-học-rút-ra">Bài học rút ra:</h3>
 <ul>
-<li>Access Key</li>
-<li>Secret Key</li>
-<li>Region mặc định</li>
-<li>&hellip;</li>
-</ul>
-</li>
-<li>
-<p>Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:</p>
-<ul>
-<li>Kiểm tra thông tin tài khoản &amp; cấu hình</li>
-<li>Lấy danh sách region</li>
-<li>Xem dịch vụ EC2</li>
-<li>Tạo và quản lý key pair</li>
-<li>Kiểm tra thông tin dịch vụ đang chạy</li>
-<li>&hellip;</li>
-</ul>
-</li>
-<li>
-<p>Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.</p>
-</li>
-<li>
-<p>&hellip;</p>
-</li>
+<li>Ứng dụng cần được thiết kế theo mô hình <strong>stateless</strong> để đảm bảo khả năng mở rộng và dễ dàng scale-out.</li>
+<li>Luôn kiểm tra kết nối database trước khi cấu hình ứng dụng giúp tránh phần lớn lỗi phát sinh khi deploy.</li>
+<li>Monitoring không chỉ dùng để quan sát mà còn giúp đưa ra quyết định: annotations, math expressions và metric filters giúp rút ngắn thời gian phân tích lỗi.</li>
+<li>Bảo mật và tối ưu chi phí phải được đặt song song: đóng SSH sau khi cấu hình, thiết lập retention logs hợp lý để tránh phát sinh chi phí ngầm.</li>
+<li>Không được xem nhẹ naming convention: chỉ cần sai một ký tự trong tên ASG hoặc namespace cũng có thể khiến Predictive Scaling hoặc CloudWatch không hoạt động.</li>
+<li>Việc dọn dẹp tài nguyên sau mỗi buổi thực hành là thói quen quan trọng để kiểm soát chi phí cloud và giữ môi trường luôn chuẩn sạch.</li>
 </ul>
 
 
@@ -2200,19 +2167,19 @@
     <div style="left: -1000px; overflow: scroll; position: absolute; top: -1000px; border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;">
       <div style="border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;"></div>
     </div>
-    <script src="../../../js/clipboard.min.js?1765267036"></script>
-    <script src="../../../js/perfect-scrollbar.min.js?1765267036"></script>
-    <script src="../../../js/perfect-scrollbar.jquery.min.js?1765267036"></script>
-    <script src="../../../js/jquery.sticky.js?1765267036"></script>
-    <script src="../../../js/featherlight.min.js?1765267036"></script>
-    <script src="../../../js/highlight.pack.js?1765267036"></script>
+    <script src="../../../js/clipboard.min.js?1765268387"></script>
+    <script src="../../../js/perfect-scrollbar.min.js?1765268387"></script>
+    <script src="../../../js/perfect-scrollbar.jquery.min.js?1765268387"></script>
+    <script src="../../../js/jquery.sticky.js?1765268387"></script>
+    <script src="../../../js/featherlight.min.js?1765268387"></script>
+    <script src="../../../js/highlight.pack.js?1765268387"></script>
     <script>hljs.initHighlightingOnLoad();</script>
-    <script src="../../../js/modernizr.custom-3.6.0.js?1765267036"></script>
-    <script src="../../../js/learn.js?1765267036"></script>
-    <script src="../../../js/hugo-learn.js?1765267036"></script>
+    <script src="../../../js/modernizr.custom-3.6.0.js?1765268387"></script>
+    <script src="../../../js/learn.js?1765268387"></script>
+    <script src="../../../js/hugo-learn.js?1765268387"></script>
 
-    <link href="../../../mermaid/mermaid.css?1765267036" rel="stylesheet" />
-    <script src="../../../mermaid/mermaid.js?1765267036"></script>
+    <link href="../../../mermaid/mermaid.css?1765268387" rel="stylesheet" />
+    <script src="../../../mermaid/mermaid.js?1765268387"></script>
     <script>
         mermaid.initialize({ startOnLoad: true });
     </script>

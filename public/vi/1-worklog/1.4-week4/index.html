@@ -15,21 +15,21 @@
     <title>Worklog Tuần 4 :: Báo cáo thực tập</title>
 
     
-    <link href="../../../css/nucleus.css?1765267036" rel="stylesheet">
-    <link href="../../../css/fontawesome-all.min.css?1765267036" rel="stylesheet">
-    <link href="../../../css/hybrid.css?1765267036" rel="stylesheet">
-    <link href="../../../css/featherlight.min.css?1765267036" rel="stylesheet">
-    <link href="../../../css/perfect-scrollbar.min.css?1765267036" rel="stylesheet">
-    <link href="../../../css/auto-complete.css?1765267036" rel="stylesheet">
-    <link href="../../../css/atom-one-dark-reasonable.css?1765267036" rel="stylesheet">
-    <link href="../../../css/theme.css?1765267036" rel="stylesheet">
-    <link href="../../../css/hugo-theme.css?1765267036" rel="stylesheet">
+    <link href="../../../css/nucleus.css?1765268387" rel="stylesheet">
+    <link href="../../../css/fontawesome-all.min.css?1765268387" rel="stylesheet">
+    <link href="../../../css/hybrid.css?1765268387" rel="stylesheet">
+    <link href="../../../css/featherlight.min.css?1765268387" rel="stylesheet">
+    <link href="../../../css/perfect-scrollbar.min.css?1765268387" rel="stylesheet">
+    <link href="../../../css/auto-complete.css?1765268387" rel="stylesheet">
+    <link href="../../../css/atom-one-dark-reasonable.css?1765268387" rel="stylesheet">
+    <link href="../../../css/theme.css?1765268387" rel="stylesheet">
+    <link href="../../../css/hugo-theme.css?1765268387" rel="stylesheet">
     
-    <link href="../../../css/theme-workshop.css?1765267036" rel="stylesheet">
+    <link href="../../../css/theme-workshop.css?1765268387" rel="stylesheet">
     
     
 
-    <script src="../../../js/jquery-3.3.1.min.js?1765267036"></script>
+    <script src="../../../js/jquery-3.3.1.min.js?1765268387"></script>
 
     <style>
       :root #header + #content > #left > #rlblock_left{
@@ -88,14 +88,14 @@
     <span data-search-clear=""><i class="fas fa-times"></i></span>
 </div>
 
-<script type="text/javascript" src="../../../js/lunr.min.js?1765267036"></script>
-<script type="text/javascript" src="../../../js/auto-complete.js?1765267036"></script>
+<script type="text/javascript" src="../../../js/lunr.min.js?1765268387"></script>
+<script type="text/javascript" src="../../../js/auto-complete.js?1765268387"></script>
 <script type="text/javascript">
     
         var baseurl = "http:\/\/localhost:1313\/repo-name\/\/vi";
     
 </script>
-<script type="text/javascript" src="../../../js/search.js?1765267036"></script>
+<script type="text/javascript" src="../../../js/search.js?1765268387"></script>
  
   </div>
 
@@ -1189,6 +1189,7 @@
         <li><a href="#mục-tiêu-tuần-4">Mục tiêu tuần 4:</a></li>
         <li><a href="#các-công-việc-cần-triển-khai-trong-tuần-này">Các công việc cần triển khai trong tuần này:</a></li>
         <li><a href="#kết-quả-đạt-được-tuần-4">Kết quả đạt được tuần 4:</a></li>
+        <li><a href="#bài-học-rút-ra">BÀI HỌC RÚT RA</a></li>
       </ul>
     </li>
   </ul>
@@ -1215,114 +1216,95 @@
 
 
 
-	
-<div
-  class="notices warning"
-  
->
-  <p>⚠️ <strong>Lưu ý:</strong> Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng <strong>không sao chép nguyên văn</strong> cho bài báo cáo của bạn kể cả warning này.</p>
-
-</div>
-
-<h3 id="mục-tiêu-tuần-4">Mục tiêu tuần 4:</h3>
+	<h3 id="mục-tiêu-tuần-4">Mục tiêu tuần 4:</h3>
 <ul>
-<li>Kết nối, làm quen với các thành viên trong First Cloud Journey.</li>
-<li>Hiểu dịch vụ AWS cơ bản, cách dùng console &amp; CLI.</li>
+<li>Làm chủ kỹ năng quản trị hạ tầng và thao tác với các dịch vụ cốt lõi (IAM, VPC, EC2, S3) hoàn toàn thông qua giao diện dòng lệnh <strong>AWS CLI v2</strong>, hướng tới tư duy tự động hóa trong vận hành.</li>
+<li>Thiết kế và triển khai chiến lược bảo vệ dữ liệu toàn diện với <strong>AWS Backup</strong>, tích hợp cơ chế thông báo (SNS) và tự động kiểm thử khả năng khôi phục (Restore) để đảm bảo tính sẵn sàng của hệ thống.</li>
+<li>Nắm vững quy trình và thực hiện thành công việc di chuyển máy ảo (Migration) hai chiều giữa môi trường On-premise và AWS thông qua dịch vụ <strong>VM Import/Export</strong>, bao gồm việc xử lý định dạng image và phân quyền bảo mật chuyên sâu.</li>
+<li></li>
 </ul>
 <h3 id="các-công-việc-cần-triển-khai-trong-tuần-này">Các công việc cần triển khai trong tuần này:</h3>
 <table>
   <thead>
       <tr>
-          <th>Thứ</th>
-          <th>Công việc</th>
-          <th>Ngày bắt đầu</th>
-          <th>Ngày hoàn thành</th>
-          <th>Nguồn tài liệu</th>
+          <th style="text-align: left">Thứ</th>
+          <th style="text-align: left">Công việc</th>
+          <th style="text-align: left">Ngày bắt đầu</th>
+          <th style="text-align: left">Ngày hoàn thành</th>
+          <th style="text-align: left">Nguồn tài liệu</th>
       </tr>
   </thead>
   <tbody>
       <tr>
-          <td>2</td>
-          <td>- Làm quen với các thành viên FCJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập</td>
-          <td>11/08/2025</td>
-          <td>11/08/2025</td>
-          <td></td>
+          <td style="text-align: left">2</td>
+          <td style="text-align: left">CHỦ ĐỀ: QUẢN TRỊ HẠ TẦNG VỚI AWS CLI (PHẦN 1) <br> - <strong>Tìm hiểu lý thuyết:</strong> <br>  + Tổng quan AWS CLI v2: Lợi ích trong tự động hóa và quản lý đa nền tảng. <br>  + Cơ chế xác thực: Quản lý Access Key/Secret Key an toàn và sử dụng Profiles cho nhiều môi trường. <br>  + Các định dạng đầu ra (JSON, Table, Text) và cách sử dụng Auto Prompt. <br> - <strong>Thực hành:</strong> <br>  + Setup môi trường: Cài đặt CLI, cấu hình <code>aws configure</code> (Region: ap-southeast-1). <br>  + Quản lý IAM: Tạo Group, User và xử lý Access Key qua dòng lệnh. <br>  + Triển khai mạng: Tạo VPC, Subnet, Internet Gateway và cấu hình Route Table hoàn toàn bằng lệnh.</td>
+          <td style="text-align: left">29/09/2025</td>
+          <td style="text-align: left">29/09/2025</td>
+          <td style="text-align: left"><a href="https://cloudjourney.awsstudygroup.com/">https://cloudjourney.awsstudygroup.com/</a></td>
       </tr>
       <tr>
-          <td>3</td>
-          <td>- Tìm hiểu AWS và các loại dịch vụ <br>  + Compute <br>  + Storage <br>  + Networking <br>  + Database <br>  + &hellip; <br></td>
-          <td>12/08/2025</td>
-          <td>12/08/2025</td>
-          <td><a href="https://cloudjourney.awsstudygroup.com/">https://cloudjourney.awsstudygroup.com/</a></td>
+          <td style="text-align: left">3</td>
+          <td style="text-align: left">CHỦ ĐỀ: AWS CLI (PHẦN 2) &amp; TƯ DUY BACKUP CHIẾN LƯỢC <br> - <strong>Thực hành AWS CLI:</strong> <br>  + Compute &amp; Security: Tạo Key Pair, Security Group (SSH Port 22) và khởi chạy EC2 Instance. <br>  + Storage &amp; Messaging: Thao tác với S3 Bucket và gửi thông báo test qua SNS. <br>  + Cleanup: Dọn dẹp tài nguyên (Terminate EC2, Del VPC/S3) để tránh phát sinh chi phí. <br> - <strong>Tìm hiểu lý thuyết AWS Backup:</strong> <br>  + Định nghĩa RTO (Recovery Time Objective) và RPO (Recovery Point Objective). <br>  + Kiến trúc AWS Backup: Backup Plan, Vault Lock và cơ chế quản lý tập trung.</td>
+          <td style="text-align: left">30/09/2025</td>
+          <td style="text-align: left">30/09/2025</td>
+          <td style="text-align: left"><a href="https://cloudjourney.awsstudygroup.com/">https://cloudjourney.awsstudygroup.com/</a></td>
       </tr>
       <tr>
-          <td>4</td>
-          <td>- Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console &amp; AWS CLI <br> - <strong>Thực hành:</strong> <br>  + Tạo AWS account <br>  + Cài AWS CLI &amp; cấu hình <br>   + Cách sử dụng AWS CLI</td>
-          <td>13/08/2025</td>
-          <td>13/08/2025</td>
-          <td><a href="https://cloudjourney.awsstudygroup.com/">https://cloudjourney.awsstudygroup.com/</a></td>
+          <td style="text-align: left">4</td>
+          <td style="text-align: left">CHỦ ĐỀ: TRIỂN KHAI TỰ ĐỘNG HÓA AWS BACKUP <br> - <strong>Thực hành - Giai đoạn chuẩn bị:</strong> <br>  + Khởi tạo S3 Bucket lưu source code và triển khai hạ tầng mẫu (EC2, SNS, Lambda) bằng CloudFormation. <br> - <strong>Thực hành - Cấu hình Backup:</strong> <br>  + Tạo Backup Vault và thiết lập Backup Plan (Tần suất: Daily). <br>  + Gán tài nguyên tự động (Resource Assignment) thông qua cơ chế Tags. <br> - <strong>Thực hành - Giám sát:</strong> <br>  + Sử dụng CLI <code>put-backup-vault-notifications</code> để gửi Event backup tới SNS Topic quản trị.</td>
+          <td style="text-align: left">01/10/2025</td>
+          <td style="text-align: left">01/10/2025</td>
+          <td style="text-align: left"><a href="https://cloudjourney.awsstudygroup.com/">https://cloudjourney.awsstudygroup.com/</a></td>
       </tr>
       <tr>
-          <td>5</td>
-          <td>- Tìm hiểu EC2 cơ bản: <br>  + Instance types <br>  + AMI <br>  + EBS <br>  + &hellip; <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br></td>
-          <td>14/08/2025</td>
-          <td>15/08/2025</td>
-          <td><a href="https://cloudjourney.awsstudygroup.com/">https://cloudjourney.awsstudygroup.com/</a></td>
+          <td style="text-align: left">5</td>
+          <td style="text-align: left">CHỦ ĐỀ: KIỂM THỬ KHÔI PHỤC (RESTORE) &amp; TỔNG QUAN VM IMPORT <br> - <strong>Thực hành - Testing &amp; Verification:</strong> <br>  + Tạo On-Demand Backup và kích hoạt quy trình tự động hóa. <br>  + Kiểm chứng luồng: Backup Complete -&gt; SNS Alert -&gt; Lambda Trigger -&gt; Auto Restore -&gt; Check App Health. <br>  + Phân tích Log trong CloudWatch và dọn dẹp Stack Backup. <br> - <strong>Tìm hiểu lý thuyết VM Import/Export:</strong> <br>  + Các định dạng hỗ trợ (OVA, VMDK, VHD) và giới hạn kỹ thuật (Encryption, Boot mode). <br>  + Yêu cầu về S3 Bucket và IAM Role (vmimport). <br> - <strong>Thực hành - Chuẩn bị:</strong> <br>  + Cài đặt máy ảo Ubuntu (OpenSSH) trên VMware/VirtualBox và Export file image.</td>
+          <td style="text-align: left">02/10/2025</td>
+          <td style="text-align: left">02/10/2025</td>
+          <td style="text-align: left"><a href="https://cloudjourney.awsstudygroup.com/">https://cloudjourney.awsstudygroup.com/</a></td>
       </tr>
       <tr>
-          <td>6</td>
-          <td>- <strong>Thực hành:</strong> <br>  + Tạo EC2 instance <br>  + Kết nối SSH <br>  + Gắn EBS volume</td>
-          <td>15/08/2025</td>
-          <td>15/08/2025</td>
-          <td><a href="https://cloudjourney.awsstudygroup.com/">https://cloudjourney.awsstudygroup.com/</a></td>
+          <td style="text-align: left">6</td>
+          <td style="text-align: left">CHỦ ĐỀ: THỰC HIỆN MIGRATION (VM IMPORT/EXPORT) <br> - <strong>Thực hành - Import to AWS:</strong> <br>  + Upload Image lên S3 và cấu hình <code>trust-policy</code>, <code>role-policy</code> cho IAM Role. <br>  + Thực thi lệnh <code>aws ec2 import-image</code>, theo dõi tiến độ và Launch Instance từ AMI mới. <br> - <strong>Thực hành - Export from AWS:</strong> <br>  + Cấu hình ACL cho S3 (cấp quyền Write cho AWS Service). <br>  + Thực thi lệnh <code>create-instance-export-task</code> hoặc <code>export-image</code>. <br> - <strong>Tổng kết tuần:</strong> <br>  + Rà soát và Terminate toàn bộ tài nguyên (EC2, AMI, S3, Snapshot) của tuần học.</td>
+          <td style="text-align: left">03/10/2025</td>
+          <td style="text-align: left">03/10/2025</td>
+          <td style="text-align: left"><a href="https://cloudjourney.awsstudygroup.com/">https://cloudjourney.awsstudygroup.com/</a></td>
       </tr>
   </tbody>
 </table>
 <h3 id="kết-quả-đạt-được-tuần-4">Kết quả đạt được tuần 4:</h3>
 <ul>
 <li>
-<p>Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản:</p>
+<p><strong>Làm chủ kỹ năng quản trị qua dòng lệnh (AWS CLI):</strong></p>
 <ul>
-<li>Compute</li>
-<li>Storage</li>
-<li>Networking</li>
-<li>Database</li>
-<li>&hellip;</li>
+<li>Đã thoát ly khỏi tư duy &ldquo;Click-ops&rdquo; (thao tác thủ công trên Console), chuyển sang quản lý tài nguyên (IAM, VPC, EC2, S3) hoàn toàn bằng lệnh.</li>
+<li>Thành thạo việc cấu hình đa môi trường (Profiles), xử lý Output định dạng JSON/Table và sử dụng <code>Auto-prompt</code> để tăng tốc độ thao tác.</li>
+<li>Xây dựng được kiến trúc mạng VPC hoàn chỉnh (Subnet, Internet Gateway, Route Table) mà không cần giao diện đồ họa.</li>
 </ul>
 </li>
 <li>
-<p>Đã tạo và cấu hình AWS Free Tier account thành công.</p>
-</li>
-<li>
-<p>Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.</p>
-</li>
-<li>
-<p>Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:</p>
+<p><strong>Xây dựng chiến lược Bảo vệ dữ liệu toàn diện (Data Protection):</strong></p>
 <ul>
-<li>Access Key</li>
-<li>Secret Key</li>
-<li>Region mặc định</li>
-<li>&hellip;</li>
+<li>Thiết lập thành công quy trình <strong>AWS Backup</strong> tự động với cơ chế thông báo qua SNS.</li>
+<li>Triển khai mô hình <strong>&ldquo;Test-Restores&rdquo; tự động hóa</strong>: Sử dụng Lambda function để tự động kích hoạt restore và kiểm tra tính toàn vẹn của dữ liệu ngay khi backup hoàn tất – đảm bảo RTO/RPO luôn trong tầm kiểm soát.</li>
 </ul>
 </li>
 <li>
-<p>Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:</p>
+<p><strong>Thực thi quy trình Hybrid Cloud Migration:</strong></p>
 <ul>
-<li>Kiểm tra thông tin tài khoản &amp; cấu hình</li>
-<li>Lấy danh sách region</li>
-<li>Xem dịch vụ EC2</li>
-<li>Tạo và quản lý key pair</li>
-<li>Kiểm tra thông tin dịch vụ đang chạy</li>
-<li>&hellip;</li>
+<li>Nắm vững quy trình đóng gói máy ảo (VM) từ môi trường On-premise (VMware/VirtualBox) chuẩn định dạng .vmdk/.ova.</li>
+<li>Thực hiện thành công việc <strong>Import</strong> máy ảo lên AWS thành AMI và <strong>Export</strong> ngược lại về môi trường local.</li>
+<li>Cấu hình chính xác các quyền IAM Role và S3 ACL phức tạp để cấp phép cho dịch vụ VM Import/Export hoạt động.</li>
 </ul>
 </li>
-<li>
-<p>Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.</p>
-</li>
-<li>
-<p>&hellip;</p>
-</li>
 </ul>
+<h3 id="bài-học-rút-ra">BÀI HỌC RÚT RA</h3>
+<p><strong>Tư duy &ldquo;Backup là chưa đủ, Restore mới là đích đến&rdquo;:</strong>
+Một bản backup chưa bao giờ được thử khôi phục (Restore test) thì chỉ là một tệp tin rác tiềm năng. Việc tự động hóa quy trình kiểm tra sau khi backup (như bài lab dùng Lambda) là tiêu chuẩn bắt buộc cho hệ thống Production để tránh rủi ro &ldquo;backup thành công nhưng restore thất bại&rdquo;.</p>
+<p><strong>Sức mạnh của CLI trong Vận hành diện rộng:</strong>
+Console rất tốt để học, nhưng CLI mới là công cụ để làm việc chuyên nghiệp. Khả năng script hóa các thao tác lặp lại (như tạo hàng loạt user, tắt mở server định kỳ) giúp tiết kiệm 80% thời gian vận hành và giảm thiểu lỗi do con người.</p>
+<p><strong>Bảo mật trong Di chuyển (Migration Security):</strong>
+Việc di chuyển dữ liệu giữa On-premise và Cloud (Import/Export) là thời điểm nhạy cảm nhất về bảo mật. Cần kiểm soát chặt chẽ quyền truy cập S3 (tránh public access), mã hóa dữ liệu đường truyền và xóa sạch các thông tin nhạy cảm (hard-coded credentials) trong máy ảo trước khi đóng gói.</p>
 
 
 
@@ -2200,19 +2182,19 @@
     <div style="left: -1000px; overflow: scroll; position: absolute; top: -1000px; border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;">
       <div style="border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;"></div>
     </div>
-    <script src="../../../js/clipboard.min.js?1765267036"></script>
-    <script src="../../../js/perfect-scrollbar.min.js?1765267036"></script>
-    <script src="../../../js/perfect-scrollbar.jquery.min.js?1765267036"></script>
-    <script src="../../../js/jquery.sticky.js?1765267036"></script>
-    <script src="../../../js/featherlight.min.js?1765267036"></script>
-    <script src="../../../js/highlight.pack.js?1765267036"></script>
+    <script src="../../../js/clipboard.min.js?1765268387"></script>
+    <script src="../../../js/perfect-scrollbar.min.js?1765268387"></script>
+    <script src="../../../js/perfect-scrollbar.jquery.min.js?1765268387"></script>
+    <script src="../../../js/jquery.sticky.js?1765268387"></script>
+    <script src="../../../js/featherlight.min.js?1765268387"></script>
+    <script src="../../../js/highlight.pack.js?1765268387"></script>
     <script>hljs.initHighlightingOnLoad();</script>
-    <script src="../../../js/modernizr.custom-3.6.0.js?1765267036"></script>
-    <script src="../../../js/learn.js?1765267036"></script>
-    <script src="../../../js/hugo-learn.js?1765267036"></script>
+    <script src="../../../js/modernizr.custom-3.6.0.js?1765268387"></script>
+    <script src="../../../js/learn.js?1765268387"></script>
+    <script src="../../../js/hugo-learn.js?1765268387"></script>
 
-    <link href="../../../mermaid/mermaid.css?1765267036" rel="stylesheet" />
-    <script src="../../../mermaid/mermaid.js?1765267036"></script>
+    <link href="../../../mermaid/mermaid.css?1765268387" rel="stylesheet" />
+    <script src="../../../mermaid/mermaid.js?1765268387"></script>
     <script>
         mermaid.initialize({ startOnLoad: true });
     </script>

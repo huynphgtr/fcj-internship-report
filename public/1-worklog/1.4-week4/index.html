@@ -15,21 +15,21 @@
     <title>Week 4 Worklog :: Internship Report</title>
 
     
-    <link href="../../css/nucleus.css?1765267035" rel="stylesheet">
-    <link href="../../css/fontawesome-all.min.css?1765267035" rel="stylesheet">
-    <link href="../../css/hybrid.css?1765267035" rel="stylesheet">
-    <link href="../../css/featherlight.min.css?1765267035" rel="stylesheet">
-    <link href="../../css/perfect-scrollbar.min.css?1765267035" rel="stylesheet">
-    <link href="../../css/auto-complete.css?1765267035" rel="stylesheet">
-    <link href="../../css/atom-one-dark-reasonable.css?1765267035" rel="stylesheet">
-    <link href="../../css/theme.css?1765267035" rel="stylesheet">
-    <link href="../../css/hugo-theme.css?1765267035" rel="stylesheet">
+    <link href="../../css/nucleus.css?1765268387" rel="stylesheet">
+    <link href="../../css/fontawesome-all.min.css?1765268387" rel="stylesheet">
+    <link href="../../css/hybrid.css?1765268387" rel="stylesheet">
+    <link href="../../css/featherlight.min.css?1765268387" rel="stylesheet">
+    <link href="../../css/perfect-scrollbar.min.css?1765268387" rel="stylesheet">
+    <link href="../../css/auto-complete.css?1765268387" rel="stylesheet">
+    <link href="../../css/atom-one-dark-reasonable.css?1765268387" rel="stylesheet">
+    <link href="../../css/theme.css?1765268387" rel="stylesheet">
+    <link href="../../css/hugo-theme.css?1765268387" rel="stylesheet">
     
-    <link href="../../css/theme-workshop.css?1765267035" rel="stylesheet">
+    <link href="../../css/theme-workshop.css?1765268387" rel="stylesheet">
     
     
 
-    <script src="../../js/jquery-3.3.1.min.js?1765267035"></script>
+    <script src="../../js/jquery-3.3.1.min.js?1765268387"></script>
 
     <style>
       :root #header + #content > #left > #rlblock_left{
@@ -88,14 +88,14 @@
     <span data-search-clear=""><i class="fas fa-times"></i></span>
 </div>
 
-<script type="text/javascript" src="../../js/lunr.min.js?1765267035"></script>
-<script type="text/javascript" src="../../js/auto-complete.js?1765267035"></script>
+<script type="text/javascript" src="../../js/lunr.min.js?1765268387"></script>
+<script type="text/javascript" src="../../js/auto-complete.js?1765268387"></script>
 <script type="text/javascript">
     
         var baseurl = "http:\/\/localhost:1313\/repo-name\/";
     
 </script>
-<script type="text/javascript" src="../../js/search.js?1765267035"></script>
+<script type="text/javascript" src="../../js/search.js?1765268387"></script>
  
   </div>
 
@@ -1453,6 +1453,7 @@
         <li><a href="#week-4-objectives">Week 4 Objectives:</a></li>
         <li><a href="#tasks-to-be-carried-out-this-week">Tasks to be carried out this week:</a></li>
         <li><a href="#week-4-achievements">Week 4 Achievements:</a></li>
+        <li><a href="#lessons-learned">LESSONS LEARNED</a></li>
       </ul>
     </li>
   </ul>
@@ -1479,114 +1480,94 @@
 
 
 
-	
-<div
-  class="notices warning"
-  
->
-  <p>⚠️ <strong>Note:</strong> The following information is for reference purposes only. Please <strong>do not copy verbatim</strong> for your own report, including this warning.</p>
-
-</div>
-
-<h3 id="week-4-objectives">Week 4 Objectives:</h3>
+	<h3 id="week-4-objectives">Week 4 Objectives:</h3>
 <ul>
-<li>Connect and get acquainted with members of First Cloud Journey.</li>
-<li>Understand basic AWS services, how to use the console &amp; CLI.</li>
+<li>Master infrastructure administration and interact with core services (IAM, VPC, EC2, S3) entirely via the <strong>AWS CLI v2</strong>, fostering an automation-first mindset in operations.</li>
+<li>Design and deploy a comprehensive data protection strategy using <strong>AWS Backup</strong>, integrating notification mechanisms (SNS) and automated restore testing to guarantee system recoverability.</li>
+<li>Master the workflow and successfully execute bidirectional virtual machine migration between On-premise environments and AWS using <strong>VM Import/Export</strong>, covering image format handling and advanced security permission configurations.</li>
 </ul>
 <h3 id="tasks-to-be-carried-out-this-week">Tasks to be carried out this week:</h3>
 <table>
   <thead>
       <tr>
-          <th>Day</th>
-          <th>Task</th>
-          <th>Start Date</th>
-          <th>Completion Date</th>
-          <th>Reference Material</th>
+          <th style="text-align: left">Day</th>
+          <th style="text-align: left">Task</th>
+          <th style="text-align: left">Start Date</th>
+          <th style="text-align: left">End Date</th>
+          <th style="text-align: left">Source</th>
       </tr>
   </thead>
   <tbody>
       <tr>
-          <td>2</td>
-          <td>- Get acquainted with FCJ members <br> - Read and take note of internship unit rules and regulations</td>
-          <td>08/11/2025</td>
-          <td>08/11/2025</td>
-          <td></td>
+          <td style="text-align: left">Mon</td>
+          <td style="text-align: left"><strong>TOPIC: INFRASTRUCTURE MANAGEMENT WITH AWS CLI (PART 1)</strong> <br> - <strong>Theoretical Insights:</strong> <br>  + AWS CLI v2 Overview: Benefits in automation and cross-platform management. <br>  + Authentication Mechanisms: Securing Access Keys/Secret Keys and managing environments via <strong>Profiles</strong>. <br>  + Output Formats (JSON, Table, Text) and utilizing Auto Prompt features. <br> - <strong>Practice:</strong> <br>  + Environment Setup: Install CLI, execute <code>aws configure</code> (Region: ap-southeast-1). <br>  + IAM Management: Create Groups, Users, and handle Access Keys via command line. <br>  + Network Deployment: Provision VPC, Subnets, Internet Gateways, and Route Tables purely via CLI commands.</td>
+          <td style="text-align: left">29/09/2025</td>
+          <td style="text-align: left">29/09/2025</td>
+          <td style="text-align: left"><a href="https://cloudjourney.awsstudygroup.com/">https://cloudjourney.awsstudygroup.com/</a></td>
       </tr>
       <tr>
-          <td>3</td>
-          <td>- Learn about AWS and its types of services <br>  + Compute <br>  + Storage <br>  + Networking <br>  + Database <br>  + &hellip; <br></td>
-          <td>08/12/2025</td>
-          <td>08/12/2025</td>
-          <td><a href="https://cloudjourney.awsstudygroup.com/">https://cloudjourney.awsstudygroup.com/</a></td>
+          <td style="text-align: left">Tue</td>
+          <td style="text-align: left"><strong>TOPIC: AWS CLI (PART 2) &amp; STRATEGIC BACKUP CONCEPTS</strong> <br> - <strong>AWS CLI Practice:</strong> <br>  + Compute &amp; Security: Create Key Pairs, Security Groups (SSH Port 22), and launch EC2 Instances. <br>  + Storage &amp; Messaging: Interact with S3 Buckets and publish test messages via SNS. <br>  + Resource Cleanup: Terminate EC2 and delete VPC/S3 components via CLI to prevent costs. <br> - <strong>AWS Backup Theory:</strong> <br>  + Defining <strong>RTO</strong> (Recovery Time Objective) and <strong>RPO</strong> (Recovery Point Objective). <br>  + AWS Backup Architecture: Understanding Backup Plans, Vault Lock, and centralized management.</td>
+          <td style="text-align: left">30/09/2025</td>
+          <td style="text-align: left">30/09/2025</td>
+          <td style="text-align: left"><a href="https://cloudjourney.awsstudygroup.com/">https://cloudjourney.awsstudygroup.com/</a></td>
       </tr>
       <tr>
-          <td>4</td>
-          <td>- Create AWS Free Tier account <br> - Learn about AWS Console &amp; AWS CLI <br> - <strong>Practice:</strong> <br>  + Create AWS account <br>  + Install &amp; configure AWS CLI <br>   + How to use AWS CLI</td>
-          <td>08/13/2025</td>
-          <td>08/13/2025</td>
-          <td><a href="https://cloudjourney.awsstudygroup.com/">https://cloudjourney.awsstudygroup.com/</a></td>
+          <td style="text-align: left">Wed</td>
+          <td style="text-align: left"><strong>TOPIC: IMPLEMENTING AWS BACKUP AUTOMATION</strong> <br> - <strong>Practice - Preparation Phase:</strong> <br>  + Initialize S3 Bucket for source code and deploy infrastructure (EC2, SNS, Lambda) using <strong>CloudFormation</strong>. <br> - <strong>Practice - Backup Configuration:</strong> <br>  + Create <strong>Backup Vault</strong> and define <strong>Backup Plan</strong> (Frequency: Daily). <br>  + Implement Automatic Resource Assignment via <strong>Tags</strong>. <br> - <strong>Practice - Monitoring:</strong> <br>  + Use CLI command <code>put-backup-vault-notifications</code> to route Backup Events to an SNS Topic.</td>
+          <td style="text-align: left">01/10/2025</td>
+          <td style="text-align: left">01/10/2025</td>
+          <td style="text-align: left"><a href="https://cloudjourney.awsstudygroup.com/">https://cloudjourney.awsstudygroup.com/</a></td>
       </tr>
       <tr>
-          <td>5</td>
-          <td>- Learn basic EC2: <br>  + Instance types <br>  + AMI <br>  + EBS <br>  + &hellip; <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br></td>
-          <td>08/14/2025</td>
-          <td>08/15/2025</td>
-          <td><a href="https://cloudjourney.awsstudygroup.com/">https://cloudjourney.awsstudygroup.com/</a></td>
+          <td style="text-align: left">Thu</td>
+          <td style="text-align: left"><strong>TOPIC: RESTORE VERIFICATION &amp; VM IMPORT OVERVIEW</strong> <br> - <strong>Practice - Testing &amp; Verification:</strong> <br>  + Generate On-Demand Backup and trigger the automation workflow. <br>  + Verify Pipeline: Backup Complete -&gt; SNS Alert -&gt; Lambda Trigger -&gt; Auto Restore -&gt; App Health Check. <br>  + Analyze Logs in <strong>CloudWatch</strong> and clean up the Backup Stack. <br> - <strong>VM Import/Export Theory:</strong> <br>  + Supported Formats (OVA, VMDK, VHD) and technical constraints (Encryption, Boot mode). <br>  + Prerequisites for S3 Buckets and IAM Roles (vmimport). <br> - <strong>Practice - VM Preparation:</strong> <br>  + Setup Ubuntu VM (OpenSSH enabled) on VMware/VirtualBox and export the disk image.</td>
+          <td style="text-align: left">02/10/2025</td>
+          <td style="text-align: left">02/10/2025</td>
+          <td style="text-align: left"><a href="https://cloudjourney.awsstudygroup.com/">https://cloudjourney.awsstudygroup.com/</a></td>
       </tr>
       <tr>
-          <td>6</td>
-          <td>- <strong>Practice:</strong> <br>  + Launch an EC2 instance <br>  + Connect via SSH <br>  + Attach an EBS volume</td>
-          <td>08/15/2025</td>
-          <td>08/15/2025</td>
-          <td><a href="https://cloudjourney.awsstudygroup.com/">https://cloudjourney.awsstudygroup.com/</a></td>
+          <td style="text-align: left">Fri</td>
+          <td style="text-align: left"><strong>TOPIC: EXECUTING MIGRATION (VM IMPORT/EXPORT)</strong> <br> - <strong>Practice - Import to AWS:</strong> <br>  + Upload Image to S3 and configure <code>trust-policy</code>, <code>role-policy</code> for IAM Role. <br>  + Execute <code>aws ec2 import-image</code>, monitor progress, and Launch Instance from the new AMI. <br> - <strong>Practice - Export from AWS:</strong> <br>  + Configure S3 ACLs (Grant &lsquo;Write&rsquo; permissions to AWS Service). <br>  + Execute <code>create-instance-export-task</code> or <code>export-image</code>. <br> - <strong>Weekly Conclusion:</strong> <br>  + Review and Terminate all resources (EC2, AMIs, S3, Snapshots) created during the week.</td>
+          <td style="text-align: left">03/10/2025</td>
+          <td style="text-align: left">03/10/2025</td>
+          <td style="text-align: left"><a href="https://cloudjourney.awsstudygroup.com/">https://cloudjourney.awsstudygroup.com/</a></td>
       </tr>
   </tbody>
 </table>
 <h3 id="week-4-achievements">Week 4 Achievements:</h3>
 <ul>
 <li>
-<p>Understood what AWS is and mastered the basic service groups:</p>
+<p><strong>Mastered Infrastructure Management via CLI (AWS CLI v2):</strong></p>
 <ul>
-<li>Compute</li>
-<li>Storage</li>
-<li>Networking</li>
-<li>Database</li>
-<li>&hellip;</li>
+<li>Successfully transitioned from a &ldquo;Click-ops&rdquo; mindset (manual Console operations) to full resource management (IAM, VPC, EC2, S3) using command lines.</li>
+<li>Proficient in configuring multi-environment contexts (<strong>Profiles</strong>), handling JSON/Table outputs, and utilizing <code>Auto-prompt</code> to accelerate operations.</li>
+<li>Constructed a complete Network Architecture (VPC, Subnets, Internet Gateway, Route Tables) without relying on the Graphical User Interface (GUI).</li>
 </ul>
 </li>
 <li>
-<p>Successfully created and configured an AWS Free Tier account.</p>
-</li>
-<li>
-<p>Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.</p>
-</li>
-<li>
-<p>Installed and configured AWS CLI on the computer, including:</p>
+<p><strong>Architected a Comprehensive Data Protection Strategy:</strong></p>
 <ul>
-<li>Access Key</li>
-<li>Secret Key</li>
-<li>Default Region</li>
-<li>&hellip;</li>
+<li>Established an automated <strong>AWS Backup</strong> workflow integrated with SNS notifications.</li>
+<li>Deployed an <strong>Automated &ldquo;Test-Restore&rdquo; Pattern</strong>: implemented Lambda functions to automatically trigger a restore and verify data integrity immediately after backup completion—ensuring RTO/RPO targets are practically valid, not just theoretical.</li>
 </ul>
 </li>
 <li>
-<p>Used AWS CLI to perform basic operations such as:</p>
+<p><strong>Executed Hybrid Cloud Migration Workflows:</strong></p>
 <ul>
-<li>Check account &amp; configuration information</li>
-<li>Retrieve the list of regions</li>
-<li>View EC2 service</li>
-<li>Create and manage key pairs</li>
-<li>Check information about running services</li>
-<li>&hellip;</li>
+<li>Grasped the end-to-end process of packaging On-premise VMs (VMware/VirtualBox) into standard formats (.vmdk/.ova).</li>
+<li>Successfully performed <strong>Import</strong> operations (VM to AMI) and <strong>Export</strong> operations (AWS to Local).</li>
+<li>Correctly configured complex permissions, including IAM Roles and S3 ACLs, to authorize the VM Import/Export service.</li>
 </ul>
 </li>
-<li>
-<p>Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.</p>
-</li>
-<li>
-<p>&hellip;</p>
-</li>
 </ul>
+<h3 id="lessons-learned">LESSONS LEARNED</h3>
+<p><strong>&ldquo;Backup is insufficient; Restore is the goal&rdquo;:</strong>
+A backup that has never been tested is potentially just a large corrupted file. Automating the post-backup verification process (as demonstrated with Lambda) is a mandatory standard for Production systems to avoid the &ldquo;Backup Success, Restore Failed&rdquo; nightmare.</p>
+<p><strong>The Scalability of CLI:</strong>
+While the Console is excellent for learning, the CLI is the tool for professional engineering. The ability to script repetitive tasks (like bulk user creation or scheduled instance toggling) reduces operational time by 80% and significantly minimizes human error.</p>
+<p><strong>Security in Migration:</strong>
+Moving data between On-premise and Cloud (Import/Export) is the most vulnerable phase for security. It is critical to strictly control S3 access (blocking public access), encrypt data in transit, and sanitize the VM (remove hard-coded credentials) before packaging for migration.</p>
 
 
 
@@ -2694,19 +2675,19 @@
     <div style="left: -1000px; overflow: scroll; position: absolute; top: -1000px; border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;">
       <div style="border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;"></div>
     </div>
-    <script src="../../js/clipboard.min.js?1765267035"></script>
-    <script src="../../js/perfect-scrollbar.min.js?1765267035"></script>
-    <script src="../../js/perfect-scrollbar.jquery.min.js?1765267035"></script>
-    <script src="../../js/jquery.sticky.js?1765267035"></script>
-    <script src="../../js/featherlight.min.js?1765267035"></script>
-    <script src="../../js/highlight.pack.js?1765267035"></script>
+    <script src="../../js/clipboard.min.js?1765268387"></script>
+    <script src="../../js/perfect-scrollbar.min.js?1765268387"></script>
+    <script src="../../js/perfect-scrollbar.jquery.min.js?1765268387"></script>
+    <script src="../../js/jquery.sticky.js?1765268387"></script>
+    <script src="../../js/featherlight.min.js?1765268387"></script>
+    <script src="../../js/highlight.pack.js?1765268387"></script>
     <script>hljs.initHighlightingOnLoad();</script>
-    <script src="../../js/modernizr.custom-3.6.0.js?1765267035"></script>
-    <script src="../../js/learn.js?1765267035"></script>
-    <script src="../../js/hugo-learn.js?1765267035"></script>
+    <script src="../../js/modernizr.custom-3.6.0.js?1765268387"></script>
+    <script src="../../js/learn.js?1765268387"></script>
+    <script src="../../js/hugo-learn.js?1765268387"></script>
 
-    <link href="../../mermaid/mermaid.css?1765267035" rel="stylesheet" />
-    <script src="../../mermaid/mermaid.js?1765267035"></script>
+    <link href="../../mermaid/mermaid.css?1765268387" rel="stylesheet" />
+    <script src="../../mermaid/mermaid.js?1765268387"></script>
     <script>
         mermaid.initialize({ startOnLoad: true });
     </script>

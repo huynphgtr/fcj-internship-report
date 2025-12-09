@@ -4,53 +4,44 @@ weight: 1
 chapter: false
 pre: " <b> 1.4. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
-
 
 ### Week 4 Objectives:
+*   Master infrastructure administration and interact with core services (IAM, VPC, EC2, S3) entirely via the **AWS CLI v2**, fostering an automation-first mindset in operations.
+*   Design and deploy a comprehensive data protection strategy using **AWS Backup**, integrating notification mechanisms (SNS) and automated restore testing to guarantee system recoverability.
+*   Master the workflow and successfully execute bidirectional virtual machine migration between On-premise environments and AWS using **VM Import/Export**, covering image format handling and advanced security permission configurations.
 
-* Connect and get acquainted with members of First Cloud Journey.
-* Understand basic AWS services, how to use the console & CLI.
 
 ### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-
+| Day | Task | Start Date | End Date | Source |
+| :--- | :--- | :--- | :--- | :--- |
+| Mon | **TOPIC: INFRASTRUCTURE MANAGEMENT WITH AWS CLI (PART 1)** <br> - **Theoretical Insights:** <br>&emsp; + AWS CLI v2 Overview: Benefits in automation and cross-platform management. <br>&emsp; + Authentication Mechanisms: Securing Access Keys/Secret Keys and managing environments via **Profiles**. <br>&emsp; + Output Formats (JSON, Table, Text) and utilizing Auto Prompt features. <br> - **Practice:** <br>&emsp; + Environment Setup: Install CLI, execute `aws configure` (Region: ap-southeast-1). <br>&emsp; + IAM Management: Create Groups, Users, and handle Access Keys via command line. <br>&emsp; + Network Deployment: Provision VPC, Subnets, Internet Gateways, and Route Tables purely via CLI commands. | 29/09/2025 | 29/09/2025 | <https://cloudjourney.awsstudygroup.com/> |
+| Tue | **TOPIC: AWS CLI (PART 2) & STRATEGIC BACKUP CONCEPTS** <br> - **AWS CLI Practice:** <br>&emsp; + Compute & Security: Create Key Pairs, Security Groups (SSH Port 22), and launch EC2 Instances. <br>&emsp; + Storage & Messaging: Interact with S3 Buckets and publish test messages via SNS. <br>&emsp; + Resource Cleanup: Terminate EC2 and delete VPC/S3 components via CLI to prevent costs. <br> - **AWS Backup Theory:** <br>&emsp; + Defining **RTO** (Recovery Time Objective) and **RPO** (Recovery Point Objective). <br>&emsp; + AWS Backup Architecture: Understanding Backup Plans, Vault Lock, and centralized management. | 30/09/2025 | 30/09/2025 | <https://cloudjourney.awsstudygroup.com/> |
+| Wed | **TOPIC: IMPLEMENTING AWS BACKUP AUTOMATION** <br> - **Practice - Preparation Phase:** <br>&emsp; + Initialize S3 Bucket for source code and deploy infrastructure (EC2, SNS, Lambda) using **CloudFormation**. <br> - **Practice - Backup Configuration:** <br>&emsp; + Create **Backup Vault** and define **Backup Plan** (Frequency: Daily). <br>&emsp; + Implement Automatic Resource Assignment via **Tags**. <br> - **Practice - Monitoring:** <br>&emsp; + Use CLI command `put-backup-vault-notifications` to route Backup Events to an SNS Topic. | 01/10/2025 | 01/10/2025 | <https://cloudjourney.awsstudygroup.com/> |
+| Thu | **TOPIC: RESTORE VERIFICATION & VM IMPORT OVERVIEW** <br> - **Practice - Testing & Verification:** <br>&emsp; + Generate On-Demand Backup and trigger the automation workflow. <br>&emsp; + Verify Pipeline: Backup Complete -> SNS Alert -> Lambda Trigger -> Auto Restore -> App Health Check. <br>&emsp; + Analyze Logs in **CloudWatch** and clean up the Backup Stack. <br> - **VM Import/Export Theory:** <br>&emsp; + Supported Formats (OVA, VMDK, VHD) and technical constraints (Encryption, Boot mode). <br>&emsp; + Prerequisites for S3 Buckets and IAM Roles (vmimport). <br> - **Practice - VM Preparation:** <br>&emsp; + Setup Ubuntu VM (OpenSSH enabled) on VMware/VirtualBox and export the disk image. | 02/10/2025 | 02/10/2025 | <https://cloudjourney.awsstudygroup.com/> |
+| Fri | **TOPIC: EXECUTING MIGRATION (VM IMPORT/EXPORT)** <br> - **Practice - Import to AWS:** <br>&emsp; + Upload Image to S3 and configure `trust-policy`, `role-policy` for IAM Role. <br>&emsp; + Execute `aws ec2 import-image`, monitor progress, and Launch Instance from the new AMI. <br> - **Practice - Export from AWS:** <br>&emsp; + Configure S3 ACLs (Grant 'Write' permissions to AWS Service). <br>&emsp; + Execute `create-instance-export-task` or `export-image`. <br> - **Weekly Conclusion:** <br>&emsp; + Review and Terminate all resources (EC2, AMIs, S3, Snapshots) created during the week. | 03/10/2025 | 03/10/2025 | <https://cloudjourney.awsstudygroup.com/> |
 
 ### Week 4 Achievements:
+*   **Mastered Infrastructure Management via CLI (AWS CLI v2):**
+    *   Successfully transitioned from a "Click-ops" mindset (manual Console operations) to full resource management (IAM, VPC, EC2, S3) using command lines.
+    *   Proficient in configuring multi-environment contexts (**Profiles**), handling JSON/Table outputs, and utilizing `Auto-prompt` to accelerate operations.
+    *   Constructed a complete Network Architecture (VPC, Subnets, Internet Gateway, Route Tables) without relying on the Graphical User Interface (GUI).
 
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
+*   **Architected a Comprehensive Data Protection Strategy:**
+    *   Established an automated **AWS Backup** workflow integrated with SNS notifications.
+    *   Deployed an **Automated "Test-Restore" Pattern**: implemented Lambda functions to automatically trigger a restore and verify data integrity immediately after backup completion—ensuring RTO/RPO targets are practically valid, not just theoretical.
 
-* Successfully created and configured an AWS Free Tier account.
+*   **Executed Hybrid Cloud Migration Workflows:**
+    *   Grasped the end-to-end process of packaging On-premise VMs (VMware/VirtualBox) into standard formats (.vmdk/.ova).
+    *   Successfully performed **Import** operations (VM to AMI) and **Export** operations (AWS to Local).
+    *   Correctly configured complex permissions, including IAM Roles and S3 ACLs, to authorize the VM Import/Export service.
 
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
 
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
+### LESSONS LEARNED
+**"Backup is insufficient; Restore is the goal":**
+    A backup that has never been tested is potentially just a large corrupted file. Automating the post-backup verification process (as demonstrated with Lambda) is a mandatory standard for Production systems to avoid the "Backup Success, Restore Failed" nightmare.
 
-* Used AWS CLI to perform basic operations such as:
+**The Scalability of CLI:**
+    While the Console is excellent for learning, the CLI is the tool for professional engineering. The ability to script repetitive tasks (like bulk user creation or scheduled instance toggling) reduces operational time by 80% and significantly minimizes human error.
 
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+**Security in Migration:**
+    Moving data between On-premise and Cloud (Import/Export) is the most vulnerable phase for security. It is critical to strictly control S3 access (blocking public access), encrypt data in transit, and sanitize the VM (remove hard-coded credentials) before packaging for migration.
