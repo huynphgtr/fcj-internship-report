@@ -5,8 +5,6 @@ chapter: false
 pre: " <b> 4. </b> "
 ---
 
-During my internship, I participated in six events. Each one was a memorable experience that provided new, interesting, and useful knowledge, along with gifts and wonderful moments.
-
 ### [Event 1](4.1-Event1/)  
 **Event Name:** Kick-off AWS FCJ Workforce - FPTU OJT FALL 2025 <br>
 **Date & Time:** Saturday, 6th September 2025, 8:30 AM - 12:00 AM <br>

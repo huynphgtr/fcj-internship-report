@@ -5,9 +5,6 @@ chapter: false
 pre: " <b> 4. </b> "
 ---
 
-Trong suốt kỳ thực tập của mình, em đã tham gia sáu sự kiện. Mỗi sự kiện là một trải nghiệm đáng nhớ, cho em thêm kiến thức mới, thú vị và hữu ích, cùng với những món quà và những khoảnh khắc tuyệt vời.
-
-
 ### [Sự kiện 1](4.1-Event1/)
 
 **Tên Sự kiện:** Khai giảng AWS FCJ Workforce - FPTU OJT FALL 2025 <br>

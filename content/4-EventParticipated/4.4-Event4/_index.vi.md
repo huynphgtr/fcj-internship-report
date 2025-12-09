@@ -216,3 +216,14 @@ Sau sự kiện này, tôi định hướng:
    * Luyện tập các dạng prompt: zero-shot, few-shot, CoT trên chính các bài toán mình đang làm (AI/ML, DevOps, Security).
    * Ghi lại các “prompt pattern” hiệu quả thành một thư viện dùng lại cho nhiều dự án.
 
+
+### V. Một số hình ảnh trong sự kiện
+
+![Foundation Model](/images/4-Event/4.4-AWS/1.jpeg)
+![What are Embedding?](/images/4-Event/4.4-AWS/2.jpeg)
+![Amazon Titan Embedding](/images/4-Event/4.4-AWS/3.jpeg)
+![RAG in action](/images/4-Event/4.4-AWS/4.jpeg)
+![Data ingestion workflow](/images/4-Event/4.4-AWS/5.jpeg)
+![AWS AI Service](/images/4-Event/4.4-AWS/6.jpeg)
+![Lookout Family](/images/4-Event/4.4-AWS/7.jpeg)
+![Pipecat](/images/4-Event/4.4-AWS/8.jpeg)

@@ -335,3 +335,8 @@ Bài thu hoạch này giúp tôi tổng hợp lại toàn bộ nội dung buổi
 
 ### V. Một số hình ảnh trong sự kiện
 
+![1](/images/4-Event/4.6-AWS/1.jpeg)
+![2](/images/4-Event/4.6-AWS/2.jpeg)
+![3](/images/4-Event/4.6-AWS/3.jpeg)
+![4](/images/4-Event/4.6-AWS/4.jpeg)
+![5](/images/4-Event/4.6-AWS/5.jpeg)

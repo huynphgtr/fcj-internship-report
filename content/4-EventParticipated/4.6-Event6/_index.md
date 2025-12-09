@@ -331,3 +331,11 @@ The wrap-up emphasized:
      * Then aim for **AWS Certified Security – Specialty** as a medium-term goal.
 
 This reflection helps me synthesize the entire content of the 29/11 session according to the 5 Security Pillar components and clearly shape how to apply them to real-world systems that I am building or will build on AWS.
+
+### V. Some photos from the event
+
+![1](/images/4-Event/4.6-AWS/1.jpeg)
+![2](/images/4-Event/4.6-AWS/2.jpeg)
+![3](/images/4-Event/4.6-AWS/3.jpeg)
+![4](/images/4-Event/4.6-AWS/4.jpeg)
+![5](/images/4-Event/4.6-AWS/5.jpeg)

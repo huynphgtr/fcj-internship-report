@@ -282,3 +282,11 @@ Nhìn chung, sự kiện ngày 17/11 đã giúp tôi **khớp nối các mảnh 
    * Trung hạn, tôi đặt mục tiêu chuẩn bị cho **AWS Certified Developer – Associate**, sau đó hướng tới **AWS DevOps Engineer – Professional** khi đã có đủ trải nghiệm thực tế.
 
 Bài thu hoạch này là cơ sở để tôi hệ thống lại kiến thức về DevOps trên AWS, đồng thời làm guideline cụ thể cho việc thiết kế và tối ưu các hệ thống, dự án cá nhân trong giai đoạn tiếp theo.
+
+### V. Một số hình ảnh trong sự kiện
+
+![Why does DevOps Role exist?](/images/4-Event/4.5-AWS/1.jpeg)
+![DevOps culture elements](/images/4-Event/4.5-AWS/2.jpeg)
+![Next-generation DevOps](/images/4-Event/4.5-AWS/3.jpeg)
+![4](/images/4-Event/4.5-AWS/4.jpeg)
+![Why ClickOps isn't ideal](/images/4-Event/4.5-AWS/5.jpeg)

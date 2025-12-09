@@ -219,3 +219,14 @@ After this event, I plan to:
 
    * Practice different prompt types: zero-shot, few-shot, CoT on my own use cases (AI/ML, DevOps, Security).
    * Record effective “prompt patterns” into a reusable library for multiple projects.
+
+### V. Images
+
+![Foundation Model](/images/4-Event/4.4-AWS/1.jpeg)
+![What are Embedding?](/images/4-Event/4.4-AWS/2.jpeg)
+![Amazon Titan Embedding](/images/4-Event/4.4-AWS/3.jpeg)
+![RAG in action](/images/4-Event/4.4-AWS/4.jpeg)
+![Data ingestion workflow](/images/4-Event/4.4-AWS/5.jpeg)
+![AWS AI Service](/images/4-Event/4.4-AWS/6.jpeg)
+![Lookout Family](/images/4-Event/4.4-AWS/7.jpeg)
+![Pipecat](/images/4-Event/4.4-AWS/8.jpeg)

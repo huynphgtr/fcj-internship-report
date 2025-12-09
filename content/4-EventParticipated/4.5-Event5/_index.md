@@ -282,3 +282,11 @@ Overall, the event on 17/11 helped me **connect previously scattered DevOps piec
    * In the medium term, I aim to prepare for **AWS Certified Developer – Associate**, and then move towards **AWS DevOps Engineer – Professional** once I have sufficient hands-on experience.
 
 This reflection serves as a foundation for systematizing my knowledge of DevOps on AWS and as a concrete guideline for designing and optimizing systems and personal projects in the upcoming period.
+
+### V. Some photos from the event
+
+![Why does DevOps Role exist?](/images/4-Event/4.5-AWS/1.jpeg)
+![DevOps culture elements](/images/4-Event/4.5-AWS/2.jpeg)
+![Next-generation DevOps](/images/4-Event/4.5-AWS/3.jpeg)
+![4](/images/4-Event/4.5-AWS/4.jpeg)
+![Why ClickOps isn't ideal](/images/4-Event/4.5-AWS/5.jpeg)
