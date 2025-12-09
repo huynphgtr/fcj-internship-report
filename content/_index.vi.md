@@ -23,7 +23,7 @@ chapter: false
 
 &emsp; **Thời gian thực tập:** Từ ngày 08/09/2025 đến ngày 08/12/2025
 
-<img src="/images/aws_profile.jpg" alt="Ảnh hồ sơ" width="50%">
+<img src="/images/MyProfile.png" alt="Ảnh hồ sơ" width="50%">
 
 ### Nội dung báo cáo
 

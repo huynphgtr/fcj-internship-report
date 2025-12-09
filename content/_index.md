@@ -23,7 +23,7 @@ chapter: false
 
 &emsp; **Internship Duration:** From 08/09/2025 to 08/12/2025
 
-<img src="/images/aws_profile.jpg" alt="Profile picture" width="50%">
+<img src="/images/MyProfile.png" alt="Profile picture" width="50%">
 
 ### Report Content
 

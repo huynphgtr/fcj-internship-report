@@ -26,6 +26,18 @@
                 href="http://localhost:1313/repo-name/vi/5-workshop/5.3-backend-development/5.3.1-prepare/"
                 />
   </url><url>
+    <loc>http://localhost:1313/repo-name/vi/5-workshop/5.2-frontend-development/5.2.1-preparation/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/repo-name/5-workshop/5.2-frontend-development/5.2.1-preparation/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="vi"
+                href="http://localhost:1313/repo-name/vi/5-workshop/5.2-frontend-development/5.2.1-preparation/"
+                />
+  </url><url>
     <loc>http://localhost:1313/repo-name/vi/4-eventparticipated/4.1-event1/</loc>
     <xhtml:link
                 rel="alternate"
@@ -108,6 +120,18 @@
                 rel="alternate"
                 hreflang="vi"
                 href="http://localhost:1313/repo-name/vi/5-workshop/5.1-workshop-overview/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/repo-name/vi/5-workshop/5.4-ai-development/5.4.1-architecture/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/repo-name/5-workshop/5.4-ai-development/5.4.1-architecture/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="vi"
+                href="http://localhost:1313/repo-name/vi/5-workshop/5.4-ai-development/5.4.1-architecture/"
                 />
   </url><url>
     <loc>http://localhost:1313/repo-name/vi/1-worklog/</loc>
@@ -242,6 +266,18 @@
                 href="http://localhost:1313/repo-name/vi/2-proposal/"
                 />
   </url><url>
+    <loc>http://localhost:1313/repo-name/vi/5-workshop/5.4-ai-development/5.4.2-data-strategy/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/repo-name/5-workshop/5.4-ai-development/5.4.2-data-strategy/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="vi"
+                href="http://localhost:1313/repo-name/vi/5-workshop/5.4-ai-development/5.4.2-data-strategy/"
+                />
+  </url><url>
     <loc>http://localhost:1313/repo-name/vi/5-workshop/5.2-frontend-development/</loc>
     <xhtml:link
                 rel="alternate"
@@ -302,6 +338,18 @@
                 href="http://localhost:1313/repo-name/vi/1-worklog/1.12-week12/"
                 />
   </url><url>
+    <loc>http://localhost:1313/repo-name/vi/5-workshop/5.2-frontend-development/5.2.2-ui-implementation/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/repo-name/5-workshop/5.2-frontend-development/5.2.2-ui-implementation/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="vi"
+                href="http://localhost:1313/repo-name/vi/5-workshop/5.2-frontend-development/5.2.2-ui-implementation/"
+                />
+  </url><url>
     <loc>http://localhost:1313/repo-name/vi/3-blogstranslated/</loc>
     <xhtml:link
                 rel="alternate"
@@ -326,6 +374,18 @@
                 href="http://localhost:1313/repo-name/vi/5-workshop/5.3-backend-development/5.3.3-configure-serverless/"
                 />
   </url><url>
+    <loc>http://localhost:1313/repo-name/vi/5-workshop/5.4-ai-development/5.4.3-storage-retrieval/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/repo-name/5-workshop/5.4-ai-development/5.4.3-storage-retrieval/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="vi"
+                href="http://localhost:1313/repo-name/vi/5-workshop/5.4-ai-development/5.4.3-storage-retrieval/"
+                />
+  </url><url>
     <loc>http://localhost:1313/repo-name/vi/5-workshop/5.3-backend-development/</loc>
     <xhtml:link
                 rel="alternate"
@@ -336,6 +396,30 @@
                 rel="alternate"
                 hreflang="vi"
                 href="http://localhost:1313/repo-name/vi/5-workshop/5.3-backend-development/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/repo-name/vi/5-workshop/5.2-frontend-development/5.2.3-integration/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/repo-name/5-workshop/5.2-frontend-development/5.2.3-integration/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="vi"
+                href="http://localhost:1313/repo-name/vi/5-workshop/5.2-frontend-development/5.2.3-integration/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/repo-name/vi/5-workshop/5.4-ai-development/5.4.4-models-rag/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/repo-name/5-workshop/5.4-ai-development/5.4.4-models-rag/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="vi"
+                href="http://localhost:1313/repo-name/vi/5-workshop/5.4-ai-development/5.4.4-models-rag/"
                 />
   </url><url>
     <loc>http://localhost:1313/repo-name/vi/4-eventparticipated/</loc>
@@ -374,6 +458,42 @@
                 href="http://localhost:1313/repo-name/vi/5-workshop/5.3-backend-development/5.3.4-aws-ssm/"
                 />
   </url><url>
+    <loc>http://localhost:1313/repo-name/vi/5-workshop/5.2-frontend-development/5.2.4-deployment/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/repo-name/5-workshop/5.2-frontend-development/5.2.4-deployment/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="vi"
+                href="http://localhost:1313/repo-name/vi/5-workshop/5.2-frontend-development/5.2.4-deployment/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/repo-name/vi/5-workshop/5.4-ai-development/5.4.5-cicd/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/repo-name/5-workshop/5.4-ai-development/5.4.5-cicd/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="vi"
+                href="http://localhost:1313/repo-name/vi/5-workshop/5.4-ai-development/5.4.5-cicd/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/repo-name/vi/5-workshop/5.2-frontend-development/5.2.5-advanced-deployment/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/repo-name/5-workshop/5.2-frontend-development/5.2.5-advanced-deployment/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="vi"
+                href="http://localhost:1313/repo-name/vi/5-workshop/5.2-frontend-development/5.2.5-advanced-deployment/"
+                />
+  </url><url>
     <loc>http://localhost:1313/repo-name/vi/5-workshop/5.3-backend-development/5.3.5-cicd/</loc>
     <xhtml:link
                 rel="alternate"
@@ -398,6 +518,18 @@
                 href="http://localhost:1313/repo-name/vi/5-workshop/"
                 />
   </url><url>
+    <loc>http://localhost:1313/repo-name/vi/5-workshop/5.4-ai-development/5.4.6-roadmap/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/repo-name/5-workshop/5.4-ai-development/5.4.6-roadmap/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="vi"
+                href="http://localhost:1313/repo-name/vi/5-workshop/5.4-ai-development/5.4.6-roadmap/"
+                />
+  </url><url>
     <loc>http://localhost:1313/repo-name/vi/5-workshop/5.3-backend-development/5.3.6-microservice/</loc>
     <xhtml:link
                 rel="alternate"
@@ -408,6 +540,18 @@
                 rel="alternate"
                 hreflang="vi"
                 href="http://localhost:1313/repo-name/vi/5-workshop/5.3-backend-development/5.3.6-microservice/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/repo-name/vi/5-workshop/5.2-frontend-development/5.2.6-backend-architecture/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/repo-name/5-workshop/5.2-frontend-development/5.2.6-backend-architecture/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="vi"
+                href="http://localhost:1313/repo-name/vi/5-workshop/5.2-frontend-development/5.2.6-backend-architecture/"
                 />
   </url><url>
     <loc>http://localhost:1313/repo-name/vi/6-self-evaluation/</loc>
@@ -434,28 +578,40 @@
                 href="http://localhost:1313/repo-name/vi/7-feedback/"
                 />
   </url><url>
-    <loc>http://localhost:1313/repo-name/vi/5-workshop/5.3-backend-development/5.4.7-email/</loc>
+    <loc>http://localhost:1313/repo-name/vi/5-workshop/5.2-frontend-development/5.2.7-cleanup/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="http://localhost:1313/repo-name/5-workshop/5.3-backend-development/5.4.7-email/"
+                href="http://localhost:1313/repo-name/5-workshop/5.2-frontend-development/5.2.7-cleanup/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="http://localhost:1313/repo-name/vi/5-workshop/5.3-backend-development/5.4.7-email/"
+                href="http://localhost:1313/repo-name/vi/5-workshop/5.2-frontend-development/5.2.7-cleanup/"
                 />
   </url><url>
-    <loc>http://localhost:1313/repo-name/vi/5-workshop/5.3-backend-development/5.4.8-summary/</loc>
+    <loc>http://localhost:1313/repo-name/vi/5-workshop/5.3-backend-development/5.3.7-email/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="http://localhost:1313/repo-name/5-workshop/5.3-backend-development/5.4.8-summary/"
+                href="http://localhost:1313/repo-name/5-workshop/5.3-backend-development/5.3.7-email/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="http://localhost:1313/repo-name/vi/5-workshop/5.3-backend-development/5.4.8-summary/"
+                href="http://localhost:1313/repo-name/vi/5-workshop/5.3-backend-development/5.3.7-email/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/repo-name/vi/5-workshop/5.3-backend-development/5.3.8-summary/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/repo-name/5-workshop/5.3-backend-development/5.3.8-summary/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="vi"
+                href="http://localhost:1313/repo-name/vi/5-workshop/5.3-backend-development/5.3.8-summary/"
                 />
   </url><url>
     <loc>http://localhost:1313/repo-name/vi/categories/</loc>
