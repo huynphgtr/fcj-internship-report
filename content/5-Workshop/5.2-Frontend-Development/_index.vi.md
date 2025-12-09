@@ -6,237 +6,61 @@ chapter : false
 pre : " <b> 5.2. </b> "
 ---
 
-#### IAM permissions
-Gắn IAM permission policy sau vào tài khoản aws user của bạn để triển khai và dọn dẹp tài nguyên trong workshop này.
-```
-{
-    "Version": "2012-10-17",
-    "Statement": [
-        {
-            "Sid": "VisualEditor0",
-            "Effect": "Allow",
-            "Action": [
-                "cloudformation:*",
-                "cloudwatch:*",
-                "ec2:AcceptTransitGatewayPeeringAttachment",
-                "ec2:AcceptTransitGatewayVpcAttachment",
-                "ec2:AllocateAddress",
-                "ec2:AssociateAddress",
-                "ec2:AssociateIamInstanceProfile",
-                "ec2:AssociateRouteTable",
-                "ec2:AssociateSubnetCidrBlock",
-                "ec2:AssociateTransitGatewayRouteTable",
-                "ec2:AssociateVpcCidrBlock",
-                "ec2:AttachInternetGateway",
-                "ec2:AttachNetworkInterface",
-                "ec2:AttachVolume",
-                "ec2:AttachVpnGateway",
-                "ec2:AuthorizeSecurityGroupEgress",
-                "ec2:AuthorizeSecurityGroupIngress",
-                "ec2:CreateClientVpnEndpoint",
-                "ec2:CreateClientVpnRoute",
-                "ec2:CreateCustomerGateway",
-                "ec2:CreateDhcpOptions",
-                "ec2:CreateFlowLogs",
-                "ec2:CreateInternetGateway",
-                "ec2:CreateLaunchTemplate",
-                "ec2:CreateNetworkAcl",
-                "ec2:CreateNetworkInterface",
-                "ec2:CreateNetworkInterfacePermission",
-                "ec2:CreateRoute",
-                "ec2:CreateRouteTable",
-                "ec2:CreateSecurityGroup",
-                "ec2:CreateSubnet",
-                "ec2:CreateSubnetCidrReservation",
-                "ec2:CreateTags",
-                "ec2:CreateTransitGateway",
-                "ec2:CreateTransitGatewayPeeringAttachment",
-                "ec2:CreateTransitGatewayPrefixListReference",
-                "ec2:CreateTransitGatewayRoute",
-                "ec2:CreateTransitGatewayRouteTable",
-                "ec2:CreateTransitGatewayVpcAttachment",
-                "ec2:CreateVpc",
-                "ec2:CreateVpcEndpoint",
-                "ec2:CreateVpcEndpointConnectionNotification",
-                "ec2:CreateVpcEndpointServiceConfiguration",
-                "ec2:CreateVpnConnection",
-                "ec2:CreateVpnConnectionRoute",
-                "ec2:CreateVpnGateway",
-                "ec2:DeleteCustomerGateway",
-                "ec2:DeleteFlowLogs",
-                "ec2:DeleteInternetGateway",
-                "ec2:DeleteNetworkInterface",
-                "ec2:DeleteNetworkInterfacePermission",
-                "ec2:DeleteRoute",
-                "ec2:DeleteRouteTable",
-                "ec2:DeleteSecurityGroup",
-                "ec2:DeleteSubnet",
-                "ec2:DeleteSubnetCidrReservation",
-                "ec2:DeleteTags",
-                "ec2:DeleteTransitGateway",
-                "ec2:DeleteTransitGatewayPeeringAttachment",
-                "ec2:DeleteTransitGatewayPrefixListReference",
-                "ec2:DeleteTransitGatewayRoute",
-                "ec2:DeleteTransitGatewayRouteTable",
-                "ec2:DeleteTransitGatewayVpcAttachment",
-                "ec2:DeleteVpc",
-                "ec2:DeleteVpcEndpoints",
-                "ec2:DeleteVpcEndpointServiceConfigurations",
-                "ec2:DeleteVpnConnection",
-                "ec2:DeleteVpnConnectionRoute",
-                "ec2:Describe*",
-                "ec2:DetachInternetGateway",
-                "ec2:DisassociateAddress",
-                "ec2:DisassociateRouteTable",
-                "ec2:GetLaunchTemplateData",
-                "ec2:GetTransitGatewayAttachmentPropagations",
-                "ec2:ModifyInstanceAttribute",
-                "ec2:ModifySecurityGroupRules",
-                "ec2:ModifyTransitGatewayVpcAttachment",
-                "ec2:ModifyVpcAttribute",
-                "ec2:ModifyVpcEndpoint",
-                "ec2:ReleaseAddress",
-                "ec2:ReplaceRoute",
-                "ec2:RevokeSecurityGroupEgress",
-                "ec2:RevokeSecurityGroupIngress",
-                "ec2:RunInstances",
-                "ec2:StartInstances",
-                "ec2:StopInstances",
-                "ec2:UpdateSecurityGroupRuleDescriptionsEgress",
-                "ec2:UpdateSecurityGroupRuleDescriptionsIngress",
-                "iam:AddRoleToInstanceProfile",
-                "iam:AttachRolePolicy",
-                "iam:CreateInstanceProfile",
-                "iam:CreatePolicy",
-                "iam:CreateRole",
-                "iam:DeleteInstanceProfile",
-                "iam:DeletePolicy",
-                "iam:DeleteRole",
-                "iam:DeleteRolePolicy",
-                "iam:DetachRolePolicy",
-                "iam:GetInstanceProfile",
-                "iam:GetPolicy",
-                "iam:GetRole",
-                "iam:GetRolePolicy",
-                "iam:ListPolicyVersions",
-                "iam:ListRoles",
-                "iam:PassRole",
-                "iam:PutRolePolicy",
-                "iam:RemoveRoleFromInstanceProfile",
-                "lambda:CreateFunction",
-                "lambda:DeleteFunction",
-                "lambda:DeleteLayerVersion",
-                "lambda:GetFunction",
-                "lambda:GetLayerVersion",
-                "lambda:InvokeFunction",
-                "lambda:PublishLayerVersion",
-                "logs:CreateLogGroup",
-                "logs:DeleteLogGroup",
-                "logs:DescribeLogGroups",
-                "logs:PutRetentionPolicy",
-                "route53:ChangeTagsForResource",
-                "route53:CreateHealthCheck",
-                "route53:CreateHostedZone",
-                "route53:CreateTrafficPolicy",
-                "route53:DeleteHostedZone",
-                "route53:DisassociateVPCFromHostedZone",
-                "route53:GetHostedZone",
-                "route53:ListHostedZones",
-                "route53domains:ListDomains",
-                "route53domains:ListOperations",
-                "route53domains:ListTagsForDomain",
-                "route53resolver:AssociateResolverEndpointIpAddress",
-                "route53resolver:AssociateResolverRule",
-                "route53resolver:CreateResolverEndpoint",
-                "route53resolver:CreateResolverRule",
-                "route53resolver:DeleteResolverEndpoint",
-                "route53resolver:DeleteResolverRule",
-                "route53resolver:DisassociateResolverEndpointIpAddress",
-                "route53resolver:DisassociateResolverRule",
-                "route53resolver:GetResolverEndpoint",
-                "route53resolver:GetResolverRule",
-                "route53resolver:ListResolverEndpointIpAddresses",
-                "route53resolver:ListResolverEndpoints",
-                "route53resolver:ListResolverRuleAssociations",
-                "route53resolver:ListResolverRules",
-                "route53resolver:ListTagsForResource",
-                "route53resolver:UpdateResolverEndpoint",
-                "route53resolver:UpdateResolverRule",
-                "s3:AbortMultipartUpload",
-                "s3:CreateBucket",
-                "s3:DeleteBucket",
-                "s3:DeleteObject",
-                "s3:GetAccountPublicAccessBlock",
-                "s3:GetBucketAcl",
-                "s3:GetBucketOwnershipControls",
-                "s3:GetBucketPolicy",
-                "s3:GetBucketPolicyStatus",
-                "s3:GetBucketPublicAccessBlock",
-                "s3:GetObject",
-                "s3:GetObjectVersion",
-                "s3:GetBucketVersioning",
-                "s3:ListAccessPoints",
-                "s3:ListAccessPointsForObjectLambda",
-                "s3:ListAllMyBuckets",
-                "s3:ListBucket",
-                "s3:ListBucketMultipartUploads",
-                "s3:ListBucketVersions",
-                "s3:ListJobs",
-                "s3:ListMultipartUploadParts",
-                "s3:ListMultiRegionAccessPoints",
-                "s3:ListStorageLensConfigurations",
-                "s3:PutAccountPublicAccessBlock",
-                "s3:PutBucketAcl",
-                "s3:PutBucketPolicy",
-                "s3:PutBucketPublicAccessBlock",
-                "s3:PutObject",
-                "secretsmanager:CreateSecret",
-                "secretsmanager:DeleteSecret",
-                "secretsmanager:DescribeSecret",
-                "secretsmanager:GetSecretValue",
-                "secretsmanager:ListSecrets",
-                "secretsmanager:ListSecretVersionIds",
-                "secretsmanager:PutResourcePolicy",
-                "secretsmanager:TagResource",
-                "secretsmanager:UpdateSecret",
-                "sns:ListTopics",
-                "ssm:DescribeInstanceProperties",
-                "ssm:DescribeSessions",
-                "ssm:GetConnectionStatus",
-                "ssm:GetParameters",
-                "ssm:ListAssociations",
-                "ssm:ResumeSession",
-                "ssm:StartSession",
-                "ssm:TerminateSession"
-            ],
-            "Resource": "*"
-        }
-    ]
-}
 
-```
+# Xây dựng Frontend Serverless với Next.js & AWS Amplify
 
-#### Khởi tạo tài nguyên bằng CloudFormation
+## 1. Tổng quan Workshop
 
-Trong lab này, chúng ta sẽ dùng N.Virginia region (us-east-1).
+Chào mừng bạn đến với Workshop **Xây dựng Frontend Serverless hiện đại** cho dự án **SorcererXtreme**.
 
-Để chuẩn bị cho môi trường làm workshop, chúng ta deploy CloudFormation template sau (click link): [PrivateLinkWorkshop ](https://us-east-1.console.aws.amazon.com/cloudformation/home?region=us-east-1#/stacks/quickcreate?templateURL=https://s3.us-east-1.amazonaws.com/reinvent-endpoints-builders-session/Nested.yaml&stackName=PLCloudSetup). Để nguyên các lựa chọn mặc định.
+Trong dự án này, Frontend đóng vai trò là "gương mặt đại diện", nơi người dùng tương tác trực tiếp với các tính năng huyền bí. Nhiệm vụ của chúng ta là xây dựng một giao diện đẹp, mượt mà và giao tiếp hiệu quả với các dịch vụ AWS phía sau.
 
-![create stack](/images/5-Workshop/5.2-Prerequisite/create-stack1.png)
+## 2. Kiến trúc Frontend (Frontend Architecture)
 
-+ Lựa chọn 2 mục acknowledgement 
-+ Chọn Create stack
+Chúng ta sẽ tập trung vào kiến trúc của phần Client (Frontend) và các điểm kết nối (Integration Points):
 
-![create stack](/images/5-Workshop/5.2-Prerequisite/create-stack2.png)
+![Frontend Architecture Diagram](/images/frontend_architecture_diagram.png)
 
-Quá trình triển khai CloudFormation cần khoảng 15 phút để hoàn thành.
+### Luồng hoạt động của Frontend:
 
-![complete](/images/5-Workshop/5.2-Prerequisite/complete.png)
+1.  **Hosting & Delivery:** Code Next.js được lưu trữ và vận hành trên **AWS Amplify**. Người dùng truy cập web thông qua mạng lưới CDN toàn cầu (CloudFront) tích hợp sẵn trong Amplify, đảm bảo tốc độ tải trang cực nhanh.
+2.  **Authentication (Xác thực):** Khi người dùng Đăng nhập, Frontend sẽ giao tiếp trực tiếp với **Amazon Cognito**. Cognito trả về một "Token" (giống như tấm vé thông hành).
+3.  **API Interaction (Giao tiếp):** Với mỗi yêu cầu (như chatbot hoặc xem bài Tarot), Frontend sẽ gửi Token kèm theo request đến **Amazon API Gateway**.
+4.  **Response:** Frontend nhận kết quả JSON từ API và hiển thị lên giao diện (Render UI). Frontend **không cần biết** phía sau API là Database gì hay AI model nào, nó chỉ quan tâm đến đầu vào (Request) và đầu ra (Response).
 
-+ 2 VPCs đã được tạo
+## 3. Công nghệ Frontend sử dụng (Tech Stack)
 
-![vpcs](/images/5-Workshop/5.2-Prerequisite/vpcs.png)
+Bộ công cụ "vũ khí" của Frontend Developer trong dự án này:
 
-+ 3 EC2s đã được tạo
+| Công nghệ | Vai trò | Tại sao dùng? |
+| :--- | :--- | :--- |
+| **Next.js (App Router)** | Framework | Hỗ trợ Server-Side Rendering (SSR) tốt cho SEO, Router mạnh mẽ. |
+| **AWS Amplify (Gen 2)** | Platform | Cung cấp Hosting, CI/CD tự động và thư viện kết nối Cloud cực nhanh. |
+| **Tailwind CSS** | Styling | Viết CSS nhanh, dễ dàng tùy chỉnh giao diện "Dark Mode" huyền bí. |
+| **Framer Motion** | Animation | Tạo hiệu ứng chuyển động mượt mà (như lật bài Tarot 3D). |
+| **Amplify UI** | Library | Bộ component có sẵn cho phần Đăng nhập/Đăng ký (Login UI). |
+| **Axios / Fetch** | HTTP Client | Dùng để gọi API Gateway. |
 
-![EC2](/images/5-Workshop/5.2-Prerequisite/ec2.png)
+## 4. Thời gian & Chi phí ước tính
+
+| Mục | Chi tiết |
+| :--- | :--- |
+| **Thời gian** | 2-3 giờ mỗi ngày |
+| **Chi phí** | **~$9.06/tháng** (Toàn bộ dự án) |
+
+## 5. Nội dung thực hành
+
+Chúng ta sẽ đi qua quy trình phát triển Frontend chuẩn:
+
+1.  [**Chuẩn bị môi trường:**](5.1-Preparation/) Thiết lập Next.js và Amplify.
+2.  [**UI Implementation:**](5.2-UI-Implementation/) Code giao diện Chat & Tarot với hiệu ứng động.
+3.  [**Integration:**](5.3-Integration/) Tích hợp Login (Cognito) và gọi API (Gateway).
+4.  [**CI/CD Pipeline:**](5.4-Deployment/) Đẩy code lên Git và tự động deploy ra Internet.
+5.  [**Advanced:**](5.5-Advanced-Deployment/) Cấu hình tên miền riêng và tối ưu SEO.
+6.  [**Backend Reference:**](5.6-Backend-Architecture/) Tìm hiểu mô hình RAG.
+7.  [**Cleanup:**](5.7-Cleanup/) Dọn dẹp tài nguyên.
+
+---
+{{% notice tip %}}
+**Tư duy Frontend:** Trong kiến trúc Serverless, Frontend không chỉ là "người hiển thị". Nó còn chịu trách nhiệm về **Bảo mật** (giữ Token an toàn) và **Tối ưu trải nghiệm** (xử lý Loading state khi chờ AI trả lời). Hãy chú ý các điểm này trong bài thực hành!
+{{% /notice %}}
