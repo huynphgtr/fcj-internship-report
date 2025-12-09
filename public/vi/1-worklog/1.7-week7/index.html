@@ -15,21 +15,21 @@
     <title>Worklog Tuần 7 :: Báo cáo thực tập</title>
 
     
-    <link href="../../../css/nucleus.css?1765268630" rel="stylesheet">
-    <link href="../../../css/fontawesome-all.min.css?1765268630" rel="stylesheet">
-    <link href="../../../css/hybrid.css?1765268630" rel="stylesheet">
-    <link href="../../../css/featherlight.min.css?1765268630" rel="stylesheet">
-    <link href="../../../css/perfect-scrollbar.min.css?1765268630" rel="stylesheet">
-    <link href="../../../css/auto-complete.css?1765268630" rel="stylesheet">
-    <link href="../../../css/atom-one-dark-reasonable.css?1765268630" rel="stylesheet">
-    <link href="../../../css/theme.css?1765268630" rel="stylesheet">
-    <link href="../../../css/hugo-theme.css?1765268630" rel="stylesheet">
+    <link href="../../../css/nucleus.css?1765270560" rel="stylesheet">
+    <link href="../../../css/fontawesome-all.min.css?1765270560" rel="stylesheet">
+    <link href="../../../css/hybrid.css?1765270560" rel="stylesheet">
+    <link href="../../../css/featherlight.min.css?1765270560" rel="stylesheet">
+    <link href="../../../css/perfect-scrollbar.min.css?1765270560" rel="stylesheet">
+    <link href="../../../css/auto-complete.css?1765270560" rel="stylesheet">
+    <link href="../../../css/atom-one-dark-reasonable.css?1765270560" rel="stylesheet">
+    <link href="../../../css/theme.css?1765270560" rel="stylesheet">
+    <link href="../../../css/hugo-theme.css?1765270560" rel="stylesheet">
     
-    <link href="../../../css/theme-workshop.css?1765268630" rel="stylesheet">
+    <link href="../../../css/theme-workshop.css?1765270560" rel="stylesheet">
     
     
 
-    <script src="../../../js/jquery-3.3.1.min.js?1765268630"></script>
+    <script src="../../../js/jquery-3.3.1.min.js?1765270560"></script>
 
     <style>
       :root #header + #content > #left > #rlblock_left{
@@ -88,14 +88,14 @@
     <span data-search-clear=""><i class="fas fa-times"></i></span>
 </div>
 
-<script type="text/javascript" src="../../../js/lunr.min.js?1765268630"></script>
-<script type="text/javascript" src="../../../js/auto-complete.js?1765268630"></script>
+<script type="text/javascript" src="../../../js/lunr.min.js?1765270560"></script>
+<script type="text/javascript" src="../../../js/auto-complete.js?1765270560"></script>
 <script type="text/javascript">
     
         var baseurl = "http:\/\/localhost:1313\/repo-name\/\/vi";
     
 </script>
-<script type="text/javascript" src="../../../js/search.js?1765268630"></script>
+<script type="text/javascript" src="../../../js/search.js?1765270560"></script>
  
   </div>
 
@@ -1182,7 +1182,18 @@
                 </div>
                 
                     <div class="progress">
-  <div class="wrapper"><nav id="TableOfContents"></nav></div>
+  <div class="wrapper"><nav id="TableOfContents">
+  <ul>
+    <li><a href="#tuần-7-thiết-lập-môi-trường-serverless-backend-foundation">Tuần 7: Thiết lập Môi trường Serverless (Backend Foundation)</a>
+      <ul>
+        <li><a href="#mục-tiêu-tuần-7">Mục tiêu Tuần 7:</a></li>
+        <li><a href="#các-công-việc-sẽ-được-thực-hiện-trong-tuần-này">Các công việc sẽ được thực hiện trong tuần này:</a></li>
+        <li><a href="#thành-tựu-tuần-7">Thành tựu Tuần 7:</a></li>
+        <li><a href="#bài-học-kinh-nghiệm">BÀI HỌC KINH NGHIỆM</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav></div>
 </div>
 
                 
@@ -1205,7 +1216,75 @@
 
 
 
-	
+	<h2 id="tuần-7-thiết-lập-môi-trường-serverless-backend-foundation">Tuần 7: Thiết lập Môi trường Serverless (Backend Foundation)</h2>
+<h3 id="mục-tiêu-tuần-7">Mục tiêu Tuần 7:</h3>
+<ul>
+<li>Hoàn thiện và triển khai cấu trúc Serverless Framework cốt lõi (Provider, Functions, Resources).</li>
+<li>Nắm vững quy trình triển khai Serverless, bao gồm cấp phát vai trò <strong>IAM</strong> và quản lý biến môi trường qua <strong>SSM</strong>.</li>
+<li>Thiết lập triển khai Frontend Next.js được đóng gói an toàn (Amplify/App Runner) gọi đến <strong>API Gateway Endpoint</strong>.</li>
+</ul>
+<h3 id="các-công-việc-sẽ-được-thực-hiện-trong-tuần-này">Các công việc sẽ được thực hiện trong tuần này:</h3>
+<table>
+  <thead>
+      <tr>
+          <th style="text-align: left">Ngày</th>
+          <th style="text-align: left">Công việc</th>
+          <th style="text-align: left">Ngày Bắt đầu</th>
+          <th style="text-align: left">Ngày Hoàn thành</th>
+          <th style="text-align: left">Nguồn</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td style="text-align: left">2</td>
+          <td style="text-align: left"><strong>CHỦ ĐỀ: SERVERLESS FRAMEWORK &amp; TỐI ƯU HÓA PRISMA</strong> <br><br>- <strong>Hiểu biết Lý thuyết:</strong> <br>  + Vòng đời Serverless Framework (Package, Deploy). <br>  + Prisma trên Lambda: Giảm thiểu kích thước gói, hiểu về các mục tiêu nhị phân <code>rhel-openssl-3.0.x</code>. <br><br>- <strong>Triển khai (Thực hành):</strong> <br>  + Cấu hình <code>serverless.yml</code> cho <code>esbuild</code> và <code>package patterns</code> để chỉ bao gồm các tệp nhị phân Prisma cần thiết. <br>  + Triển khai <code>src/handler.ts</code> sử dụng <code>serverless-http</code> để gói ứng dụng Express.</td>
+          <td style="text-align: left">20/10/2025</td>
+          <td style="text-align: left">20/10/2025</td>
+          <td style="text-align: left"></td>
+      </tr>
+      <tr>
+          <td style="text-align: left">3</td>
+          <td style="text-align: left"><strong>CHỦ ĐỀ: CẤU HÌNH BẢO MẬT &amp; TRUY CẬP CƠ SỞ DỮ LIỆU</strong> <br><br>- <strong>Hiểu biết Lý thuyết:</strong> <br>  + Tích hợp <strong>SSM Parameter Store</strong> cho các biến môi trường. <br>  + Cấu hình Vai trò <strong>IAM</strong> cho Lambda (Quyền đọc SSM, chiến lược kết nối NeonDB). <br><br>- <strong>Triển khai (Thực hành):</strong> <br>  + Tải lên <code>DATABASE_URL</code> (NeonDB) và <code>JWT_SECRET</code> dưới dạng <code>SecureString</code> lên SSM. <br>  + Cấu hình Vai trò IAM của Lambda trong <code>serverless.yml</code> để truy xuất các bí mật này trong quá trình triển khai.</td>
+          <td style="text-align: left">21/10/2025</td>
+          <td style="text-align: left">21/10/2025</td>
+          <td style="text-align: left"></td>
+      </tr>
+      <tr>
+          <td style="text-align: left">4</td>
+          <td style="text-align: left"><strong>CHỦ ĐỀ: THIẾT LẬP API GATEWAY &amp; LUỒNG ĐỒNG BỘ</strong> <br><br>- <strong>Hiểu biết Lý thuyết:</strong> <br>  + API Gateway Proxying (<code>/{proxy+}</code>). <br>  + Tích hợp Cognito Authorizer qua API Gateway cho tất cả các tuyến đường (routes). <br><br>- <strong>Triển khai (Thực hành):</strong> <br>  + Định nghĩa các sự kiện <code>http</code> cốt lõi trong <code>serverless.yml</code> (<code>/</code>, <code>/{proxy+}</code>). <br>  + Triển khai Lambda <code>UserAPI</code> cơ bản với chức năng CRUD giả lập trên mô hình <code>User</code> sử dụng Prisma/NeonDB.</td>
+          <td style="text-align: left">22/10/2025</td>
+          <td style="text-align: left">22/10/2025</td>
+          <td style="text-align: left"></td>
+      </tr>
+      <tr>
+          <td style="text-align: left">5</td>
+          <td style="text-align: left"><strong>CHỦ ĐỀ: TÍCH HỢP FRONTEND &amp; CORS</strong> <br><br>- <strong>Hiểu biết Lý thuyết:</strong> <br>  + Cơ chế Chia sẻ Tài nguyên Lintas Nguồn (CORS) và cấu hình trên API Gateway. <br>  + Triển khai App Runner/Amplify liên kết đến API Gateway Endpoint vừa được triển khai. <br><br>- <strong>Triển khai (Thực hành):</strong> <br>  + Cấu hình các tiêu đề CORS thích hợp trong Express <code>app.ts</code>. <br>  + Triển khai frontend Next.js đơn giản lên <strong>Amplify</strong> và xác minh các lệnh gọi API thành công đến backend Lambda.</td>
+          <td style="text-align: left">23/10/2025</td>
+          <td style="text-align: left">23/10/2025</td>
+          <td style="text-align: left"></td>
+      </tr>
+      <tr>
+          <td style="text-align: left">6</td>
+          <td style="text-align: left"><strong>TỔNG KẾT TUẦN &amp; DỌN DẸP TÀI NGUYÊN</strong> <br><br>- <strong>Tổng kết:</strong> Hoàn thiện cấu trúc <code>serverless.yml</code>. Kiểm tra hiệu suất Cold Start sau khi tối ưu hóa Prisma. <br>- <strong>Dọn dẹp:</strong> <br>  + Xóa các tham số SSM tạm thời. <br>  + Hoàn thiện tất cả các Vai trò IAM đã tạo cho các dịch vụ Lambda.</td>
+          <td style="text-align: left">24/10/2025</td>
+          <td style="text-align: left">24/10/2025</td>
+          <td style="text-align: left"></td>
+      </tr>
+  </tbody>
+</table>
+<h3 id="thành-tựu-tuần-7">Thành tựu Tuần 7:</h3>
+<ul>
+<li><strong>Tối ưu hóa Prisma:</strong> Đã giảm thành công kích thước gói triển khai xuống dưới giới hạn tiêu chuẩn bằng cách chỉ bao gồm tệp nhị phân Linux Prisma cần thiết (<code>rhel-openssl-3.0.x</code>).</li>
+<li><strong>Triển khai Bảo mật:</strong> Đạt được việc không để lộ bí mật trong mã nguồn bằng cách triển khai tích hợp <strong>SSM Parameter Store</strong> qua <code>serverless.yml</code> cho tất cả các biến môi trường.</li>
+<li><strong>Nền tảng API:</strong> Đã triển khai Lambda <strong>UserAPI</strong> ban đầu và xác nhận kết nối đầu cuối từ Frontend (Amplify) đến Backend Lambda.</li>
+</ul>
+<p>[Image of Serverless Architecture with API Gateway, Lambda, and SSM Parameter Store]</p>
+<h3 id="bài-học-kinh-nghiệm">BÀI HỌC KINH NGHIỆM</h3>
+<ul>
+<li><strong>Chi phí quá tải của Prisma:</strong> Rào cản lớn nhất trong Serverless với Prisma là kích thước gói; cấu hình <code>package.patterns</code> thủ công là bắt buộc để triển khai thành công.</li>
+<li><strong>IAM và SSM:</strong> Vai trò <strong>IAM</strong> cho Lambda phải có quyền <code>ssm:GetParameter</code> rõ ràng để truy xuất các bí mật đã mã hóa, làm nổi bật tầm quan trọng của <strong>Nguyên tắc Đặc quyền Tối thiểu (Least Privilege Principle)</strong>.</li>
+</ul>
+
 
 
 
@@ -2082,19 +2161,19 @@
     <div style="left: -1000px; overflow: scroll; position: absolute; top: -1000px; border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;">
       <div style="border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;"></div>
     </div>
-    <script src="../../../js/clipboard.min.js?1765268630"></script>
-    <script src="../../../js/perfect-scrollbar.min.js?1765268630"></script>
-    <script src="../../../js/perfect-scrollbar.jquery.min.js?1765268630"></script>
-    <script src="../../../js/jquery.sticky.js?1765268630"></script>
-    <script src="../../../js/featherlight.min.js?1765268630"></script>
-    <script src="../../../js/highlight.pack.js?1765268630"></script>
+    <script src="../../../js/clipboard.min.js?1765270560"></script>
+    <script src="../../../js/perfect-scrollbar.min.js?1765270560"></script>
+    <script src="../../../js/perfect-scrollbar.jquery.min.js?1765270560"></script>
+    <script src="../../../js/jquery.sticky.js?1765270560"></script>
+    <script src="../../../js/featherlight.min.js?1765270560"></script>
+    <script src="../../../js/highlight.pack.js?1765270560"></script>
     <script>hljs.initHighlightingOnLoad();</script>
-    <script src="../../../js/modernizr.custom-3.6.0.js?1765268630"></script>
-    <script src="../../../js/learn.js?1765268630"></script>
-    <script src="../../../js/hugo-learn.js?1765268630"></script>
+    <script src="../../../js/modernizr.custom-3.6.0.js?1765270560"></script>
+    <script src="../../../js/learn.js?1765270560"></script>
+    <script src="../../../js/hugo-learn.js?1765270560"></script>
 
-    <link href="../../../mermaid/mermaid.css?1765268630" rel="stylesheet" />
-    <script src="../../../mermaid/mermaid.js?1765268630"></script>
+    <link href="../../../mermaid/mermaid.css?1765270560" rel="stylesheet" />
+    <script src="../../../mermaid/mermaid.js?1765270560"></script>
     <script>
         mermaid.initialize({ startOnLoad: true });
     </script>

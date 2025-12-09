@@ -15,21 +15,21 @@
     <title>Week 11 Worklog :: Internship Report</title>
 
     
-    <link href="../../css/nucleus.css?1765268692" rel="stylesheet">
-    <link href="../../css/fontawesome-all.min.css?1765268692" rel="stylesheet">
-    <link href="../../css/hybrid.css?1765268692" rel="stylesheet">
-    <link href="../../css/featherlight.min.css?1765268692" rel="stylesheet">
-    <link href="../../css/perfect-scrollbar.min.css?1765268692" rel="stylesheet">
-    <link href="../../css/auto-complete.css?1765268692" rel="stylesheet">
-    <link href="../../css/atom-one-dark-reasonable.css?1765268692" rel="stylesheet">
-    <link href="../../css/theme.css?1765268692" rel="stylesheet">
-    <link href="../../css/hugo-theme.css?1765268692" rel="stylesheet">
+    <link href="../../css/nucleus.css?1765270558" rel="stylesheet">
+    <link href="../../css/fontawesome-all.min.css?1765270558" rel="stylesheet">
+    <link href="../../css/hybrid.css?1765270558" rel="stylesheet">
+    <link href="../../css/featherlight.min.css?1765270558" rel="stylesheet">
+    <link href="../../css/perfect-scrollbar.min.css?1765270558" rel="stylesheet">
+    <link href="../../css/auto-complete.css?1765270558" rel="stylesheet">
+    <link href="../../css/atom-one-dark-reasonable.css?1765270558" rel="stylesheet">
+    <link href="../../css/theme.css?1765270558" rel="stylesheet">
+    <link href="../../css/hugo-theme.css?1765270558" rel="stylesheet">
     
-    <link href="../../css/theme-workshop.css?1765268692" rel="stylesheet">
+    <link href="../../css/theme-workshop.css?1765270558" rel="stylesheet">
     
     
 
-    <script src="../../js/jquery-3.3.1.min.js?1765268692"></script>
+    <script src="../../js/jquery-3.3.1.min.js?1765270558"></script>
 
     <style>
       :root #header + #content > #left > #rlblock_left{
@@ -88,14 +88,14 @@
     <span data-search-clear=""><i class="fas fa-times"></i></span>
 </div>
 
-<script type="text/javascript" src="../../js/lunr.min.js?1765268692"></script>
-<script type="text/javascript" src="../../js/auto-complete.js?1765268692"></script>
+<script type="text/javascript" src="../../js/lunr.min.js?1765270558"></script>
+<script type="text/javascript" src="../../js/auto-complete.js?1765270558"></script>
 <script type="text/javascript">
     
         var baseurl = "http:\/\/localhost:1313\/repo-name\/";
     
 </script>
-<script type="text/javascript" src="../../js/search.js?1765268692"></script>
+<script type="text/javascript" src="../../js/search.js?1765270558"></script>
  
   </div>
 
@@ -1446,7 +1446,18 @@
                 </div>
                 
                     <div class="progress">
-  <div class="wrapper"><nav id="TableOfContents"></nav></div>
+  <div class="wrapper"><nav id="TableOfContents">
+  <ul>
+    <li><a href="#week-11-cicd--production-readiness">Week 11: CI/CD &amp; Production Readiness</a>
+      <ul>
+        <li><a href="#week-11-objectives">Week 11 Objectives:</a></li>
+        <li><a href="#tasks-to-be-carried-out-this-week">Tasks to be carried out this week:</a></li>
+        <li><a href="#week-11-achievements">Week 11 Achievements:</a></li>
+        <li><a href="#lessons-learned">LESSONS LEARNED</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav></div>
 </div>
 
                 
@@ -1469,7 +1480,74 @@
 
 
 
-	
+	<h2 id="week-11-cicd--production-readiness">Week 11: CI/CD &amp; Production Readiness</h2>
+<h3 id="week-11-objectives">Week 11 Objectives:</h3>
+<ul>
+<li>Finalize the automated CI/CD pipeline using GitHub Actions and the Serverless Framework.</li>
+<li>Implement end-to-end testing and load testing simulations.</li>
+<li>Establish Production deployment strategy (Staging vs. Production stages).</li>
+</ul>
+<h3 id="tasks-to-be-carried-out-this-week">Tasks to be carried out this week:</h3>
+<table>
+  <thead>
+      <tr>
+          <th style="text-align: left">Day</th>
+          <th style="text-align: left">Task</th>
+          <th style="text-align: left">Start Date</th>
+          <th style="text-align: left">Completion Date</th>
+          <th style="text-align: left">Source</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td style="text-align: left">2</td>
+          <td style="text-align: left"><strong>TOPIC: GITHUB ACTIONS INTEGRATION</strong> <br><br>- <strong>Theoretical Understanding:</strong> <br>  + GitHub Actions workflow structure (<code>deploy.yml</code>). <br>  + Securely using AWS credentials (IAM Least Privilege Principle). <br><br>- <strong>Implementation (Lab):</strong> <br>  + Configure IAM User with minimal deployment rights. <br>  + Create <code>deploy.yml</code> workflow, integrating <code>npm ci</code>, <code>prisma generate</code>, and <code>serverless deploy</code>.</td>
+          <td style="text-align: left">17/11/2025</td>
+          <td style="text-align: left">17/11/2025</td>
+          <td style="text-align: left"></td>
+      </tr>
+      <tr>
+          <td style="text-align: left">3</td>
+          <td style="text-align: left"><strong>TOPIC: STAGING &amp; PRODUCTION DEPLOYMENT</strong> <br><br>- <strong>Theoretical Understanding:</strong> <br>  + Multi-stage deployment (<code>sls deploy --stage prod</code>). <br>  + Managing environment-specific configurations (e.g., prod API keys vs. dev API keys). <br><br>- <strong>Implementation (Lab):</strong> <br>  + Refactor <code>serverless.yml</code> to use stage variables (<code>${self:provider.stage}</code>). <br>  + Deploy the entire stack to the <code>staging</code> environment.</td>
+          <td style="text-align: left">18/11/2025</td>
+          <td style="text-align: left">18/11/2025</td>
+          <td style="text-align: left"></td>
+      </tr>
+      <tr>
+          <td style="text-align: left">4</td>
+          <td style="text-align: left"><strong>TOPIC: END-TO-END (E2E) TESTING</strong> <br><br>- <strong>Theoretical Understanding:</strong> <br>  + E2E Testing tools (e.g., Cypress/Jest supertest). <br>  + Automating E2E tests within the CI/CD pipeline. <br><br>- <strong>Implementation (Lab):</strong> <br>  + Write a simple E2E test to verify RAG output and database writes. <br>  + Integrate E2E test execution into the GitHub Actions workflow before the final <code>sls deploy</code>.</td>
+          <td style="text-align: left">19/11/2025</td>
+          <td style="text-align: left">19/11/2025</td>
+          <td style="text-align: left"></td>
+      </tr>
+      <tr>
+          <td style="text-align: left">5</td>
+          <td style="text-align: left"><strong>TOPIC: LOAD TESTING &amp; SCALING</strong> <br><br>- <strong>Theoretical Understanding:</strong> <br>  + Load testing strategy (e.g., using Artillery/Locust). <br>  + Identifying bottlenecks (DynamoDB Throughput, Lambda Memory). <br><br>- <strong>Implementation (Lab):</strong> <br>  + Run a load test simulation against the staging API Gateway endpoint. <br>  + Analyze CloudWatch metrics to confirm optimal scaling and Cold Start performance.</td>
+          <td style="text-align: left">20/11/2025</td>
+          <td style="text-align: left">20/11/2025</td>
+          <td style="text-align: left"></td>
+      </tr>
+      <tr>
+          <td style="text-align: left">6</td>
+          <td style="text-align: left"><strong>WEEKLY REVIEW &amp; RESOURCE CLEANUP</strong> <br><br>- <strong>Review:</strong> Final CI/CD testing and Staging environment validation. Confirm all services function correctly. <br>- <strong>Cleanup:</strong> <br>  + Delete unnecessary Staging artifacts. <br>  + Prepare final documentation.</td>
+          <td style="text-align: left">21/11/2025</td>
+          <td style="text-align: left">21/11/2025</td>
+          <td style="text-align: left"></td>
+      </tr>
+  </tbody>
+</table>
+<h3 id="week-11-achievements">Week 11 Achievements:</h3>
+<ul>
+<li><strong>CI/CD Fully Automated:</strong> Successfully implemented a robust GitHub Actions pipeline capable of automatically deploying the complex Serverless stack, including Prisma setup, upon every commit to the main branch.</li>
+<li><strong>Multi-Stage Deployment:</strong> Established separate <strong>Staging</strong> and <strong>Production</strong> environments, allowing for safe testing of new features before pushing to live users.</li>
+<li><strong>Performance Baseline:</strong> Completed preliminary <strong>Load Testing</strong> and optimized resource configurations (DynamoDB/Lambda memory) based on simulated traffic patterns, ensuring readiness for launch.</li>
+</ul>
+<h3 id="lessons-learned">LESSONS LEARNED</h3>
+<ul>
+<li><strong>CI/CD Security:</strong> The security of the CI/CD pipeline hinges on assigning the <strong>absolute minimum IAM permissions</strong> to the GitHub Actions user, adhering strictly to the principle of least privilege.</li>
+<li><strong>Deployment Time Management:</strong> Deployment time is dictated by <strong>CloudFormation</strong> stack updates; structuring the <code>serverless.yml</code> to create independent resources minimizes overall update time.</li>
+</ul>
+
 
 
 
@@ -2576,19 +2654,19 @@
     <div style="left: -1000px; overflow: scroll; position: absolute; top: -1000px; border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;">
       <div style="border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;"></div>
     </div>
-    <script src="../../js/clipboard.min.js?1765268692"></script>
-    <script src="../../js/perfect-scrollbar.min.js?1765268692"></script>
-    <script src="../../js/perfect-scrollbar.jquery.min.js?1765268692"></script>
-    <script src="../../js/jquery.sticky.js?1765268692"></script>
-    <script src="../../js/featherlight.min.js?1765268692"></script>
-    <script src="../../js/highlight.pack.js?1765268692"></script>
+    <script src="../../js/clipboard.min.js?1765270558"></script>
+    <script src="../../js/perfect-scrollbar.min.js?1765270558"></script>
+    <script src="../../js/perfect-scrollbar.jquery.min.js?1765270558"></script>
+    <script src="../../js/jquery.sticky.js?1765270558"></script>
+    <script src="../../js/featherlight.min.js?1765270558"></script>
+    <script src="../../js/highlight.pack.js?1765270558"></script>
     <script>hljs.initHighlightingOnLoad();</script>
-    <script src="../../js/modernizr.custom-3.6.0.js?1765268692"></script>
-    <script src="../../js/learn.js?1765268692"></script>
-    <script src="../../js/hugo-learn.js?1765268692"></script>
+    <script src="../../js/modernizr.custom-3.6.0.js?1765270558"></script>
+    <script src="../../js/learn.js?1765270558"></script>
+    <script src="../../js/hugo-learn.js?1765270558"></script>
 
-    <link href="../../mermaid/mermaid.css?1765268692" rel="stylesheet" />
-    <script src="../../mermaid/mermaid.js?1765268692"></script>
+    <link href="../../mermaid/mermaid.css?1765270558" rel="stylesheet" />
+    <script src="../../mermaid/mermaid.js?1765270558"></script>
     <script>
         mermaid.initialize({ startOnLoad: true });
     </script>

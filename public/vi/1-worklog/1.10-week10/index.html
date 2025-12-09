@@ -15,21 +15,21 @@
     <title>Worklog Tuần 10 :: Báo cáo thực tập</title>
 
     
-    <link href="../../../css/nucleus.css?1765268664" rel="stylesheet">
-    <link href="../../../css/fontawesome-all.min.css?1765268664" rel="stylesheet">
-    <link href="../../../css/hybrid.css?1765268664" rel="stylesheet">
-    <link href="../../../css/featherlight.min.css?1765268664" rel="stylesheet">
-    <link href="../../../css/perfect-scrollbar.min.css?1765268664" rel="stylesheet">
-    <link href="../../../css/auto-complete.css?1765268664" rel="stylesheet">
-    <link href="../../../css/atom-one-dark-reasonable.css?1765268664" rel="stylesheet">
-    <link href="../../../css/theme.css?1765268664" rel="stylesheet">
-    <link href="../../../css/hugo-theme.css?1765268664" rel="stylesheet">
+    <link href="../../../css/nucleus.css?1765270559" rel="stylesheet">
+    <link href="../../../css/fontawesome-all.min.css?1765270559" rel="stylesheet">
+    <link href="../../../css/hybrid.css?1765270559" rel="stylesheet">
+    <link href="../../../css/featherlight.min.css?1765270559" rel="stylesheet">
+    <link href="../../../css/perfect-scrollbar.min.css?1765270559" rel="stylesheet">
+    <link href="../../../css/auto-complete.css?1765270559" rel="stylesheet">
+    <link href="../../../css/atom-one-dark-reasonable.css?1765270559" rel="stylesheet">
+    <link href="../../../css/theme.css?1765270559" rel="stylesheet">
+    <link href="../../../css/hugo-theme.css?1765270559" rel="stylesheet">
     
-    <link href="../../../css/theme-workshop.css?1765268664" rel="stylesheet">
+    <link href="../../../css/theme-workshop.css?1765270559" rel="stylesheet">
     
     
 
-    <script src="../../../js/jquery-3.3.1.min.js?1765268664"></script>
+    <script src="../../../js/jquery-3.3.1.min.js?1765270559"></script>
 
     <style>
       :root #header + #content > #left > #rlblock_left{
@@ -88,14 +88,14 @@
     <span data-search-clear=""><i class="fas fa-times"></i></span>
 </div>
 
-<script type="text/javascript" src="../../../js/lunr.min.js?1765268664"></script>
-<script type="text/javascript" src="../../../js/auto-complete.js?1765268664"></script>
+<script type="text/javascript" src="../../../js/lunr.min.js?1765270559"></script>
+<script type="text/javascript" src="../../../js/auto-complete.js?1765270559"></script>
 <script type="text/javascript">
     
         var baseurl = "http:\/\/localhost:1313\/repo-name\/\/vi";
     
 </script>
-<script type="text/javascript" src="../../../js/search.js?1765268664"></script>
+<script type="text/javascript" src="../../../js/search.js?1765270559"></script>
  
   </div>
 
@@ -1182,7 +1182,18 @@
                 </div>
                 
                     <div class="progress">
-  <div class="wrapper"><nav id="TableOfContents"></nav></div>
+  <div class="wrapper"><nav id="TableOfContents">
+  <ul>
+    <li><a href="#tuần-10-tối-ưu-hóa-và-bảo-mật">Tuần 10: Tối ưu Hóa và Bảo mật</a>
+      <ul>
+        <li><a href="#mục-tiêu-tuần-10">Mục tiêu Tuần 10:</a></li>
+        <li><a href="#các-công-việc-sẽ-được-thực-hiện-trong-tuần-này">Các công việc sẽ được thực hiện trong tuần này:</a></li>
+        <li><a href="#thành-tựu-tuần-10">Thành tựu Tuần 10:</a></li>
+        <li><a href="#bài-học-kinh-nghiệm">BÀI HỌC KINH NGHIỆM</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav></div>
 </div>
 
                 
@@ -1205,7 +1216,52 @@
 
 
 
-	
+	<h2 id="tuần-10-tối-ưu-hóa-và-bảo-mật">Tuần 10: Tối ưu Hóa và Bảo mật</h2>
+<h3 id="mục-tiêu-tuần-10">Mục tiêu Tuần 10:</h3>
+<ul>
+<li>Tái cấu trúc và tối ưu hóa các Lambda API cốt lõi để cải thiện hiệu suất <strong>Khởi động Nguội (Cold Start)</strong> và chi phí.</li>
+<li>Triển khai các biện pháp <strong>bảo mật API nâng cao</strong>, bao gồm quản lý Khóa API và xác thực đầu vào.</li>
+<li>Tích hợp giám sát và cảnh báo sử dụng <strong>CloudWatch</strong> và <strong>SNS</strong>.</li>
+</ul>
+<h3 id="các-công-việc-sẽ-được-thực-hiện-trong-tuần-này">Các công việc sẽ được thực hiện trong tuần này:</h3>
+<table>
+  <thead>
+      <tr>
+          <th style="text-align: left">Ngày</th>
+          <th style="text-align: left">Công việc</th>
+          <th style="text-align: left">Ngày Bắt đầu</th>
+          <th style="text-align: left">Ngày Hoàn thành</th>
+          <th style="text-align: left">Nguồn</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td style="text-align: left">2</td>
+          <td style="text-align: left"><strong>CHỦ ĐỀ: TỐI ƯU HÓA KHỞI ĐỘNG NGUỘI (COLD START OPTIMIZATION)</strong> <br><br>- <strong>Hiểu biết Lý thuyết:</strong> <br>  + Các yếu tố ảnh hưởng đến Cold Start (Kích thước gói, Bộ nhớ, VPC).</td>
+          <td></td>
+          <td></td>
+          <td></td>
+      </tr>
+  </tbody>
+</table>
+<p>[Image of Lambda Cold Start process diagram]
+<br>  + Sử dụng <strong>Đồng thời Được cấp Phát (Provisioned Concurrency)</strong> của AWS so với Tăng Bộ nhớ. <br><br>- <strong>Triển khai (Thực hành):</strong> <br>  + Tăng cấp phát bộ nhớ cho <code>ChatbotAPI</code> lên 1024MB. <br>  + Triển khai một giải pháp tùy chỉnh để giữ các Lambda quan trọng ở trạng thái &ldquo;ấm&rdquo; (ví dụ: sử dụng sự kiện được lập lịch của CloudWatch). | 10/11/2025 | 10/11/2025 | |
+| 3 | <strong>CHỦ ĐỀ: XÁC THỰC DỮ LIỆU &amp; LÀM SẠCH ĐẦU VÀO</strong> <br><br>- <strong>Hiểu biết Lý thuyết:</strong> <br>  + Các lỗ hổng <strong>OWASP Top 10</strong> về Injection. <br>  + Thư viện xác thực lược đồ đầu vào (ví dụ: Zod) trong TypeScript. <br><br>- <strong>Triển khai (Thực hành):</strong> <br>  + Triển khai các lược đồ xác thực Zod cho <code>sendMessage</code> và <code>updateProfile</code>. <br>  + Đảm bảo làm sạch đầu vào người dùng đúng cách trước khi chuyển cho các truy vấn Prisma. | 11/11/2025 | 11/11/2025 | |
+| 4 | <strong>CHỦ ĐỀ: GIÁM SÁT &amp; CẢNH BÁO (CloudWatch &amp; SNS)</strong> <br><br>- <strong>Hiểu biết Lý thuyết:</strong> <br>  + Các chỉ số CloudWatch (Số lỗi, Độ trễ, Throttling). <br>  + <strong>SNS</strong> là kênh thông báo cho các cảnh báo quan trọng.  <br><br>- <strong>Triển khai (Thực hành):</strong> <br>  + Định nghĩa Cảnh báo CloudWatch cho <code>ChatbotAPI</code> (ví dụ: Tỷ lệ lỗi &gt; 5% trong 5 phút). <br>  + Cấu hình Chủ đề <strong>SNS</strong> và đăng ký địa chỉ email của nhóm phát triển để nhận cảnh báo tức thì. | 12/11/2025 | 12/11/2025 | |
+| 5 | <strong>CHỦ ĐỀ: QUẢN LÝ API KEY &amp; GIỚI HẠN TỐC ĐỘ</strong> <br><br>- <strong>Hiểu biết Lý thuyết:</strong> <br>  + Sử dụng <strong>API Gateway Usage Plans</strong> cho đối tác bên ngoài/người dùng khối lượng lớn. <br>  + Cơ chế điều tiết (Throttling mechanisms) (Giới hạn Đột biến - Burst Limit, Giới hạn Tốc độ - Rate Limit). <br><br>- <strong>Triển khai (Thực hành):</strong> <br>  + Tạo <strong>API Key</strong> trong API Gateway. <br>  + Áp dụng giới hạn <strong>Usage Plan</strong> (điều tiết/hạn ngạch) cho các tuyến đường không được bảo vệ bởi Cognito. | 13/11/2025 | 13/11/2025 | |
+| 6 | <strong>TỔNG KẾT TUẦN &amp; DỌN DẸP TÀI NGUYÊN</strong> <br><br>- <strong>Tổng kết:</strong> Hoàn thiện kiểm tra bảo mật. Xác minh cảnh báo được kích hoạt chính xác bằng cách tạo lỗi có chủ đích. <br>- <strong>Dọn dẹp:</strong> <br>  + Xóa logic giữ ấm tạm thời. <br>  + Cập nhật tài liệu với cấu hình bảo mật cuối cùng. | 14/11/2025 | 14/11/2025 | |</p>
+<h3 id="thành-tựu-tuần-10">Thành tựu Tuần 10:</h3>
+<ul>
+<li><strong>Khả năng Phục hồi API được Cải thiện:</strong> Độ trễ <strong>Khởi động Nguội</strong> đã giảm đáng kể bằng cách tăng bộ nhớ Lambda, thể hiện mối liên hệ quan trọng giữa bộ nhớ và tốc độ tính toán/mạng trong Serverless.</li>
+<li><strong>Tăng cường Bảo mật:</strong> Đã triển khai <strong>xác thực lược đồ Zod</strong> mạnh mẽ trên các điểm cuối quan trọng, giảm đáng kể nguy cơ Injection và đảm bảo tính toàn vẹn dữ liệu trước các hoạt động cơ sở dữ liệu.</li>
+<li><strong>Giám sát Chủ động:</strong> Đã thiết lập <strong>Cảnh báo CloudWatch</strong> hoạt động tích hợp với <strong>SNS</strong>, cung cấp cảnh báo tức thì cho các lỗi nghiêm trọng (lỗi 5xx), chuyển nhóm từ vận hành phản ứng sang chủ động.</li>
+</ul>
+<h3 id="bài-học-kinh-nghiệm">BÀI HỌC KINH NGHIỆM</h3>
+<ul>
+<li><strong>Bộ nhớ so với Đồng thời Được cấp Phát:</strong> Đối với API Gateway Serverless, việc đơn giản tăng bộ nhớ thường là cách hiệu quả chi phí nhất để chống lại Cold Start cho đến khi khối lượng truy cập đủ lớn để biện minh cho chi phí của Đồng thời Được cấp Phát (Provisioned Concurrency).</li>
+<li><strong>Xác thực KHÔNG PHẢI là Làm sạch:</strong> Xác thực đầu vào mạnh mẽ (Zod) là cần thiết nhưng chưa đủ; mã hóa đầu ra và làm sạch đúng cách chống lại XSS/Injection phải được sử dụng ở các bước tiếp theo.</li>
+</ul>
+
 
 
 
@@ -2082,19 +2138,19 @@
     <div style="left: -1000px; overflow: scroll; position: absolute; top: -1000px; border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;">
       <div style="border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;"></div>
     </div>
-    <script src="../../../js/clipboard.min.js?1765268664"></script>
-    <script src="../../../js/perfect-scrollbar.min.js?1765268664"></script>
-    <script src="../../../js/perfect-scrollbar.jquery.min.js?1765268664"></script>
-    <script src="../../../js/jquery.sticky.js?1765268664"></script>
-    <script src="../../../js/featherlight.min.js?1765268664"></script>
-    <script src="../../../js/highlight.pack.js?1765268664"></script>
+    <script src="../../../js/clipboard.min.js?1765270559"></script>
+    <script src="../../../js/perfect-scrollbar.min.js?1765270559"></script>
+    <script src="../../../js/perfect-scrollbar.jquery.min.js?1765270559"></script>
+    <script src="../../../js/jquery.sticky.js?1765270559"></script>
+    <script src="../../../js/featherlight.min.js?1765270559"></script>
+    <script src="../../../js/highlight.pack.js?1765270559"></script>
     <script>hljs.initHighlightingOnLoad();</script>
-    <script src="../../../js/modernizr.custom-3.6.0.js?1765268664"></script>
-    <script src="../../../js/learn.js?1765268664"></script>
-    <script src="../../../js/hugo-learn.js?1765268664"></script>
+    <script src="../../../js/modernizr.custom-3.6.0.js?1765270559"></script>
+    <script src="../../../js/learn.js?1765270559"></script>
+    <script src="../../../js/hugo-learn.js?1765270559"></script>
 
-    <link href="../../../mermaid/mermaid.css?1765268664" rel="stylesheet" />
-    <script src="../../../mermaid/mermaid.js?1765268664"></script>
+    <link href="../../../mermaid/mermaid.css?1765270559" rel="stylesheet" />
+    <script src="../../../mermaid/mermaid.js?1765270559"></script>
     <script>
         mermaid.initialize({ startOnLoad: true });
     </script>

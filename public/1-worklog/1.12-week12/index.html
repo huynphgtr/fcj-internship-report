@@ -15,21 +15,21 @@
     <title>Week 12 Worklog :: Internship Report</title>
 
     
-    <link href="../../css/nucleus.css?1765268692" rel="stylesheet">
-    <link href="../../css/fontawesome-all.min.css?1765268692" rel="stylesheet">
-    <link href="../../css/hybrid.css?1765268692" rel="stylesheet">
-    <link href="../../css/featherlight.min.css?1765268692" rel="stylesheet">
-    <link href="../../css/perfect-scrollbar.min.css?1765268692" rel="stylesheet">
-    <link href="../../css/auto-complete.css?1765268692" rel="stylesheet">
-    <link href="../../css/atom-one-dark-reasonable.css?1765268692" rel="stylesheet">
-    <link href="../../css/theme.css?1765268692" rel="stylesheet">
-    <link href="../../css/hugo-theme.css?1765268692" rel="stylesheet">
+    <link href="../../css/nucleus.css?1765270558" rel="stylesheet">
+    <link href="../../css/fontawesome-all.min.css?1765270558" rel="stylesheet">
+    <link href="../../css/hybrid.css?1765270558" rel="stylesheet">
+    <link href="../../css/featherlight.min.css?1765270558" rel="stylesheet">
+    <link href="../../css/perfect-scrollbar.min.css?1765270558" rel="stylesheet">
+    <link href="../../css/auto-complete.css?1765270558" rel="stylesheet">
+    <link href="../../css/atom-one-dark-reasonable.css?1765270558" rel="stylesheet">
+    <link href="../../css/theme.css?1765270558" rel="stylesheet">
+    <link href="../../css/hugo-theme.css?1765270558" rel="stylesheet">
     
-    <link href="../../css/theme-workshop.css?1765268692" rel="stylesheet">
+    <link href="../../css/theme-workshop.css?1765270558" rel="stylesheet">
     
     
 
-    <script src="../../js/jquery-3.3.1.min.js?1765268692"></script>
+    <script src="../../js/jquery-3.3.1.min.js?1765270558"></script>
 
     <style>
       :root #header + #content > #left > #rlblock_left{
@@ -88,14 +88,14 @@
     <span data-search-clear=""><i class="fas fa-times"></i></span>
 </div>
 
-<script type="text/javascript" src="../../js/lunr.min.js?1765268692"></script>
-<script type="text/javascript" src="../../js/auto-complete.js?1765268692"></script>
+<script type="text/javascript" src="../../js/lunr.min.js?1765270558"></script>
+<script type="text/javascript" src="../../js/auto-complete.js?1765270558"></script>
 <script type="text/javascript">
     
         var baseurl = "http:\/\/localhost:1313\/repo-name\/";
     
 </script>
-<script type="text/javascript" src="../../js/search.js?1765268692"></script>
+<script type="text/javascript" src="../../js/search.js?1765270558"></script>
  
   </div>
 
@@ -1446,7 +1446,18 @@
                 </div>
                 
                     <div class="progress">
-  <div class="wrapper"><nav id="TableOfContents"></nav></div>
+  <div class="wrapper"><nav id="TableOfContents">
+  <ul>
+    <li><a href="#week-12-project-summary-and-handover">Week 12: Project Summary and Handover</a>
+      <ul>
+        <li><a href="#week-12-objectives">Week 12 Objectives:</a></li>
+        <li><a href="#tasks-to-be-carried-out-this-week">Tasks to be carried out this week:</a></li>
+        <li><a href="#week-12-achievements">Week 12 Achievements:</a></li>
+        <li><a href="#lessons-learned">LESSONS LEARNED</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav></div>
 </div>
 
                 
@@ -1469,7 +1480,75 @@
 
 
 
-	
+	<h2 id="week-12-project-summary-and-handover">Week 12: Project Summary and Handover</h2>
+<h3 id="week-12-objectives">Week 12 Objectives:</h3>
+<ul>
+<li>Finalize all project documentation and architecture diagrams.</li>
+<li>Perform knowledge transfer (KT) sessions for the core RAG and Serverless flows.</li>
+<li>Complete final deployment to the Production stage and fully clean up development resources.</li>
+</ul>
+<h3 id="tasks-to-be-carried-out-this-week">Tasks to be carried out this week:</h3>
+<table>
+  <thead>
+      <tr>
+          <th style="text-align: left">Day</th>
+          <th style="text-align: left">Task</th>
+          <th style="text-align: left">Start Date</th>
+          <th style="text-align: left">Completion Date</th>
+          <th style="text-align: left">Source</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td style="text-align: left">2</td>
+          <td style="text-align: left"><strong>TOPIC: FINAL DOCUMENTATION &amp; ARCHITECTURE REVIEW</strong> <br><br>- <strong>Theoretical Understanding:</strong> <br>  + Best practices for documenting Serverless architecture (diagrams, dependency maps). <br><br>- <strong>Implementation (Lab):</strong> <br>  + Finalize project documentation (Code comments, README, Architecture). <br>  + Conduct a final technical review of the code and security configurations with the Solution Architect.</td>
+          <td style="text-align: left">24/11/2025</td>
+          <td style="text-align: left">24/11/2025</td>
+          <td style="text-align: left"></td>
+      </tr>
+      <tr>
+          <td style="text-align: left">3</td>
+          <td style="text-align: left"><strong>TOPIC: KNOWLEDGE TRANSFER (RAG &amp; CORE FLOWS)</strong> <br><br>- <strong>Theoretical Understanding:</strong> <br>  + Effective knowledge transfer techniques. <br><br>- <strong>Implementation (Lab):</strong> <br>  + Prepare and present KT sessions covering the RAG pipeline, SQS Async flow, and Prisma data models.</td>
+          <td style="text-align: left">25/11/2025</td>
+          <td style="text-align: left">25/11/2025</td>
+          <td style="text-align: left"></td>
+      </tr>
+      <tr>
+          <td style="text-align: left">4</td>
+          <td style="text-align: left"><strong>TOPIC: FINAL PRODUCTION DEPLOYMENT</strong> <br><br>- <strong>Theoretical Understanding:</strong> <br>  + Deployment strategies (Blue/Green vs. Canary). <br><br>- <strong>Implementation (Lab):</strong> <br>  + Execute the final <code>sls deploy --stage prod</code> command. <br>  + Perform final smoke tests on the live Production environment.</td>
+          <td style="text-align: left">26/11/2025</td>
+          <td style="text-align: left">26/11/2025</td>
+          <td style="text-align: left"></td>
+      </tr>
+      <tr>
+          <td style="text-align: left">5</td>
+          <td style="text-align: left"><strong>TOPIC: RESOURCE AUDIT &amp; CLEANUP</strong> <br><br>- <strong>Theoretical Understanding:</strong> <br>  + Preventing unintended charges (zombie resources). <br><br>- <strong>Implementation (Lab):</strong> <br>  + Run a final audit of all AWS resources (S3, DynamoDB, unused IAM Users). <br>  + Delete all development and staging environments and unused artifacts.</td>
+          <td style="text-align: left">27/11/2025</td>
+          <td style="text-align: left">27/11/2025</td>
+          <td style="text-align: left"></td>
+      </tr>
+      <tr>
+          <td style="text-align: left">6</td>
+          <td style="text-align: left"><strong>PROJECT FINAL REVIEW &amp; INTERNSHIP WRAP-UP</strong> <br><br>- <strong>Review:</strong> Final presentation of the project outcomes and achievements. <br>- <strong>Cleanup:</strong> <br>  + Delete final temporary IAM roles/policies created during the internship. <br>  + Final code repository check and archive.</td>
+          <td style="text-align: left">28/11/2025</td>
+          <td style="text-align: left">28/11/2025</td>
+          <td style="text-align: left"></td>
+      </tr>
+  </tbody>
+</table>
+<h3 id="week-12-achievements">Week 12 Achievements:</h3>
+<ul>
+<li><strong>Project Finalized &amp; Deployed:</strong> Successfully completed the final deployment to the live Production environment after rigorous testing and review.</li>
+<li><strong>Knowledge Transfer Complete:</strong> Created comprehensive documentation (including architecture diagrams and runbooks) and conducted successful KT sessions covering all core serverless and RAG components.</li>
+<li><strong>Cost Control Enforced:</strong> Completed a thorough <strong>Resource Audit</strong>, ensuring all development resources were terminated to prevent unintended recurring AWS charges.</li>
+</ul>
+<h3 id="lessons-learned">LESSONS LEARNED</h3>
+<ul>
+<li><strong>Documentation is Ownership:</strong> High-quality documentation is not just a formality; it&rsquo;s the final key step in ensuring the project&rsquo;s sustainability and smooth transition to the operations team.</li>
+<li><strong>The Serverless Lifecycle:</strong> The development lifecycle shifts from traditional coding to prioritizing <strong>Configuration (IaC)</strong>, <strong>Security (IAM/SSM)</strong>, and <strong>Deployment Automation (CI/CD)</strong>.</li>
+<li><strong>Final Audit Value:</strong> The final resource audit is the most critical step to prevent surprise billing from &ldquo;zombie resources&rdquo; left over from testing.</li>
+</ul>
+
 
 
 
@@ -2576,19 +2655,19 @@
     <div style="left: -1000px; overflow: scroll; position: absolute; top: -1000px; border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;">
       <div style="border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;"></div>
     </div>
-    <script src="../../js/clipboard.min.js?1765268692"></script>
-    <script src="../../js/perfect-scrollbar.min.js?1765268692"></script>
-    <script src="../../js/perfect-scrollbar.jquery.min.js?1765268692"></script>
-    <script src="../../js/jquery.sticky.js?1765268692"></script>
-    <script src="../../js/featherlight.min.js?1765268692"></script>
-    <script src="../../js/highlight.pack.js?1765268692"></script>
+    <script src="../../js/clipboard.min.js?1765270558"></script>
+    <script src="../../js/perfect-scrollbar.min.js?1765270558"></script>
+    <script src="../../js/perfect-scrollbar.jquery.min.js?1765270558"></script>
+    <script src="../../js/jquery.sticky.js?1765270558"></script>
+    <script src="../../js/featherlight.min.js?1765270558"></script>
+    <script src="../../js/highlight.pack.js?1765270558"></script>
     <script>hljs.initHighlightingOnLoad();</script>
-    <script src="../../js/modernizr.custom-3.6.0.js?1765268692"></script>
-    <script src="../../js/learn.js?1765268692"></script>
-    <script src="../../js/hugo-learn.js?1765268692"></script>
+    <script src="../../js/modernizr.custom-3.6.0.js?1765270558"></script>
+    <script src="../../js/learn.js?1765270558"></script>
+    <script src="../../js/hugo-learn.js?1765270558"></script>
 
-    <link href="../../mermaid/mermaid.css?1765268692" rel="stylesheet" />
-    <script src="../../mermaid/mermaid.js?1765268692"></script>
+    <link href="../../mermaid/mermaid.css?1765270558" rel="stylesheet" />
+    <script src="../../mermaid/mermaid.js?1765270558"></script>
     <script>
         mermaid.initialize({ startOnLoad: true });
     </script>

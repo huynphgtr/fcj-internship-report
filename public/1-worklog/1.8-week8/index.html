@@ -15,21 +15,21 @@
     <title>Week 8 Worklog :: Internship Report</title>
 
     
-    <link href="../../css/nucleus.css?1765268692" rel="stylesheet">
-    <link href="../../css/fontawesome-all.min.css?1765268692" rel="stylesheet">
-    <link href="../../css/hybrid.css?1765268692" rel="stylesheet">
-    <link href="../../css/featherlight.min.css?1765268692" rel="stylesheet">
-    <link href="../../css/perfect-scrollbar.min.css?1765268692" rel="stylesheet">
-    <link href="../../css/auto-complete.css?1765268692" rel="stylesheet">
-    <link href="../../css/atom-one-dark-reasonable.css?1765268692" rel="stylesheet">
-    <link href="../../css/theme.css?1765268692" rel="stylesheet">
-    <link href="../../css/hugo-theme.css?1765268692" rel="stylesheet">
+    <link href="../../css/nucleus.css?1765270558" rel="stylesheet">
+    <link href="../../css/fontawesome-all.min.css?1765270558" rel="stylesheet">
+    <link href="../../css/hybrid.css?1765270558" rel="stylesheet">
+    <link href="../../css/featherlight.min.css?1765270558" rel="stylesheet">
+    <link href="../../css/perfect-scrollbar.min.css?1765270558" rel="stylesheet">
+    <link href="../../css/auto-complete.css?1765270558" rel="stylesheet">
+    <link href="../../css/atom-one-dark-reasonable.css?1765270558" rel="stylesheet">
+    <link href="../../css/theme.css?1765270558" rel="stylesheet">
+    <link href="../../css/hugo-theme.css?1765270558" rel="stylesheet">
     
-    <link href="../../css/theme-workshop.css?1765268692" rel="stylesheet">
+    <link href="../../css/theme-workshop.css?1765270558" rel="stylesheet">
     
     
 
-    <script src="../../js/jquery-3.3.1.min.js?1765268692"></script>
+    <script src="../../js/jquery-3.3.1.min.js?1765270558"></script>
 
     <style>
       :root #header + #content > #left > #rlblock_left{
@@ -88,14 +88,14 @@
     <span data-search-clear=""><i class="fas fa-times"></i></span>
 </div>
 
-<script type="text/javascript" src="../../js/lunr.min.js?1765268692"></script>
-<script type="text/javascript" src="../../js/auto-complete.js?1765268692"></script>
+<script type="text/javascript" src="../../js/lunr.min.js?1765270558"></script>
+<script type="text/javascript" src="../../js/auto-complete.js?1765270558"></script>
 <script type="text/javascript">
     
         var baseurl = "http:\/\/localhost:1313\/repo-name\/";
     
 </script>
-<script type="text/javascript" src="../../js/search.js?1765268692"></script>
+<script type="text/javascript" src="../../js/search.js?1765270558"></script>
  
   </div>
 
@@ -1446,7 +1446,18 @@
                 </div>
                 
                     <div class="progress">
-  <div class="wrapper"><nav id="TableOfContents"></nav></div>
+  <div class="wrapper"><nav id="TableOfContents">
+  <ul>
+    <li><a href="#week-8-rag-core-deployment-ai-core-integration">Week 8: RAG Core Deployment (AI Core Integration)</a>
+      <ul>
+        <li><a href="#week-8-objectives">Week 8 Objectives:</a></li>
+        <li><a href="#tasks-to-be-carried-out-this-week">Tasks to be carried out this week:</a></li>
+        <li><a href="#week-8-achievements">Week 8 Achievements:</a></li>
+        <li><a href="#lessons-learned">LESSONS LEARNED</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav></div>
 </div>
 
                 
@@ -1469,7 +1480,75 @@
 
 
 
-	
+	<h2 id="week-8-rag-core-deployment-ai-core-integration">Week 8: RAG Core Deployment (AI Core Integration)</h2>
+<h3 id="week-8-objectives">Week 8 Objectives:</h3>
+<ul>
+<li>Successfully integrate Amazon Bedrock to perform both Embedding and LLM generation tasks.</li>
+<li>Establish the RAG (Retrieval-Augmented Generation) pipeline using Pinecone/NeonDB as the Vector Store.</li>
+<li>Develop the <code>ChatbotAPI</code> to manage the synchronous conversational flow.</li>
+</ul>
+<h3 id="tasks-to-be-carried-out-this-week">Tasks to be carried out this week:</h3>
+<table>
+  <thead>
+      <tr>
+          <th style="text-align: left">Day</th>
+          <th style="text-align: left">Task</th>
+          <th style="text-align: left">Start Date</th>
+          <th style="text-align: left">Completion Date</th>
+          <th style="text-align: left">Source</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td style="text-align: left">2</td>
+          <td style="text-align: left"><strong>TOPIC: AMAZON BEDROCK &amp; EMBEDDING</strong> <br><br>- <strong>Theoretical Understanding:</strong> <br>  + Bedrock concepts (Foundation Models, Anthropic Claude, Titan). <br>  + Text Embedding process and its role in RAG. <br><br>- <strong>Implementation (Lab):</strong> <br>  + Create IAM Role for Bedrock access. <br>  + Develop a utility Lambda to convert raw text into a vector using the Titan Embedding model.</td>
+          <td style="text-align: left">27/10/2025</td>
+          <td style="text-align: left">27/10/2025</td>
+          <td style="text-align: left"></td>
+      </tr>
+      <tr>
+          <td style="text-align: left">3</td>
+          <td style="text-align: left"><strong>TOPIC: VECTOR STORE SETUP (Pinecone/NeonDB)</strong> <br><br>- <strong>Theoretical Understanding:</strong> <br>  + Vector Database role in similarity search. <br>  + Populating the Vector Store with RAG knowledge chunks. <br><br>- <strong>Implementation (Lab):</strong> <br>  + Set up a <strong>Pinecone Index</strong> (or enable <code>pgvector</code> on NeonDB). <br>  + Write a script to take initial knowledge documents (from S3) and store their vectors and metadata in the database.</td>
+          <td style="text-align: left">28/10/2025</td>
+          <td style="text-align: left">28/10/2025</td>
+          <td style="text-align: left"></td>
+      </tr>
+      <tr>
+          <td style="text-align: left">4</td>
+          <td style="text-align: left"><strong>TOPIC: CHATBOTAPI &amp; RAG PIPELINE (Sync Flow)</strong> <br><br>- <strong>Theoretical Understanding:</strong> <br>  + The 3-stage RAG flow: Retrieval (Vector Search), Context Augmentation, Generation (LLM Call). <br><br>- <strong>Implementation (Lab):</strong> <br>  + Develop <code>ChatbotAPI</code> handler. <strong>Implement the Retrieval step:</strong> take user prompt, convert to vector, search Pinecone/NeonDB for relevant context.</td>
+          <td style="text-align: left">29/10/2025</td>
+          <td style="text-align: left">29/10/2025</td>
+          <td style="text-align: left"></td>
+      </tr>
+      <tr>
+          <td style="text-align: left">5</td>
+          <td style="text-align: left"><strong>TOPIC: GENERATION &amp; RESPONSE</strong> <br><br>- <strong>Theoretical Understanding:</strong> <br>  + Prompt Engineering: Structuring the System Prompt (Context + Instructions) for LLMs. <br>  + Handling LLM output parsing and response streaming strategy. <br><br>- <strong>Implementation (Lab):</strong> <br>  + <strong>Implement the Generation step:</strong> Construct the final prompt and call Bedrock (Claude) to generate the answer. <br>  + Verify response quality and grounding based on the retrieved context.</td>
+          <td style="text-align: left">30/10/2025</td>
+          <td style="text-align: left">30/10/2025</td>
+          <td style="text-align: left"></td>
+      </tr>
+      <tr>
+          <td style="text-align: left">6</td>
+          <td style="text-align: left"><strong>WEEKLY REVIEW &amp; RESOURCE CLEANUP</strong> <br><br>- <strong>Review:</strong> Test end-to-end RAG flow latency. Review Bedrock access policies. <br>- <strong>Cleanup:</strong> <br>  + Delete unnecessary Pinecone indexes or vector test data. <br>  + Ensure S3 RAG buckets are properly secured.</td>
+          <td style="text-align: left">31/10/2025</td>
+          <td style="text-align: left">31/10/2025</td>
+          <td style="text-align: left"></td>
+      </tr>
+  </tbody>
+</table>
+<h3 id="week-8-achievements">Week 8 Achievements:</h3>
+<ul>
+<li><strong>RAG Core Functional:</strong> Successfully deployed the 3-stage RAG pipeline, converting user text to vector, retrieving contextual data from Pinecone/NeonDB, and generating grounded responses via Bedrock.</li>
+<li><strong>Bedrock Integration:</strong> Achieved successful API calls to both the Titan Embedding model and the Claude LLM, demonstrating foundational AI competence.</li>
+<li><strong>Vector Store Setup:</strong> Established the database schema for storing and querying vector embeddings alongside metadata (using Pinecone or <code>pgvector</code>), crucial for contextual retrieval.</li>
+</ul>
+<h3 id="lessons-learned">LESSONS LEARNED</h3>
+<ul>
+<li><strong>LLM Latency Management:</strong> Calls to Bedrock can introduce significant latency; the API Gateway 29-second limit is a hard constraint, requiring careful optimization (increased Lambda memory) and asynchronous design for heavy tasks.</li>
+<li><strong>Prompt Engineering is Key:</strong> The quality of the RAG output is directly proportional to the effectiveness of the <strong>System Prompt</strong> used to combine the retrieved context and the user query.</li>
+</ul>
+<hr>
+
 
 
 
@@ -2576,19 +2655,19 @@
     <div style="left: -1000px; overflow: scroll; position: absolute; top: -1000px; border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;">
       <div style="border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;"></div>
     </div>
-    <script src="../../js/clipboard.min.js?1765268692"></script>
-    <script src="../../js/perfect-scrollbar.min.js?1765268692"></script>
-    <script src="../../js/perfect-scrollbar.jquery.min.js?1765268692"></script>
-    <script src="../../js/jquery.sticky.js?1765268692"></script>
-    <script src="../../js/featherlight.min.js?1765268692"></script>
-    <script src="../../js/highlight.pack.js?1765268692"></script>
+    <script src="../../js/clipboard.min.js?1765270558"></script>
+    <script src="../../js/perfect-scrollbar.min.js?1765270558"></script>
+    <script src="../../js/perfect-scrollbar.jquery.min.js?1765270558"></script>
+    <script src="../../js/jquery.sticky.js?1765270558"></script>
+    <script src="../../js/featherlight.min.js?1765270558"></script>
+    <script src="../../js/highlight.pack.js?1765270558"></script>
     <script>hljs.initHighlightingOnLoad();</script>
-    <script src="../../js/modernizr.custom-3.6.0.js?1765268692"></script>
-    <script src="../../js/learn.js?1765268692"></script>
-    <script src="../../js/hugo-learn.js?1765268692"></script>
+    <script src="../../js/modernizr.custom-3.6.0.js?1765270558"></script>
+    <script src="../../js/learn.js?1765270558"></script>
+    <script src="../../js/hugo-learn.js?1765270558"></script>
 
-    <link href="../../mermaid/mermaid.css?1765268692" rel="stylesheet" />
-    <script src="../../mermaid/mermaid.js?1765268692"></script>
+    <link href="../../mermaid/mermaid.css?1765270558" rel="stylesheet" />
+    <script src="../../mermaid/mermaid.js?1765270558"></script>
     <script>
         mermaid.initialize({ startOnLoad: true });
     </script>

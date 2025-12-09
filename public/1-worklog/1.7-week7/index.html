@@ -15,21 +15,21 @@
     <title>Week 7 Worklog :: Internship Report</title>
 
     
-    <link href="../../css/nucleus.css?1765268692" rel="stylesheet">
-    <link href="../../css/fontawesome-all.min.css?1765268692" rel="stylesheet">
-    <link href="../../css/hybrid.css?1765268692" rel="stylesheet">
-    <link href="../../css/featherlight.min.css?1765268692" rel="stylesheet">
-    <link href="../../css/perfect-scrollbar.min.css?1765268692" rel="stylesheet">
-    <link href="../../css/auto-complete.css?1765268692" rel="stylesheet">
-    <link href="../../css/atom-one-dark-reasonable.css?1765268692" rel="stylesheet">
-    <link href="../../css/theme.css?1765268692" rel="stylesheet">
-    <link href="../../css/hugo-theme.css?1765268692" rel="stylesheet">
+    <link href="../../css/nucleus.css?1765270558" rel="stylesheet">
+    <link href="../../css/fontawesome-all.min.css?1765270558" rel="stylesheet">
+    <link href="../../css/hybrid.css?1765270558" rel="stylesheet">
+    <link href="../../css/featherlight.min.css?1765270558" rel="stylesheet">
+    <link href="../../css/perfect-scrollbar.min.css?1765270558" rel="stylesheet">
+    <link href="../../css/auto-complete.css?1765270558" rel="stylesheet">
+    <link href="../../css/atom-one-dark-reasonable.css?1765270558" rel="stylesheet">
+    <link href="../../css/theme.css?1765270558" rel="stylesheet">
+    <link href="../../css/hugo-theme.css?1765270558" rel="stylesheet">
     
-    <link href="../../css/theme-workshop.css?1765268692" rel="stylesheet">
+    <link href="../../css/theme-workshop.css?1765270558" rel="stylesheet">
     
     
 
-    <script src="../../js/jquery-3.3.1.min.js?1765268692"></script>
+    <script src="../../js/jquery-3.3.1.min.js?1765270558"></script>
 
     <style>
       :root #header + #content > #left > #rlblock_left{
@@ -88,14 +88,14 @@
     <span data-search-clear=""><i class="fas fa-times"></i></span>
 </div>
 
-<script type="text/javascript" src="../../js/lunr.min.js?1765268692"></script>
-<script type="text/javascript" src="../../js/auto-complete.js?1765268692"></script>
+<script type="text/javascript" src="../../js/lunr.min.js?1765270558"></script>
+<script type="text/javascript" src="../../js/auto-complete.js?1765270558"></script>
 <script type="text/javascript">
     
         var baseurl = "http:\/\/localhost:1313\/repo-name\/";
     
 </script>
-<script type="text/javascript" src="../../js/search.js?1765268692"></script>
+<script type="text/javascript" src="../../js/search.js?1765270558"></script>
  
   </div>
 
@@ -1446,7 +1446,18 @@
                 </div>
                 
                     <div class="progress">
-  <div class="wrapper"><nav id="TableOfContents"></nav></div>
+  <div class="wrapper"><nav id="TableOfContents">
+  <ul>
+    <li><a href="#week-7-setup-environment-serverless-backend-foundation">Week 7: Setup Environment Serverless (Backend Foundation)</a>
+      <ul>
+        <li><a href="#week-7-objectives">Week 7 Objectives:</a></li>
+        <li><a href="#tasks-to-be-carried-out-this-week">Tasks to be carried out this week:</a></li>
+        <li><a href="#week-7-achievements">Week 7 Achievements:</a></li>
+        <li><a href="#lessons-learned">LESSONS LEARNED</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav></div>
 </div>
 
                 
@@ -1469,7 +1480,75 @@
 
 
 
-	
+	<h2 id="week-7-setup-environment-serverless-backend-foundation">Week 7: Setup Environment Serverless (Backend Foundation)</h2>
+<h3 id="week-7-objectives">Week 7 Objectives:</h3>
+<ul>
+<li>Finalize and deploy the core Serverless Framework structure (Provider, Functions, Resources).</li>
+<li>Master the Serverless deployment pipeline, including IAM role provisioning and environment variable management via SSM.</li>
+<li>Establish secure, containerized deployment of the Next.js Frontend (Amplify/App Runner) calling the API Gateway Endpoint.</li>
+</ul>
+<h3 id="tasks-to-be-carried-out-this-week">Tasks to be carried out this week:</h3>
+<table>
+  <thead>
+      <tr>
+          <th style="text-align: left">Day</th>
+          <th style="text-align: left">Task</th>
+          <th style="text-align: left">Start Date</th>
+          <th style="text-align: left">Completion Date</th>
+          <th style="text-align: left">Source</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td style="text-align: left">2</td>
+          <td style="text-align: left"><strong>TOPIC: SERVERLESS FRAMEWORK &amp; PRISMA OPTIMIZATION</strong> <br><br>- <strong>Theoretical Understanding:</strong> <br>  + Serverless Framework Lifecycle (Package, Deploy). <br>  + Prisma on Lambda: Minimizing package size, understanding <code>rhel-openssl-3.0.x</code> binary targets. <br><br>- <strong>Implementation (Lab):</strong> <br>  + Configure <code>serverless.yml</code> for <code>esbuild</code> and <code>package patterns</code> to include only necessary Prisma binaries. <br>  + Implement <code>src/handler.ts</code> using <code>serverless-http</code> to wrap the Express app.</td>
+          <td style="text-align: left">20/10/2025</td>
+          <td style="text-align: left">20/10/2025</td>
+          <td style="text-align: left"></td>
+      </tr>
+      <tr>
+          <td style="text-align: left">3</td>
+          <td style="text-align: left"><strong>TOPIC: SECURE CONFIGURATION &amp; DATABASE ACCESS</strong> <br><br>- <strong>Theoretical Understanding:</strong> <br>  + SSM Parameter Store integration for environment variables. <br>  + IAM Role Configuration for Lambda (SSM Read access, NeonDB connection strategy). <br><br>- <strong>Implementation (Lab):</strong> <br>  + Upload <code>DATABASE_URL</code> (NeonDB) and <code>JWT_SECRET</code> as <code>SecureString</code> to SSM. <br>  + Configure Lambda IAM Role in <code>serverless.yml</code> to retrieve these secrets during deployment.</td>
+          <td style="text-align: left">21/10/2025</td>
+          <td style="text-align: left">21/10/2025</td>
+          <td style="text-align: left"></td>
+      </tr>
+      <tr>
+          <td style="text-align: left">4</td>
+          <td style="text-align: left"><strong>TOPIC: API GATEWAY &amp; SYNCHRONOUS FLOW SETUP</strong> <br><br>- <strong>Theoretical Understanding:</strong> <br>  + API Gateway Proxying (<code>/{proxy+}</code>). <br>  + Integrating Cognito Authorizer via API Gateway for all routes. <br><br>- <strong>Implementation (Lab):</strong> <br>  + Define core <code>http</code> events in <code>serverless.yml</code> (<code>/</code>, <code>/{proxy+}</code>). <br>  + Implement basic <code>UserAPI</code> Lambda with mock CRUD functionality on the <code>User</code> model using Prisma/NeonDB.</td>
+          <td style="text-align: left">22/10/2025</td>
+          <td style="text-align: left">22/10/2025</td>
+          <td style="text-align: left"></td>
+      </tr>
+      <tr>
+          <td style="text-align: left">5</td>
+          <td style="text-align: left"><strong>TOPIC: FRONTEND INTEGRATION &amp; CORS</strong> <br><br>- <strong>Theoretical Understanding:</strong> <br>  + Cross-Origin Resource Sharing (CORS) mechanism and configuration on API Gateway. <br>  + App Runner/Amplify deployment linking to the newly deployed API Gateway Endpoint. <br><br>- <strong>Implementation (Lab):</strong> <br>  + Configure appropriate CORS headers in the Express <code>app.ts</code>. <br>  + Deploy a simple Next.js frontend to <strong>Amplify</strong> and verify successful API calls to the Lambda backend.</td>
+          <td style="text-align: left">23/10/2025</td>
+          <td style="text-align: left">23/10/2025</td>
+          <td style="text-align: left"></td>
+      </tr>
+      <tr>
+          <td style="text-align: left">6</td>
+          <td style="text-align: left"><strong>WEEKLY REVIEW &amp; RESOURCE CLEANUP</strong> <br><br>- <strong>Review:</strong> Finalize <code>serverless.yml</code> structure. Test cold start performance after Prisma optimization. <br>- <strong>Cleanup:</strong> <br>  + Delete temporary SSM parameters. <br>  + Finalize all IAM Roles created for the Lambda services.</td>
+          <td style="text-align: left">24/10/2025</td>
+          <td style="text-align: left">24/10/2025</td>
+          <td style="text-align: left"></td>
+      </tr>
+  </tbody>
+</table>
+<h3 id="week-7-achievements">Week 7 Achievements:</h3>
+<ul>
+<li><strong>Prisma Optimization:</strong> Successfully reduced deployment package size below the standard limit by including only the necessary Linux Prisma binary (<code>rhel-openssl-3.0.x</code>).</li>
+<li><strong>Secure Deployment:</strong> Achieved zero exposure of secrets in the codebase by implementing <strong>SSM Parameter Store</strong> integration via <code>serverless.yml</code> for all environment variables.</li>
+<li><strong>API Foundation:</strong> Deployed the initial <strong>UserAPI</strong> Lambda and confirmed end-to-end connectivity from the Frontend (Amplify) to the Backend Lambda.</li>
+</ul>
+<h3 id="lessons-learned">LESSONS LEARNED</h3>
+<ul>
+<li><strong>Prisma Overhead:</strong> The largest hurdle in Serverless with Prisma is package size; manual <code>package.patterns</code> configuration is mandatory for successful deployment.</li>
+<li><strong>IAM and SSM:</strong> The IAM Role for Lambda must have explicit <code>ssm:GetParameter</code> permission to retrieve encrypted secrets, highlighting the importance of the <strong>Least Privilege Principle</strong>.</li>
+</ul>
+<hr>
+
 
 
 
@@ -2576,19 +2655,19 @@
     <div style="left: -1000px; overflow: scroll; position: absolute; top: -1000px; border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;">
       <div style="border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;"></div>
     </div>
-    <script src="../../js/clipboard.min.js?1765268692"></script>
-    <script src="../../js/perfect-scrollbar.min.js?1765268692"></script>
-    <script src="../../js/perfect-scrollbar.jquery.min.js?1765268692"></script>
-    <script src="../../js/jquery.sticky.js?1765268692"></script>
-    <script src="../../js/featherlight.min.js?1765268692"></script>
-    <script src="../../js/highlight.pack.js?1765268692"></script>
+    <script src="../../js/clipboard.min.js?1765270558"></script>
+    <script src="../../js/perfect-scrollbar.min.js?1765270558"></script>
+    <script src="../../js/perfect-scrollbar.jquery.min.js?1765270558"></script>
+    <script src="../../js/jquery.sticky.js?1765270558"></script>
+    <script src="../../js/featherlight.min.js?1765270558"></script>
+    <script src="../../js/highlight.pack.js?1765270558"></script>
     <script>hljs.initHighlightingOnLoad();</script>
-    <script src="../../js/modernizr.custom-3.6.0.js?1765268692"></script>
-    <script src="../../js/learn.js?1765268692"></script>
-    <script src="../../js/hugo-learn.js?1765268692"></script>
+    <script src="../../js/modernizr.custom-3.6.0.js?1765270558"></script>
+    <script src="../../js/learn.js?1765270558"></script>
+    <script src="../../js/hugo-learn.js?1765270558"></script>
 
-    <link href="../../mermaid/mermaid.css?1765268692" rel="stylesheet" />
-    <script src="../../mermaid/mermaid.js?1765268692"></script>
+    <link href="../../mermaid/mermaid.css?1765270558" rel="stylesheet" />
+    <script src="../../mermaid/mermaid.js?1765270558"></script>
     <script>
         mermaid.initialize({ startOnLoad: true });
     </script>

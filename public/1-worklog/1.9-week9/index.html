@@ -15,21 +15,21 @@
     <title>Week 9 Worklog :: Internship Report</title>
 
     
-    <link href="../../css/nucleus.css?1765268692" rel="stylesheet">
-    <link href="../../css/fontawesome-all.min.css?1765268692" rel="stylesheet">
-    <link href="../../css/hybrid.css?1765268692" rel="stylesheet">
-    <link href="../../css/featherlight.min.css?1765268692" rel="stylesheet">
-    <link href="../../css/perfect-scrollbar.min.css?1765268692" rel="stylesheet">
-    <link href="../../css/auto-complete.css?1765268692" rel="stylesheet">
-    <link href="../../css/atom-one-dark-reasonable.css?1765268692" rel="stylesheet">
-    <link href="../../css/theme.css?1765268692" rel="stylesheet">
-    <link href="../../css/hugo-theme.css?1765268692" rel="stylesheet">
+    <link href="../../css/nucleus.css?1765270558" rel="stylesheet">
+    <link href="../../css/fontawesome-all.min.css?1765270558" rel="stylesheet">
+    <link href="../../css/hybrid.css?1765270558" rel="stylesheet">
+    <link href="../../css/featherlight.min.css?1765270558" rel="stylesheet">
+    <link href="../../css/perfect-scrollbar.min.css?1765270558" rel="stylesheet">
+    <link href="../../css/auto-complete.css?1765270558" rel="stylesheet">
+    <link href="../../css/atom-one-dark-reasonable.css?1765270558" rel="stylesheet">
+    <link href="../../css/theme.css?1765270558" rel="stylesheet">
+    <link href="../../css/hugo-theme.css?1765270558" rel="stylesheet">
     
-    <link href="../../css/theme-workshop.css?1765268692" rel="stylesheet">
+    <link href="../../css/theme-workshop.css?1765270558" rel="stylesheet">
     
     
 
-    <script src="../../js/jquery-3.3.1.min.js?1765268692"></script>
+    <script src="../../js/jquery-3.3.1.min.js?1765270558"></script>
 
     <style>
       :root #header + #content > #left > #rlblock_left{
@@ -88,14 +88,14 @@
     <span data-search-clear=""><i class="fas fa-times"></i></span>
 </div>
 
-<script type="text/javascript" src="../../js/lunr.min.js?1765268692"></script>
-<script type="text/javascript" src="../../js/auto-complete.js?1765268692"></script>
+<script type="text/javascript" src="../../js/lunr.min.js?1765270558"></script>
+<script type="text/javascript" src="../../js/auto-complete.js?1765270558"></script>
 <script type="text/javascript">
     
         var baseurl = "http:\/\/localhost:1313\/repo-name\/";
     
 </script>
-<script type="text/javascript" src="../../js/search.js?1765268692"></script>
+<script type="text/javascript" src="../../js/search.js?1765270558"></script>
  
   </div>
 
@@ -1446,7 +1446,18 @@
                 </div>
                 
                     <div class="progress">
-  <div class="wrapper"><nav id="TableOfContents"></nav></div>
+  <div class="wrapper"><nav id="TableOfContents">
+  <ul>
+    <li><a href="#week-9-asynchronous-flow--data-persistence">Week 9: Asynchronous Flow &amp; Data Persistence</a>
+      <ul>
+        <li><a href="#week-9-objectives">Week 9 Objectives:</a></li>
+        <li><a href="#tasks-to-be-carried-out-this-week">Tasks to be carried out this week:</a></li>
+        <li><a href="#week-9-achievements">Week 9 Achievements:</a></li>
+        <li><a href="#lessons-learned">LESSONS LEARNED</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav></div>
 </div>
 
                 
@@ -1469,7 +1480,75 @@
 
 
 
-	
+	<h2 id="week-9-asynchronous-flow--data-persistence">Week 9: Asynchronous Flow &amp; Data Persistence</h2>
+<h3 id="week-9-objectives">Week 9 Objectives:</h3>
+<ul>
+<li>Design and deploy the Asynchronous Reminder flow using EventBridge, SQS, and SES.</li>
+<li>Implement robust data persistence strategies (Prisma CRUD) for high-frequency data (chat history).</li>
+<li>Finalize implementation of the <code>UsageStats</code> service for rate limiting.</li>
+</ul>
+<h3 id="tasks-to-be-carried-out-this-week">Tasks to be carried out this week:</h3>
+<table>
+  <thead>
+      <tr>
+          <th style="text-align: left">Day</th>
+          <th style="text-align: left">Task</th>
+          <th style="text-align: left">Start Date</th>
+          <th style="text-align: left">Completion Date</th>
+          <th style="text-align: left">Source</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td style="text-align: left">2</td>
+          <td style="text-align: left"><strong>TOPIC: ASYNC SCHEDULER &amp; SQS SETUP</strong> <br><br>- <strong>Theoretical Understanding:</strong> <br>  + Fan-out architecture (One to Many). <br>  + EventBridge Scheduler (<code>cron</code> syntax) for recurring tasks. <br><br>- <strong>Implementation (Lab):</strong> <br>  + Define SQS Queue resource in <code>serverless.yml</code>. <br>  + Configure EventBridge Scheduler to trigger the <code>DailyEmailJob</code> Lambda daily.</td>
+          <td style="text-align: left">03/11/2025</td>
+          <td style="text-align: left">03/11/2025</td>
+          <td style="text-align: left"></td>
+      </tr>
+      <tr>
+          <td style="text-align: left">3</td>
+          <td style="text-align: left"><strong>TOPIC: REMINDER TRIGGER LAMBDA</strong> <br><br>- <strong>Theoretical Understanding:</strong> <br>  + Batch processing (SQS <code>SendMessageBatch</code>). <br>  + ACID compliance (ensuring <code>last_sent</code> update after queuing). <br><br>- <strong>Implementation (Lab):</strong> <br>  + Develop <code>ReminderService.findUsersToRemind()</code> (Prisma query). <br>  + Implement <code>DailyEmailJob</code> handler: Query RDS, push messages to SQS, and update <code>last_sent</code> status.</td>
+          <td style="text-align: left">04/11/2025</td>
+          <td style="text-align: left">04/11/2025</td>
+          <td style="text-align: left"></td>
+      </tr>
+      <tr>
+          <td style="text-align: left">4</td>
+          <td style="text-align: left"><strong>TOPIC: EMAIL DELIVERY (SQS &amp; SES)</strong> <br><br>- <strong>Theoretical Understanding:</strong> <br>  + SQS as a Lambda trigger (Consumer). <br>  + SES verification and DKIM/SPF setup. <br><br>- <strong>Implementation (Lab):</strong> <br>  + Configure <code>SendReminderLambda</code> to be triggered by the SQS queue. <br>  + Implement the handler to call <strong>SES API</strong> for email distribution.</td>
+          <td style="text-align: left">05/11/2025</td>
+          <td style="text-align: left">05/11/2025</td>
+          <td style="text-align: left"></td>
+      </tr>
+      <tr>
+          <td style="text-align: left">5</td>
+          <td style="text-align: left"><strong>TOPIC: CHAT HISTORY &amp; USAGE STATS</strong> <br><br>- <strong>Theoretical Understanding:</strong> <br>  + DynamoDB vs. RDS for high-volume, low-latency data. <br>  + Implementing rate limiting logic (<code>chat_messages_today</code>) using the <code>UsageStats</code> model. <br><br>- <strong>Implementation (Lab):</strong> <br>  + Modify <code>ChatbotAPI</code> to perform <code>Write</code> to DynamoDB (non-blocking). <br>  + Implement <code>VIPService.incrementUsage()</code> to check limits before processing chat requests.</td>
+          <td style="text-align: left">06/11/2025</td>
+          <td style="text-align: left">06/11/2025</td>
+          <td style="text-align: left"></td>
+      </tr>
+      <tr>
+          <td style="text-align: left">6</td>
+          <td style="text-align: left"><strong>WEEKLY REVIEW &amp; RESOURCE CLEANUP</strong> <br><br>- <strong>Review:</strong> Test end-to-end reminder delivery flow. Check DynamoDB throughput capacity settings. <br>- <strong>Cleanup:</strong> <br>  + Delete test emails/SQS Dead Letter Queue artifacts. <br>  + Review IAM policies for SQS/SES access.</td>
+          <td style="text-align: left">07/11/2025</td>
+          <td style="text-align: left">07/11/2025</td>
+          <td style="text-align: left"></td>
+      </tr>
+  </tbody>
+</table>
+<h3 id="week-9-achievements">Week 9 Achievements:</h3>
+<ul>
+<li><strong>Async Flow Operational:</strong> Successfully implemented the robust EventBridge $\rightarrow$ SQS $\rightarrow$ Lambda (SendReminder) $\rightarrow$ SES flow, enabling reliable, scalable daily email notifications.</li>
+<li><strong>Data Segregation:</strong> Established the persistence strategy by using <strong>DynamoDB</strong> for low-latency, high-volume operations (Chat History) and <strong>NeonDB</strong> for structured, relational data (User Profiles, Reminders).</li>
+<li><strong>Rate Limiting Implemented:</strong> Developed and integrated the <code>UsageStats</code> service, successfully enforcing rate limiting logic (e.g., maximum daily free chats) crucial for the VIP tier business model.</li>
+</ul>
+<h3 id="lessons-learned">LESSONS LEARNED</h3>
+<ul>
+<li><strong>SQS Decoupling Value:</strong> Using SQS prevents the scheduled job (TriggerReminder) from being bottlenecked by the email delivery speed (SES), dramatically improving the resilience and scalability of the notification system.</li>
+<li><strong>Transactionality in Usage Stats:</strong> When enforcing rate limits, the DynamoDB write operation to increment usage must be handled carefully (or use conditional writes) to prevent race conditions when concurrent requests occur.</li>
+</ul>
+<hr>
+
 
 
 
@@ -2576,19 +2655,19 @@
     <div style="left: -1000px; overflow: scroll; position: absolute; top: -1000px; border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;">
       <div style="border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;"></div>
     </div>
-    <script src="../../js/clipboard.min.js?1765268692"></script>
-    <script src="../../js/perfect-scrollbar.min.js?1765268692"></script>
-    <script src="../../js/perfect-scrollbar.jquery.min.js?1765268692"></script>
-    <script src="../../js/jquery.sticky.js?1765268692"></script>
-    <script src="../../js/featherlight.min.js?1765268692"></script>
-    <script src="../../js/highlight.pack.js?1765268692"></script>
+    <script src="../../js/clipboard.min.js?1765270558"></script>
+    <script src="../../js/perfect-scrollbar.min.js?1765270558"></script>
+    <script src="../../js/perfect-scrollbar.jquery.min.js?1765270558"></script>
+    <script src="../../js/jquery.sticky.js?1765270558"></script>
+    <script src="../../js/featherlight.min.js?1765270558"></script>
+    <script src="../../js/highlight.pack.js?1765270558"></script>
     <script>hljs.initHighlightingOnLoad();</script>
-    <script src="../../js/modernizr.custom-3.6.0.js?1765268692"></script>
-    <script src="../../js/learn.js?1765268692"></script>
-    <script src="../../js/hugo-learn.js?1765268692"></script>
+    <script src="../../js/modernizr.custom-3.6.0.js?1765270558"></script>
+    <script src="../../js/learn.js?1765270558"></script>
+    <script src="../../js/hugo-learn.js?1765270558"></script>
 
-    <link href="../../mermaid/mermaid.css?1765268692" rel="stylesheet" />
-    <script src="../../mermaid/mermaid.js?1765268692"></script>
+    <link href="../../mermaid/mermaid.css?1765270558" rel="stylesheet" />
+    <script src="../../mermaid/mermaid.js?1765270558"></script>
     <script>
         mermaid.initialize({ startOnLoad: true });
     </script>

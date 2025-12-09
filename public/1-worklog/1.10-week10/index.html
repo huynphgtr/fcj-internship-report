@@ -15,21 +15,21 @@
     <title>Week 10 Worklog :: Internship Report</title>
 
     
-    <link href="../../css/nucleus.css?1765268692" rel="stylesheet">
-    <link href="../../css/fontawesome-all.min.css?1765268692" rel="stylesheet">
-    <link href="../../css/hybrid.css?1765268692" rel="stylesheet">
-    <link href="../../css/featherlight.min.css?1765268692" rel="stylesheet">
-    <link href="../../css/perfect-scrollbar.min.css?1765268692" rel="stylesheet">
-    <link href="../../css/auto-complete.css?1765268692" rel="stylesheet">
-    <link href="../../css/atom-one-dark-reasonable.css?1765268692" rel="stylesheet">
-    <link href="../../css/theme.css?1765268692" rel="stylesheet">
-    <link href="../../css/hugo-theme.css?1765268692" rel="stylesheet">
+    <link href="../../css/nucleus.css?1765270558" rel="stylesheet">
+    <link href="../../css/fontawesome-all.min.css?1765270558" rel="stylesheet">
+    <link href="../../css/hybrid.css?1765270558" rel="stylesheet">
+    <link href="../../css/featherlight.min.css?1765270558" rel="stylesheet">
+    <link href="../../css/perfect-scrollbar.min.css?1765270558" rel="stylesheet">
+    <link href="../../css/auto-complete.css?1765270558" rel="stylesheet">
+    <link href="../../css/atom-one-dark-reasonable.css?1765270558" rel="stylesheet">
+    <link href="../../css/theme.css?1765270558" rel="stylesheet">
+    <link href="../../css/hugo-theme.css?1765270558" rel="stylesheet">
     
-    <link href="../../css/theme-workshop.css?1765268692" rel="stylesheet">
+    <link href="../../css/theme-workshop.css?1765270558" rel="stylesheet">
     
     
 
-    <script src="../../js/jquery-3.3.1.min.js?1765268692"></script>
+    <script src="../../js/jquery-3.3.1.min.js?1765270558"></script>
 
     <style>
       :root #header + #content > #left > #rlblock_left{
@@ -88,14 +88,14 @@
     <span data-search-clear=""><i class="fas fa-times"></i></span>
 </div>
 
-<script type="text/javascript" src="../../js/lunr.min.js?1765268692"></script>
-<script type="text/javascript" src="../../js/auto-complete.js?1765268692"></script>
+<script type="text/javascript" src="../../js/lunr.min.js?1765270558"></script>
+<script type="text/javascript" src="../../js/auto-complete.js?1765270558"></script>
 <script type="text/javascript">
     
         var baseurl = "http:\/\/localhost:1313\/repo-name\/";
     
 </script>
-<script type="text/javascript" src="../../js/search.js?1765268692"></script>
+<script type="text/javascript" src="../../js/search.js?1765270558"></script>
  
   </div>
 
@@ -1446,7 +1446,18 @@
                 </div>
                 
                     <div class="progress">
-  <div class="wrapper"><nav id="TableOfContents"></nav></div>
+  <div class="wrapper"><nav id="TableOfContents">
+  <ul>
+    <li><a href="#week-10-optimization-and-security">Week 10: Optimization and Security</a>
+      <ul>
+        <li><a href="#week-10-objectives">Week 10 Objectives:</a></li>
+        <li><a href="#tasks-to-be-carried-out-this-week">Tasks to be carried out this week:</a></li>
+        <li><a href="#week-10-achievements">Week 10 Achievements:</a></li>
+        <li><a href="#lessons-learned">LESSONS LEARNED</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav></div>
 </div>
 
                 
@@ -1469,7 +1480,75 @@
 
 
 
-	
+	<h2 id="week-10-optimization-and-security">Week 10: Optimization and Security</h2>
+<h3 id="week-10-objectives">Week 10 Objectives:</h3>
+<ul>
+<li>Refactor and optimize core API Lambdas for improved Cold Start performance and cost.</li>
+<li>Implement advanced API security, including API Key management and input validation.</li>
+<li>Integrate monitoring and alerting using CloudWatch and SNS.</li>
+</ul>
+<h3 id="tasks-to-be-carried-out-this-week">Tasks to be carried out this week:</h3>
+<table>
+  <thead>
+      <tr>
+          <th style="text-align: left">Day</th>
+          <th style="text-align: left">Task</th>
+          <th style="text-align: left">Start Date</th>
+          <th style="text-align: left">Completion Date</th>
+          <th style="text-align: left">Source</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td style="text-align: left">2</td>
+          <td style="text-align: left"><strong>TOPIC: COLD START OPTIMIZATION</strong> <br><br>- <strong>Theoretical Understanding:</strong> <br>  + Factors influencing Cold Start (Package Size, Memory, VPC). <br>  + Using AWS Provisioned Concurrency vs. Memory Increase. <br><br>- <strong>Implementation (Lab):</strong> <br>  + Increase memory allocation for <code>ChatbotAPI</code> to 1024MB. <br>  + Implement a custom solution to keep critical Lambdas &ldquo;warm&rdquo; (e.g., using a CloudWatch scheduled event).</td>
+          <td style="text-align: left">10/11/2025</td>
+          <td style="text-align: left">10/11/2025</td>
+          <td style="text-align: left"></td>
+      </tr>
+      <tr>
+          <td style="text-align: left">3</td>
+          <td style="text-align: left"><strong>TOPIC: DATA VALIDATION &amp; INPUT SANITIZATION</strong> <br><br>- <strong>Theoretical Understanding:</strong> <br>  + OWASP Top 10 injection vulnerabilities. <br>  + Input schema validation libraries (e.g., Zod) in TypeScript. <br><br>- <strong>Implementation (Lab):</strong> <br>  + Implement Zod validation schemas for <code>sendMessage</code> and <code>updateProfile</code>. <br>  + Ensure proper sanitization of user input before passing to Prisma queries.</td>
+          <td style="text-align: left">11/11/2025</td>
+          <td style="text-align: left">11/11/2025</td>
+          <td style="text-align: left"></td>
+      </tr>
+      <tr>
+          <td style="text-align: left">4</td>
+          <td style="text-align: left"><strong>TOPIC: MONITORING &amp; ALERTING (CloudWatch &amp; SNS)</strong> <br><br>- <strong>Theoretical Understanding:</strong> <br>  + CloudWatch Metrics (Error Count, Latency, Throttling). <br>  + SNS as a notification channel for critical alarms. <br><br>- <strong>Implementation (Lab):</strong> <br>  + Define CloudWatch Alarms for <code>ChatbotAPI</code> (e.g., Error Rate &gt; 5% for 5 mins). <br>  + Configure SNS Topic and subscribe the development team&rsquo;s email addresses for immediate alerts.</td>
+          <td style="text-align: left">12/11/2025</td>
+          <td style="text-align: left">12/11/2025</td>
+          <td style="text-align: left"></td>
+      </tr>
+      <tr>
+          <td style="text-align: left">5</td>
+          <td style="text-align: left"><strong>TOPIC: API KEY MANAGEMENT &amp; RATE LIMITING</strong> <br><br>- <strong>Theoretical Understanding:</strong> <br>  + Using API Gateway Usage Plans for external partners/high-volume users. <br>  + Throttling mechanisms (Burst Limit, Rate Limit). <br><br>- <strong>Implementation (Lab):</strong> <br>  + Create an API Key in API Gateway. <br>  + Apply Usage Plan limits (throttle/quota) to non-Cognito protected routes.</td>
+          <td style="text-align: left">13/11/2025</td>
+          <td style="text-align: left">13/11/2025</td>
+          <td style="text-align: left"></td>
+      </tr>
+      <tr>
+          <td style="text-align: left">6</td>
+          <td style="text-align: left"><strong>WEEKLY REVIEW &amp; RESOURCE CLEANUP</strong> <br><br>- <strong>Review:</strong> Finalize security checks. Verify alerts fire correctly by generating intentional errors. <br>- <strong>Cleanup:</strong> <br>  + Remove temporary warming logic. <br>  + Update documentation with final security configurations.</td>
+          <td style="text-align: left">14/11/2025</td>
+          <td style="text-align: left">14/11/2025</td>
+          <td style="text-align: left"></td>
+      </tr>
+  </tbody>
+</table>
+<h3 id="week-10-achievements">Week 10 Achievements:</h3>
+<ul>
+<li><strong>API Resiliency Improved:</strong> Cold Start latency was significantly reduced by increasing Lambda memory, demonstrating the critical link between memory and compute/network speed in Serverless.</li>
+<li><strong>Security Hardening:</strong> Implemented robust <strong>Zod schema validation</strong> across key endpoints, drastically reducing the risk of injection and ensuring data integrity before database operations.</li>
+<li><strong>Proactive Monitoring:</strong> Established functional <strong>CloudWatch Alarms</strong> integrated with <strong>SNS</strong>, providing immediate alerts for critical failures (5xx errors), shifting the team from reactive to proactive operations.</li>
+</ul>
+<h3 id="lessons-learned">LESSONS LEARNED</h3>
+<ul>
+<li><strong>Memory vs. Provisioned Concurrency:</strong> For Serverless API Gateways, simply increasing memory is often the most cost-effective way to fight Cold Start until volume justifies the cost of Provisioned Concurrency.</li>
+<li><strong>Validation is NOT Sanitization:</strong> Strong input validation (Zod) is necessary but not sufficient; proper output encoding and sanitization against XSS/Injection must be used downstream.</li>
+</ul>
+<hr>
+
 
 
 
@@ -2576,19 +2655,19 @@
     <div style="left: -1000px; overflow: scroll; position: absolute; top: -1000px; border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;">
       <div style="border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;"></div>
     </div>
-    <script src="../../js/clipboard.min.js?1765268692"></script>
-    <script src="../../js/perfect-scrollbar.min.js?1765268692"></script>
-    <script src="../../js/perfect-scrollbar.jquery.min.js?1765268692"></script>
-    <script src="../../js/jquery.sticky.js?1765268692"></script>
-    <script src="../../js/featherlight.min.js?1765268692"></script>
-    <script src="../../js/highlight.pack.js?1765268692"></script>
+    <script src="../../js/clipboard.min.js?1765270558"></script>
+    <script src="../../js/perfect-scrollbar.min.js?1765270558"></script>
+    <script src="../../js/perfect-scrollbar.jquery.min.js?1765270558"></script>
+    <script src="../../js/jquery.sticky.js?1765270558"></script>
+    <script src="../../js/featherlight.min.js?1765270558"></script>
+    <script src="../../js/highlight.pack.js?1765270558"></script>
     <script>hljs.initHighlightingOnLoad();</script>
-    <script src="../../js/modernizr.custom-3.6.0.js?1765268692"></script>
-    <script src="../../js/learn.js?1765268692"></script>
-    <script src="../../js/hugo-learn.js?1765268692"></script>
+    <script src="../../js/modernizr.custom-3.6.0.js?1765270558"></script>
+    <script src="../../js/learn.js?1765270558"></script>
+    <script src="../../js/hugo-learn.js?1765270558"></script>
 
-    <link href="../../mermaid/mermaid.css?1765268692" rel="stylesheet" />
-    <script src="../../mermaid/mermaid.js?1765268692"></script>
+    <link href="../../mermaid/mermaid.css?1765270558" rel="stylesheet" />
+    <script src="../../mermaid/mermaid.js?1765270558"></script>
     <script>
         mermaid.initialize({ startOnLoad: true });
     </script>

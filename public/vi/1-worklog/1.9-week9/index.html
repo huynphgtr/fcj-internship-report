@@ -15,21 +15,21 @@
     <title>Worklog Tuần 9 :: Báo cáo thực tập</title>
 
     
-    <link href="../../../css/nucleus.css?1765268653" rel="stylesheet">
-    <link href="../../../css/fontawesome-all.min.css?1765268653" rel="stylesheet">
-    <link href="../../../css/hybrid.css?1765268653" rel="stylesheet">
-    <link href="../../../css/featherlight.min.css?1765268653" rel="stylesheet">
-    <link href="../../../css/perfect-scrollbar.min.css?1765268653" rel="stylesheet">
-    <link href="../../../css/auto-complete.css?1765268653" rel="stylesheet">
-    <link href="../../../css/atom-one-dark-reasonable.css?1765268653" rel="stylesheet">
-    <link href="../../../css/theme.css?1765268653" rel="stylesheet">
-    <link href="../../../css/hugo-theme.css?1765268653" rel="stylesheet">
+    <link href="../../../css/nucleus.css?1765270560" rel="stylesheet">
+    <link href="../../../css/fontawesome-all.min.css?1765270560" rel="stylesheet">
+    <link href="../../../css/hybrid.css?1765270560" rel="stylesheet">
+    <link href="../../../css/featherlight.min.css?1765270560" rel="stylesheet">
+    <link href="../../../css/perfect-scrollbar.min.css?1765270560" rel="stylesheet">
+    <link href="../../../css/auto-complete.css?1765270560" rel="stylesheet">
+    <link href="../../../css/atom-one-dark-reasonable.css?1765270560" rel="stylesheet">
+    <link href="../../../css/theme.css?1765270560" rel="stylesheet">
+    <link href="../../../css/hugo-theme.css?1765270560" rel="stylesheet">
     
-    <link href="../../../css/theme-workshop.css?1765268653" rel="stylesheet">
+    <link href="../../../css/theme-workshop.css?1765270560" rel="stylesheet">
     
     
 
-    <script src="../../../js/jquery-3.3.1.min.js?1765268653"></script>
+    <script src="../../../js/jquery-3.3.1.min.js?1765270560"></script>
 
     <style>
       :root #header + #content > #left > #rlblock_left{
@@ -88,14 +88,14 @@
     <span data-search-clear=""><i class="fas fa-times"></i></span>
 </div>
 
-<script type="text/javascript" src="../../../js/lunr.min.js?1765268653"></script>
-<script type="text/javascript" src="../../../js/auto-complete.js?1765268653"></script>
+<script type="text/javascript" src="../../../js/lunr.min.js?1765270560"></script>
+<script type="text/javascript" src="../../../js/auto-complete.js?1765270560"></script>
 <script type="text/javascript">
     
         var baseurl = "http:\/\/localhost:1313\/repo-name\/\/vi";
     
 </script>
-<script type="text/javascript" src="../../../js/search.js?1765268653"></script>
+<script type="text/javascript" src="../../../js/search.js?1765270560"></script>
  
   </div>
 
@@ -1182,7 +1182,18 @@
                 </div>
                 
                     <div class="progress">
-  <div class="wrapper"><nav id="TableOfContents"></nav></div>
+  <div class="wrapper"><nav id="TableOfContents">
+  <ul>
+    <li><a href="#tuần-9-luồng-bất-đồng-bộ--lưu-trữ-dữ-liệu">Tuần 9: Luồng Bất đồng bộ &amp; Lưu trữ Dữ liệu</a>
+      <ul>
+        <li><a href="#mục-tiêu-tuần-9">Mục tiêu Tuần 9:</a></li>
+        <li><a href="#các-công-việc-sẽ-được-thực-hiện-trong-tuần-này">Các công việc sẽ được thực hiện trong tuần này:</a></li>
+        <li><a href="#thành-tựu-tuần-9">Thành tựu Tuần 9:</a></li>
+        <li><a href="#bài-học-kinh-nghiệm">BÀI HỌC KINH NGHIỆM</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav></div>
 </div>
 
                 
@@ -1205,7 +1216,74 @@
 
 
 
-	
+	<h2 id="tuần-9-luồng-bất-đồng-bộ--lưu-trữ-dữ-liệu">Tuần 9: Luồng Bất đồng bộ &amp; Lưu trữ Dữ liệu</h2>
+<h3 id="mục-tiêu-tuần-9">Mục tiêu Tuần 9:</h3>
+<ul>
+<li>Thiết kế và triển khai luồng Nhắc nhở Bất đồng bộ sử dụng <strong>EventBridge</strong>, <strong>SQS</strong> và <strong>SES</strong>.</li>
+<li>Triển khai các chiến lược <strong>lưu trữ dữ liệu bền vững</strong> (Prisma CRUD) cho dữ liệu có tần suất cao (lịch sử trò chuyện).</li>
+<li>Hoàn thiện triển khai dịch vụ <strong><code>UsageStats</code></strong> để giới hạn tốc độ truy cập (rate limiting).</li>
+</ul>
+<h3 id="các-công-việc-sẽ-được-thực-hiện-trong-tuần-này">Các công việc sẽ được thực hiện trong tuần này:</h3>
+<table>
+  <thead>
+      <tr>
+          <th style="text-align: left">Ngày</th>
+          <th style="text-align: left">Công việc</th>
+          <th style="text-align: left">Ngày Bắt đầu</th>
+          <th style="text-align: left">Ngày Hoàn thành</th>
+          <th style="text-align: left">Nguồn</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td style="text-align: left">2</td>
+          <td style="text-align: left"><strong>CHỦ ĐỀ: BỘ ĐỊNH THỜI BẤT ĐỒNG BỘ &amp; THIẾT LẬP SQS</strong> <br><br>- <strong>Hiểu biết Lý thuyết:</strong> <br>  + Kiến trúc Fan-out (Một-đến-Nhiều).  <br>  + <strong>EventBridge Scheduler</strong> (cú pháp <code>cron</code>) cho các tác vụ định kỳ. <br><br>- <strong>Triển khai (Thực hành):</strong> <br>  + Định nghĩa tài nguyên Hàng đợi <strong>SQS</strong> trong <code>serverless.yml</code>. <br>  + Cấu hình <strong>EventBridge Scheduler</strong> để kích hoạt Lambda <code>DailyEmailJob</code> hàng ngày.</td>
+          <td style="text-align: left">03/11/2025</td>
+          <td style="text-align: left">03/11/2025</td>
+          <td style="text-align: left"></td>
+      </tr>
+      <tr>
+          <td style="text-align: left">3</td>
+          <td style="text-align: left"><strong>CHỦ ĐỀ: LAMBDA KÍCH HOẠT NHẮC NHỞ (REMINDER TRIGGER)</strong> <br><br>- <strong>Hiểu biết Lý thuyết:</strong> <br>  + Xử lý theo lô (Batch processing) (<code>SQS SendMessageBatch</code>). <br>  + Tuân thủ <strong>ACID</strong> (đảm bảo cập nhật <code>last_sent</code> sau khi xếp hàng). <br><br>- <strong>Triển khai (Thực hành):</strong> <br>  + Phát triển <code>ReminderService.findUsersToRemind()</code> (truy vấn Prisma). <br>  + Triển khai trình xử lý <code>DailyEmailJob</code>: Truy vấn RDS, đẩy tin nhắn vào SQS và cập nhật trạng thái <code>last_sent</code>.</td>
+          <td style="text-align: left">04/11/2025</td>
+          <td style="text-align: left">04/11/2025</td>
+          <td style="text-align: left"></td>
+      </tr>
+      <tr>
+          <td style="text-align: left">4</td>
+          <td style="text-align: left"><strong>CHỦ ĐỀ: GỬI EMAIL (SQS &amp; SES)</strong> <br><br>- <strong>Hiểu biết Lý thuyết:</strong> <br>  + SQS là trình kích hoạt Lambda (Consumer). <br>  + Xác minh <strong>SES</strong> và thiết lập DKIM/SPF. <br><br>- <strong>Triển khai (Thực hành):</strong> <br>  + Cấu hình <code>SendReminderLambda</code> để được kích hoạt bởi hàng đợi SQS. <br>  + Triển khai trình xử lý để gọi <strong>API SES</strong> để phân phối email.</td>
+          <td style="text-align: left">05/11/2025</td>
+          <td style="text-align: left">05/11/2025</td>
+          <td style="text-align: left"></td>
+      </tr>
+      <tr>
+          <td style="text-align: left">5</td>
+          <td style="text-align: left"><strong>CHỦ ĐỀ: LỊCH SỬ TRÒ CHUYỆN &amp; THỐNG KÊ SỬ DỤNG</strong> <br><br>- <strong>Hiểu biết Lý thuyết:</strong> <br>  + <strong>DynamoDB</strong> so với <strong>RDS</strong> cho dữ liệu khối lượng lớn, độ trễ thấp. <br>  + Triển khai logic giới hạn tốc độ (<code>chat_messages_today</code>) sử dụng mô hình <code>UsageStats</code>. <br><br>- <strong>Triển khai (Thực hành):</strong> <br>  + Sửa đổi <code>ChatbotAPI</code> để thực hiện <code>Write</code> vào DynamoDB (không chặn). <br>  + Triển khai <code>VIPService.incrementUsage()</code> để kiểm tra giới hạn trước khi xử lý các yêu cầu trò chuyện.</td>
+          <td style="text-align: left">06/11/2025</td>
+          <td style="text-align: left">06/11/2025</td>
+          <td style="text-align: left"></td>
+      </tr>
+      <tr>
+          <td style="text-align: left">6</td>
+          <td style="text-align: left"><strong>TỔNG KẾT TUẦN &amp; DỌN DẸP TÀI NGUYÊN</strong> <br><br>- <strong>Tổng kết:</strong> Kiểm tra luồng gửi nhắc nhở đầu cuối. Kiểm tra cài đặt dung lượng thông lượng DynamoDB (throughput capacity). <br>- <strong>Dọn dẹp:</strong> <br>  + Xóa email thử nghiệm/các hiện vật Hàng đợi Thư Chết SQS (SQS Dead Letter Queue artifacts). <br>  + Xem xét các chính sách <strong>IAM</strong> cho việc truy cập SQS/SES.</td>
+          <td style="text-align: left">07/11/2025</td>
+          <td style="text-align: left">07/11/2025</td>
+          <td style="text-align: left"></td>
+      </tr>
+  </tbody>
+</table>
+<h3 id="thành-tựu-tuần-9">Thành tựu Tuần 9:</h3>
+<ul>
+<li><strong>Luồng Bất đồng bộ Hoạt động:</strong> Đã triển khai thành công luồng mạnh mẽ <strong>EventBridge</strong> $\rightarrow$ <strong>SQS</strong> $\rightarrow$ <strong>Lambda (SendReminder)</strong> $\rightarrow$ <strong>SES</strong>, cho phép gửi thông báo email hàng ngày đáng tin cậy và có khả năng mở rộng.</li>
+<li><strong>Phân tách Dữ liệu:</strong> Đã thiết lập chiến lược lưu trữ bền vững bằng cách sử dụng <strong>DynamoDB</strong> cho các hoạt động có độ trễ thấp, khối lượng lớn (Lịch sử Trò chuyện) và <strong>NeonDB</strong> cho dữ liệu quan hệ, có cấu trúc (Hồ sơ Người dùng, Nhắc nhở).</li>
+<li><strong>Giới hạn Tốc độ được Thực thi:</strong> Đã phát triển và tích hợp dịch vụ <strong><code>UsageStats</code></strong>, thực thi thành công logic giới hạn tốc độ (ví dụ: số lần trò chuyện miễn phí tối đa hàng ngày), điều này rất quan trọng đối với mô hình kinh doanh cấp VIP.</li>
+</ul>
+<h3 id="bài-học-kinh-nghiệm">BÀI HỌC KINH NGHIỆM</h3>
+<ul>
+<li><strong>Giá trị của Việc Tách rời SQS:</strong> Sử dụng SQS ngăn chặn tác vụ đã lên lịch (TriggerReminder) bị tắc nghẽn bởi tốc độ gửi email (SES), cải thiện đáng kể khả năng phục hồi và khả năng mở rộng của hệ thống thông báo.</li>
+<li><strong>Tính Toàn vẹn Giao dịch trong Thống kê Sử dụng:</strong> Khi thực thi giới hạn tốc độ, hoạt động ghi của DynamoDB để tăng mức sử dụng phải được xử lý cẩn thận (hoặc sử dụng ghi có điều kiện) để ngăn ngừa các điều kiện tranh chấp (race conditions) khi các yêu cầu đồng thời xảy ra.</li>
+</ul>
+
 
 
 
@@ -2082,19 +2160,19 @@
     <div style="left: -1000px; overflow: scroll; position: absolute; top: -1000px; border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;">
       <div style="border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;"></div>
     </div>
-    <script src="../../../js/clipboard.min.js?1765268653"></script>
-    <script src="../../../js/perfect-scrollbar.min.js?1765268653"></script>
-    <script src="../../../js/perfect-scrollbar.jquery.min.js?1765268653"></script>
-    <script src="../../../js/jquery.sticky.js?1765268653"></script>
-    <script src="../../../js/featherlight.min.js?1765268653"></script>
-    <script src="../../../js/highlight.pack.js?1765268653"></script>
+    <script src="../../../js/clipboard.min.js?1765270560"></script>
+    <script src="../../../js/perfect-scrollbar.min.js?1765270560"></script>
+    <script src="../../../js/perfect-scrollbar.jquery.min.js?1765270560"></script>
+    <script src="../../../js/jquery.sticky.js?1765270560"></script>
+    <script src="../../../js/featherlight.min.js?1765270560"></script>
+    <script src="../../../js/highlight.pack.js?1765270560"></script>
     <script>hljs.initHighlightingOnLoad();</script>
-    <script src="../../../js/modernizr.custom-3.6.0.js?1765268653"></script>
-    <script src="../../../js/learn.js?1765268653"></script>
-    <script src="../../../js/hugo-learn.js?1765268653"></script>
+    <script src="../../../js/modernizr.custom-3.6.0.js?1765270560"></script>
+    <script src="../../../js/learn.js?1765270560"></script>
+    <script src="../../../js/hugo-learn.js?1765270560"></script>
 
-    <link href="../../../mermaid/mermaid.css?1765268653" rel="stylesheet" />
-    <script src="../../../mermaid/mermaid.js?1765268653"></script>
+    <link href="../../../mermaid/mermaid.css?1765270560" rel="stylesheet" />
+    <script src="../../../mermaid/mermaid.js?1765270560"></script>
     <script>
         mermaid.initialize({ startOnLoad: true });
     </script>

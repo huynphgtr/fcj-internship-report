@@ -15,21 +15,21 @@
     <title>Worklog Tuần 11 :: Báo cáo thực tập</title>
 
     
-    <link href="../../../css/nucleus.css?1765268674" rel="stylesheet">
-    <link href="../../../css/fontawesome-all.min.css?1765268674" rel="stylesheet">
-    <link href="../../../css/hybrid.css?1765268674" rel="stylesheet">
-    <link href="../../../css/featherlight.min.css?1765268674" rel="stylesheet">
-    <link href="../../../css/perfect-scrollbar.min.css?1765268674" rel="stylesheet">
-    <link href="../../../css/auto-complete.css?1765268674" rel="stylesheet">
-    <link href="../../../css/atom-one-dark-reasonable.css?1765268674" rel="stylesheet">
-    <link href="../../../css/theme.css?1765268674" rel="stylesheet">
-    <link href="../../../css/hugo-theme.css?1765268674" rel="stylesheet">
+    <link href="../../../css/nucleus.css?1765270559" rel="stylesheet">
+    <link href="../../../css/fontawesome-all.min.css?1765270559" rel="stylesheet">
+    <link href="../../../css/hybrid.css?1765270559" rel="stylesheet">
+    <link href="../../../css/featherlight.min.css?1765270559" rel="stylesheet">
+    <link href="../../../css/perfect-scrollbar.min.css?1765270559" rel="stylesheet">
+    <link href="../../../css/auto-complete.css?1765270559" rel="stylesheet">
+    <link href="../../../css/atom-one-dark-reasonable.css?1765270559" rel="stylesheet">
+    <link href="../../../css/theme.css?1765270559" rel="stylesheet">
+    <link href="../../../css/hugo-theme.css?1765270559" rel="stylesheet">
     
-    <link href="../../../css/theme-workshop.css?1765268674" rel="stylesheet">
+    <link href="../../../css/theme-workshop.css?1765270559" rel="stylesheet">
     
     
 
-    <script src="../../../js/jquery-3.3.1.min.js?1765268674"></script>
+    <script src="../../../js/jquery-3.3.1.min.js?1765270559"></script>
 
     <style>
       :root #header + #content > #left > #rlblock_left{
@@ -88,14 +88,14 @@
     <span data-search-clear=""><i class="fas fa-times"></i></span>
 </div>
 
-<script type="text/javascript" src="../../../js/lunr.min.js?1765268674"></script>
-<script type="text/javascript" src="../../../js/auto-complete.js?1765268674"></script>
+<script type="text/javascript" src="../../../js/lunr.min.js?1765270559"></script>
+<script type="text/javascript" src="../../../js/auto-complete.js?1765270559"></script>
 <script type="text/javascript">
     
         var baseurl = "http:\/\/localhost:1313\/repo-name\/\/vi";
     
 </script>
-<script type="text/javascript" src="../../../js/search.js?1765268674"></script>
+<script type="text/javascript" src="../../../js/search.js?1765270559"></script>
  
   </div>
 
@@ -1182,7 +1182,18 @@
                 </div>
                 
                     <div class="progress">
-  <div class="wrapper"><nav id="TableOfContents"></nav></div>
+  <div class="wrapper"><nav id="TableOfContents">
+  <ul>
+    <li><a href="#tuần-11-cicd--sẵn-sàng-sản-xuất-production-readiness">Tuần 11: CI/CD &amp; Sẵn sàng Sản xuất (Production Readiness)</a>
+      <ul>
+        <li><a href="#mục-tiêu-tuần-11">Mục tiêu Tuần 11:</a></li>
+        <li><a href="#các-công-việc-sẽ-được-thực-hiện-trong-tuần-này">Các công việc sẽ được thực hiện trong tuần này:</a></li>
+        <li><a href="#thành-tựu-tuần-11">Thành tựu Tuần 11:</a></li>
+        <li><a href="#bài-học-kinh-nghiệm">BÀI HỌC KINH NGHIỆM</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav></div>
 </div>
 
                 
@@ -1205,7 +1216,77 @@
 
 
 
-	
+	<h2 id="tuần-11-cicd--sẵn-sàng-sản-xuất-production-readiness">Tuần 11: CI/CD &amp; Sẵn sàng Sản xuất (Production Readiness)</h2>
+<h3 id="mục-tiêu-tuần-11">Mục tiêu Tuần 11:</h3>
+<ul>
+<li>Hoàn thiện quy trình <strong>CI/CD tự động</strong> sử dụng <strong>GitHub Actions</strong> và <strong>Serverless Framework</strong>.</li>
+<li>Triển khai thử nghiệm <strong>đầu cuối (end-to-end testing)</strong> và mô phỏng <strong>kiểm tra tải (load testing)</strong>.</li>
+<li>Thiết lập chiến lược triển khai Sản xuất (<strong>Môi trường Thử nghiệm (Staging)</strong> so với <strong>Môi trường Sản xuất (Production)</strong>).</li>
+</ul>
+<hr>
+<h3 id="các-công-việc-sẽ-được-thực-hiện-trong-tuần-này">Các công việc sẽ được thực hiện trong tuần này:</h3>
+<table>
+  <thead>
+      <tr>
+          <th style="text-align: left">Ngày</th>
+          <th style="text-align: left">Công việc</th>
+          <th style="text-align: left">Ngày Bắt đầu</th>
+          <th style="text-align: left">Ngày Hoàn thành</th>
+          <th style="text-align: left">Nguồn</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td style="text-align: left">2</td>
+          <td style="text-align: left"><strong>CHỦ ĐỀ: TÍCH HỢP GITHUB ACTIONS</strong> <br><br>- <strong>Hiểu biết Lý thuyết:</strong> <br>  + Cấu trúc quy trình làm việc GitHub Actions (<code>deploy.yml</code>). <br>  + Sử dụng thông tin xác thực AWS một cách an toàn (Nguyên tắc Đặc quyền Tối thiểu IAM). <br><br>- <strong>Triển khai (Thực hành):</strong> <br>  + Cấu hình <strong>Người dùng IAM</strong> với quyền triển khai tối thiểu. <br>  + Tạo quy trình làm việc <code>deploy.yml</code>, tích hợp <code>npm ci</code>, <code>prisma generate</code> và <code>serverless deploy</code>.</td>
+          <td style="text-align: left">17/11/2025</td>
+          <td style="text-align: left">17/11/2025</td>
+          <td style="text-align: left"></td>
+      </tr>
+      <tr>
+          <td style="text-align: left">3</td>
+          <td style="text-align: left"><strong>CHỦ ĐỀ: TRIỂN KHAI STAGING &amp; PRODUCTION</strong> <br><br>- <strong>Hiểu biết Lý thuyết:</strong> <br>  + Triển khai đa giai đoạn (<code>sls deploy --stage prod</code>). <br>  + Quản lý cấu hình dành riêng cho từng môi trường (ví dụ: API keys prod so với API keys dev). <br><br>- <strong>Triển khai (Thực hành):</strong> <br>  + Tái cấu trúc <code>serverless.yml</code> để sử dụng biến giai đoạn (<code>${self:provider.stage}</code>). <br>  + Triển khai toàn bộ stack lên môi trường <strong><code>staging</code></strong>.</td>
+          <td style="text-align: left">18/11/2025</td>
+          <td style="text-align: left">18/11/2025</td>
+          <td style="text-align: left"></td>
+      </tr>
+      <tr>
+          <td style="text-align: left">4</td>
+          <td style="text-align: left"><strong>CHỦ ĐỀ: KIỂM THỬ ĐẦU CUỐI (E2E)</strong> <br><br>- <strong>Hiểu biết Lý thuyết:</strong> <br>  + Các công cụ Kiểm thử E2E (ví dụ: Cypress/Jest supertest). <br>  + Tự động hóa các bài kiểm thử E2E trong quy trình CI/CD. <br><br>- <strong>Triển khai (Thực hành):</strong> <br>  + Viết một bài kiểm thử E2E đơn giản để xác minh đầu ra RAG và các thao tác ghi cơ sở dữ liệu. <br>  + Tích hợp việc thực thi kiểm thử E2E vào quy trình làm việc GitHub Actions trước lệnh <code>sls deploy</code> cuối cùng.</td>
+          <td style="text-align: left">19/11/2025</td>
+          <td style="text-align: left">19/11/2025</td>
+          <td style="text-align: left"></td>
+      </tr>
+      <tr>
+          <td style="text-align: left">5</td>
+          <td style="text-align: left"><strong>CHỦ ĐỀ: KIỂM TRA TẢI &amp; KHẢ NĂNG MỞ RỘNG</strong> <br><br>- <strong>Hiểu biết Lý thuyết:</strong> <br>  + Chiến lược kiểm tra tải (ví dụ: sử dụng Artillery/Locust). <br>  + Xác định các điểm nghẽn (DynamoDB Throughput, Lambda Memory). <br><br>- <strong>Triển khai (Thực hành):</strong> <br>  + Chạy mô phỏng kiểm tra tải đối với API Gateway endpoint của staging. <br>  + Phân tích các chỉ số CloudWatch để xác nhận hiệu suất mở rộng và Cold Start tối ưu.</td>
+          <td style="text-align: left">20/11/2025</td>
+          <td style="text-align: left">20/11/2025</td>
+          <td style="text-align: left"></td>
+      </tr>
+      <tr>
+          <td style="text-align: left">6</td>
+          <td style="text-align: left"><strong>TỔNG KẾT TUẦN &amp; DỌN DẸP TÀI NGUYÊN</strong> <br><br>- <strong>Tổng kết:</strong> Kiểm tra CI/CD cuối cùng và xác thực môi trường Staging. Xác nhận tất cả các dịch vụ hoạt động chính xác. <br>- <strong>Dọn dẹp:</strong> <br>  + Xóa các hiện vật Staging không cần thiết. <br>  + Chuẩn bị tài liệu cuối cùng.</td>
+          <td style="text-align: left">21/11/2025</td>
+          <td style="text-align: left">21/11/2025</td>
+          <td style="text-align: left"></td>
+      </tr>
+  </tbody>
+</table>
+<hr>
+<h3 id="thành-tựu-tuần-11">Thành tựu Tuần 11:</h3>
+<ul>
+<li><strong>CI/CD Tự động hóa hoàn toàn:</strong> Đã triển khai thành công một quy trình <strong>GitHub Actions</strong> mạnh mẽ có khả năng tự động triển khai stack Serverless phức tạp, bao gồm cả thiết lập Prisma, sau mỗi lần commit lên nhánh chính.</li>
+<li><strong>Triển khai Đa Giai đoạn:</strong> Đã thiết lập các môi trường <strong>Staging</strong> và <strong>Production</strong> riêng biệt, cho phép kiểm thử an toàn các tính năng mới trước khi đẩy đến người dùng trực tiếp.</li>
+<li><strong>Thiết lập Đường cơ sở Hiệu suất:</strong> Đã hoàn thành sơ bộ <strong>Kiểm tra Tải</strong> và tối ưu hóa cấu hình tài nguyên (bộ nhớ DynamoDB/Lambda) dựa trên các mẫu lưu lượng mô phỏng, đảm bảo sẵn sàng cho việc ra mắt.</li>
+</ul>
+<hr>
+<h3 id="bài-học-kinh-nghiệm">BÀI HỌC KINH NGHIỆM</h3>
+<ul>
+<li><strong>Bảo mật CI/CD:</strong> Bảo mật của quy trình CI/CD phụ thuộc vào việc chỉ định <strong>quyền IAM tối thiểu tuyệt đối</strong> cho người dùng GitHub Actions, tuân thủ nghiêm ngặt <strong>nguyên tắc đặc quyền tối thiểu</strong>.</li>
+<li><strong>Quản lý Thời gian Triển khai:</strong> Thời gian triển khai được quyết định bởi các cập nhật stack <strong>CloudFormation</strong>; cấu trúc <code>serverless.yml</code> để tạo các tài nguyên độc lập giúp giảm thiểu thời gian cập nhật tổng thể.</li>
+</ul>
+
 
 
 
@@ -2082,19 +2163,19 @@
     <div style="left: -1000px; overflow: scroll; position: absolute; top: -1000px; border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;">
       <div style="border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;"></div>
     </div>
-    <script src="../../../js/clipboard.min.js?1765268674"></script>
-    <script src="../../../js/perfect-scrollbar.min.js?1765268674"></script>
-    <script src="../../../js/perfect-scrollbar.jquery.min.js?1765268674"></script>
-    <script src="../../../js/jquery.sticky.js?1765268674"></script>
-    <script src="../../../js/featherlight.min.js?1765268674"></script>
-    <script src="../../../js/highlight.pack.js?1765268674"></script>
+    <script src="../../../js/clipboard.min.js?1765270559"></script>
+    <script src="../../../js/perfect-scrollbar.min.js?1765270559"></script>
+    <script src="../../../js/perfect-scrollbar.jquery.min.js?1765270559"></script>
+    <script src="../../../js/jquery.sticky.js?1765270559"></script>
+    <script src="../../../js/featherlight.min.js?1765270559"></script>
+    <script src="../../../js/highlight.pack.js?1765270559"></script>
     <script>hljs.initHighlightingOnLoad();</script>
-    <script src="../../../js/modernizr.custom-3.6.0.js?1765268674"></script>
-    <script src="../../../js/learn.js?1765268674"></script>
-    <script src="../../../js/hugo-learn.js?1765268674"></script>
+    <script src="../../../js/modernizr.custom-3.6.0.js?1765270559"></script>
+    <script src="../../../js/learn.js?1765270559"></script>
+    <script src="../../../js/hugo-learn.js?1765270559"></script>
 
-    <link href="../../../mermaid/mermaid.css?1765268674" rel="stylesheet" />
-    <script src="../../../mermaid/mermaid.js?1765268674"></script>
+    <link href="../../../mermaid/mermaid.css?1765270559" rel="stylesheet" />
+    <script src="../../../mermaid/mermaid.js?1765270559"></script>
     <script>
         mermaid.initialize({ startOnLoad: true });
     </script>

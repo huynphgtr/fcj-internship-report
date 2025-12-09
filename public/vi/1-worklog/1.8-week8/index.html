@@ -15,21 +15,21 @@
     <title>Worklog Tuần 8 :: Báo cáo thực tập</title>
 
     
-    <link href="../../../css/nucleus.css?1765268643" rel="stylesheet">
-    <link href="../../../css/fontawesome-all.min.css?1765268643" rel="stylesheet">
-    <link href="../../../css/hybrid.css?1765268643" rel="stylesheet">
-    <link href="../../../css/featherlight.min.css?1765268643" rel="stylesheet">
-    <link href="../../../css/perfect-scrollbar.min.css?1765268643" rel="stylesheet">
-    <link href="../../../css/auto-complete.css?1765268643" rel="stylesheet">
-    <link href="../../../css/atom-one-dark-reasonable.css?1765268643" rel="stylesheet">
-    <link href="../../../css/theme.css?1765268643" rel="stylesheet">
-    <link href="../../../css/hugo-theme.css?1765268643" rel="stylesheet">
+    <link href="../../../css/nucleus.css?1765270560" rel="stylesheet">
+    <link href="../../../css/fontawesome-all.min.css?1765270560" rel="stylesheet">
+    <link href="../../../css/hybrid.css?1765270560" rel="stylesheet">
+    <link href="../../../css/featherlight.min.css?1765270560" rel="stylesheet">
+    <link href="../../../css/perfect-scrollbar.min.css?1765270560" rel="stylesheet">
+    <link href="../../../css/auto-complete.css?1765270560" rel="stylesheet">
+    <link href="../../../css/atom-one-dark-reasonable.css?1765270560" rel="stylesheet">
+    <link href="../../../css/theme.css?1765270560" rel="stylesheet">
+    <link href="../../../css/hugo-theme.css?1765270560" rel="stylesheet">
     
-    <link href="../../../css/theme-workshop.css?1765268643" rel="stylesheet">
+    <link href="../../../css/theme-workshop.css?1765270560" rel="stylesheet">
     
     
 
-    <script src="../../../js/jquery-3.3.1.min.js?1765268643"></script>
+    <script src="../../../js/jquery-3.3.1.min.js?1765270560"></script>
 
     <style>
       :root #header + #content > #left > #rlblock_left{
@@ -88,14 +88,14 @@
     <span data-search-clear=""><i class="fas fa-times"></i></span>
 </div>
 
-<script type="text/javascript" src="../../../js/lunr.min.js?1765268643"></script>
-<script type="text/javascript" src="../../../js/auto-complete.js?1765268643"></script>
+<script type="text/javascript" src="../../../js/lunr.min.js?1765270560"></script>
+<script type="text/javascript" src="../../../js/auto-complete.js?1765270560"></script>
 <script type="text/javascript">
     
         var baseurl = "http:\/\/localhost:1313\/repo-name\/\/vi";
     
 </script>
-<script type="text/javascript" src="../../../js/search.js?1765268643"></script>
+<script type="text/javascript" src="../../../js/search.js?1765270560"></script>
  
   </div>
 
@@ -1182,7 +1182,18 @@
                 </div>
                 
                     <div class="progress">
-  <div class="wrapper"><nav id="TableOfContents"></nav></div>
+  <div class="wrapper"><nav id="TableOfContents">
+  <ul>
+    <li><a href="#tuần-8-triển-khai-lõi-rag-tích-hợp-lõi-ai">Tuần 8: Triển khai Lõi RAG (Tích hợp Lõi AI)</a>
+      <ul>
+        <li><a href="#mục-tiêu-tuần-8">Mục tiêu Tuần 8:</a></li>
+        <li><a href="#các-công-việc-sẽ-được-thực-hiện-trong-tuần-này">Các công việc sẽ được thực hiện trong tuần này:</a></li>
+        <li><a href="#thành-tựu-tuần-8">Thành tựu Tuần 8:</a></li>
+        <li><a href="#bài-học-kinh-nghiệm">BÀI HỌC KINH NGHIỆM</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav></div>
 </div>
 
                 
@@ -1205,7 +1216,64 @@
 
 
 
-	
+	<h2 id="tuần-8-triển-khai-lõi-rag-tích-hợp-lõi-ai">Tuần 8: Triển khai Lõi RAG (Tích hợp Lõi AI)</h2>
+<h3 id="mục-tiêu-tuần-8">Mục tiêu Tuần 8:</h3>
+<ul>
+<li>Tích hợp thành công <strong>Amazon Bedrock</strong> để thực hiện cả nhiệm vụ <strong>Tạo Vector nhúng (Embedding)</strong> và <strong>Tạo phản hồi LLM (LLM generation)</strong>.</li>
+<li>Thiết lập quy trình <strong>RAG (Retrieval-Augmented Generation)</strong> sử dụng <strong>Pinecone/NeonDB</strong> làm <strong>Kho Vector (Vector Store)</strong>.</li>
+<li>Phát triển <strong><code>ChatbotAPI</code></strong> để quản lý luồng hội thoại đồng bộ.</li>
+</ul>
+<h3 id="các-công-việc-sẽ-được-thực-hiện-trong-tuần-này">Các công việc sẽ được thực hiện trong tuần này:</h3>
+<table>
+  <thead>
+      <tr>
+          <th style="text-align: left">Ngày</th>
+          <th style="text-align: left">Công việc</th>
+          <th style="text-align: left">Ngày Bắt đầu</th>
+          <th style="text-align: left">Ngày Hoàn thành</th>
+          <th style="text-align: left">Nguồn</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td style="text-align: left">2</td>
+          <td style="text-align: left"><strong>CHỦ ĐỀ: AMAZON BEDROCK &amp; TẠO VECTOR NHÚNG (EMBEDDING)</strong> <br><br>- <strong>Hiểu biết Lý thuyết:</strong> <br>  + Các khái niệm về Bedrock (Foundation Models, Anthropic Claude, Titan). <br>  + Quy trình Tạo Vector nhúng văn bản (Text Embedding) và vai trò của nó trong RAG. <br><br>- <strong>Triển khai (Thực hành):</strong> <br>  + Tạo <strong>Vai trò IAM</strong> để truy cập Bedrock. <br>  + Phát triển một Lambda tiện ích để chuyển đổi văn bản thô thành một vector bằng mô hình <strong>Titan Embedding</strong>.</td>
+          <td style="text-align: left">27/10/2025</td>
+          <td style="text-align: left">27/10/2025</td>
+          <td style="text-align: left"></td>
+      </tr>
+      <tr>
+          <td style="text-align: left">3</td>
+          <td style="text-align: left"><strong>CHỦ ĐỀ: THIẾT LẬP KHO VECTOR (Pinecone/NeonDB)</strong> <br><br>- <strong>Hiểu biết Lý thuyết:</strong> <br>  + Vai trò của Cơ sở dữ liệu Vector trong tìm kiếm độ tương đồng. <br>  + Điền dữ liệu vào Kho Vector bằng các đoạn kiến thức (knowledge chunks) RAG. <br><br>- <strong>Triển khai (Thực hành):</strong> <br>  + Thiết lập một <strong>Chỉ mục Pinecone (Pinecone Index)</strong> (hoặc kích hoạt <code>pgvector</code> trên NeonDB). <br>  + Viết một script để lấy các tài liệu kiến thức ban đầu (từ S3) và lưu trữ vector cùng siêu dữ liệu của chúng trong cơ sở dữ liệu.</td>
+          <td style="text-align: left">28/10/2025</td>
+          <td style="text-align: left">28/10/2025</td>
+          <td style="text-align: left"></td>
+      </tr>
+      <tr>
+          <td style="text-align: left">4</td>
+          <td style="text-align: left"><strong>CHỦ ĐỀ: CHATBOTAPI &amp; QUY TRÌNH RAG (Luồng Đồng bộ)</strong> <br><br>- <strong>Hiểu biết Lý thuyết:</strong> <br>  + Luồng RAG 3 giai đoạn: <strong>Truy xuất (Tìm kiếm Vector)</strong>, <strong>Tăng cường Ngữ cảnh (Context Augmentation)</strong>, <strong>Tạo phản hồi (Gọi LLM)</strong>.</td>
+          <td></td>
+          <td></td>
+          <td></td>
+      </tr>
+  </tbody>
+</table>
+<p>[Image of 3 stage RAG pipeline flow diagram]
+<br><br>- <strong>Triển khai (Thực hành):</strong> <br>  + Phát triển trình xử lý <code>ChatbotAPI</code>. <strong>Thực hiện bước Truy xuất (Retrieval):</strong> lấy lời nhắc của người dùng, chuyển đổi thành vector, tìm kiếm ngữ cảnh liên quan trong Pinecone/NeonDB. | 29/10/2025 | 29/10/2025 | |
+| 5 | <strong>CHỦ ĐỀ: TẠO PHẢN HỒI &amp; PHẢN HỒI (GENERATION &amp; RESPONSE)</strong> <br><br>- <strong>Hiểu biết Lý thuyết:</strong> <br>  + <strong>Kỹ thuật Lập trình Prompt (Prompt Engineering):</strong> Cấu trúc Lời nhắc Hệ thống (System Prompt) (Ngữ cảnh + Hướng dẫn) cho LLM. <br>  + Xử lý phân tích cú pháp đầu ra LLM và chiến lược truyền tải phản hồi (response streaming). <br><br>- <strong>Triển khai (Thực hành):</strong> <br>  + <strong>Thực hiện bước Tạo phản hồi (Generation):</strong> Xây dựng prompt cuối cùng và gọi Bedrock (Claude) để tạo câu trả lời. <br>  + Xác minh chất lượng phản hồi và sự căn cứ (grounding) dựa trên ngữ cảnh đã truy xuất. | 30/10/2025 | 30/10/2025 | |
+| 6 | <strong>TỔNG KẾT TUẦN &amp; DỌN DẸP TÀI NGUYÊN</strong> <br><br>- <strong>Tổng kết:</strong> Kiểm tra độ trễ luồng RAG đầu cuối. Xem xét các chính sách truy cập Bedrock. <br>- <strong>Dọn dẹp:</strong> <br>  + Xóa các chỉ mục Pinecone không cần thiết hoặc dữ liệu thử nghiệm vector. <br>  + Đảm bảo các bucket S3 RAG được bảo mật đúng cách. | 31/10/2025 | 31/10/2025 | |</p>
+<h3 id="thành-tựu-tuần-8">Thành tựu Tuần 8:</h3>
+<ul>
+<li><strong>Lõi RAG Hoạt động:</strong> Đã triển khai thành công quy trình RAG 3 giai đoạn, chuyển đổi văn bản người dùng thành vector, truy xuất dữ liệu ngữ cảnh từ Pinecone/NeonDB và tạo phản hồi có căn cứ thông qua Bedrock.</li>
+<li><strong>Tích hợp Bedrock:</strong> Đã thực hiện thành công các lệnh gọi API tới cả mô hình Titan Embedding và LLM Claude, thể hiện năng lực AI cơ bản.</li>
+<li><strong>Thiết lập Kho Vector:</strong> Đã thiết lập lược đồ cơ sở dữ liệu để lưu trữ và truy vấn vector nhúng cùng với siêu dữ liệu (sử dụng Pinecone hoặc <code>pgvector</code>), điều này rất quan trọng cho việc truy xuất ngữ cảnh.</li>
+</ul>
+<h3 id="bài-học-kinh-nghiệm">BÀI HỌC KINH NGHIỆM</h3>
+<ul>
+<li><strong>Quản lý Độ trễ LLM:</strong> Các lệnh gọi đến Bedrock có thể gây ra độ trễ đáng kể; giới hạn 29 giây của API Gateway là một ràng buộc cứng, đòi hỏi phải tối ưu hóa cẩn thận (tăng bộ nhớ Lambda) và thiết kế bất đồng bộ cho các tác vụ nặng.</li>
+<li><strong>Prompt Engineering là Chìa khóa:</strong> Chất lượng đầu ra RAG tỷ lệ thuận với hiệu quả của <strong>Lời nhắc Hệ thống (System Prompt)</strong> được sử dụng để kết hợp ngữ cảnh đã truy xuất và truy vấn của người dùng.</li>
+</ul>
+
 
 
 
@@ -2082,19 +2150,19 @@
     <div style="left: -1000px; overflow: scroll; position: absolute; top: -1000px; border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;">
       <div style="border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;"></div>
     </div>
-    <script src="../../../js/clipboard.min.js?1765268643"></script>
-    <script src="../../../js/perfect-scrollbar.min.js?1765268643"></script>
-    <script src="../../../js/perfect-scrollbar.jquery.min.js?1765268643"></script>
-    <script src="../../../js/jquery.sticky.js?1765268643"></script>
-    <script src="../../../js/featherlight.min.js?1765268643"></script>
-    <script src="../../../js/highlight.pack.js?1765268643"></script>
+    <script src="../../../js/clipboard.min.js?1765270560"></script>
+    <script src="../../../js/perfect-scrollbar.min.js?1765270560"></script>
+    <script src="../../../js/perfect-scrollbar.jquery.min.js?1765270560"></script>
+    <script src="../../../js/jquery.sticky.js?1765270560"></script>
+    <script src="../../../js/featherlight.min.js?1765270560"></script>
+    <script src="../../../js/highlight.pack.js?1765270560"></script>
     <script>hljs.initHighlightingOnLoad();</script>
-    <script src="../../../js/modernizr.custom-3.6.0.js?1765268643"></script>
-    <script src="../../../js/learn.js?1765268643"></script>
-    <script src="../../../js/hugo-learn.js?1765268643"></script>
+    <script src="../../../js/modernizr.custom-3.6.0.js?1765270560"></script>
+    <script src="../../../js/learn.js?1765270560"></script>
+    <script src="../../../js/hugo-learn.js?1765270560"></script>
 
-    <link href="../../../mermaid/mermaid.css?1765268643" rel="stylesheet" />
-    <script src="../../../mermaid/mermaid.js?1765268643"></script>
+    <link href="../../../mermaid/mermaid.css?1765270560" rel="stylesheet" />
+    <script src="../../../mermaid/mermaid.js?1765270560"></script>
     <script>
         mermaid.initialize({ startOnLoad: true });
     </script>
