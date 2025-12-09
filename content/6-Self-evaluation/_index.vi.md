@@ -5,32 +5,29 @@ chapter: false
 pre: " <b> 6. </b> "
 ---
 
+Trong thời gian thực tập tại **Amazon Web Services (AWS)** thuộc **Chương trình First Cloud Journer FCJ** từ ngày **08/09/2025** đến **24/12/2025**, em đã có cơ hội vô giá để học hỏi, thực hành và áp dụng những kiến thức đã tiếp thu ở trường vào môi trường làm việc thực tế, đặc biệt trong lĩnh vực điện toán đám mây và kiến trúc phi máy chủ.
 
-Trong suốt thời gian thực tập tại **[Tên công ty/tổ chức]** từ **[ngày bắt đầu]** đến **[ngày kết thúc]**, tôi đã có cơ hội học hỏi, rèn luyện và áp dụng kiến thức đã được trang bị tại trường vào môi trường làm việc thực tế.  
-Tôi đã tham gia **[mô tả ngắn gọn dự án hoặc công việc chính]**, qua đó cải thiện kỹ năng **[liệt kê kỹ năng: lập trình, phân tích, viết báo cáo, giao tiếp…]**.  
+Em đã tham gia vào **việc phát triển và triển khai một hệ thống Backend phi máy chủ (sử dụng Lambda, API Gateway và Serverless Framework) và tích hợp RAG (Retrieval-Augmented Generation) với Amazon Bedrock**, qua đó em đã cải thiện các kỹ năng của mình trong **Sử dụng và di chuyển hạ tầng lên các Dịch vụ AWS, tối ưu hóa thời gian lập trình, lập trình TypeScript, thiết kế kiến trúc phi máy chủ, tối ưu hóa cơ sở dữ liệu, tự động hóa DevOps, và các phương pháp bảo mật**.
 
-Về tác phong, tôi luôn cố gắng hoàn thành tốt nhiệm vụ, tuân thủ nội quy, và tích cực trao đổi với đồng nghiệp để nâng cao hiệu quả công việc.
+Về thái độ làm việc, em luôn nỗ lực hoàn thành tốt nhiệm vụ, tuân thủ các quy định nơi làm việc và tích cực tương tác với đồng đội để nâng cao hiệu quả công việc. Để phản ánh khách quan về thời gian thực tập của mình, em xin tự đánh giá dựa trên các tiêu chí sau:
 
-Để phản ánh một cách khách quan quá trình thực tập, tôi xin tự đánh giá bản thân dựa trên các tiêu chí dưới đây:
+| STT | Tiêu chí | Mô tả | Tốt | Khá | Trung bình |
+| --- | --- | --- | ---- | ---- | --- |
+| 1 | **Kiến thức & kỹ năng chuyên môn** | Sự hiểu biết về lĩnh vực, áp dụng kiến thức vào thực tế, thành thạo công cụ, chất lượng công việc | ✅ | ☐ | ☐ |
+| 2 | **Khả năng học hỏi** | Khả năng tiếp thu kiến thức mới và học hỏi nhanh chóng | ☐ | ✅ | ☐ |
+| 3 | **Tính chủ động** | Tự khởi xướng, tìm kiếm nhiệm vụ mà không cần chờ hướng dẫn | ✅ | ☐ | ☐ |
+| 4 | **Tinh thần trách nhiệm** | Hoàn thành nhiệm vụ đúng hạn và đảm bảo chất lượng | ✅ | ☐ | ☐ |
+| 5 | **Kỷ luật** | Tuân thủ lịch trình, quy tắc và quy trình làm việc | ☐ | ✅ | ☐ |
+| 6 | **Tinh thần cầu tiến** | Sẵn sàng tiếp nhận phản hồi và cải thiện bản thân | ☐ | ✅ | ☐ |
+| 7 | **Khả năng giao tiếp** | Trình bày ý tưởng và báo cáo công việc rõ ràng | ☐ | ✅ | ☐ |
+| 8 | **Làm việc nhóm** | Làm việc hiệu quả với đồng nghiệp và tham gia vào đội nhóm | ✅ | ☐ | ☐ |
+| 9 | **Tác phong chuyên nghiệp** | Tôn trọng đồng nghiệp, đối tác và môi trường làm việc | ✅ | ☐ | ☐ |
+| 10 | **Kỹ năng giải quyết vấn đề** | Nhận diện vấn đề, đề xuất giải pháp và thể hiện sự sáng tạo | ☐ | ✅ | ☐ |
+| 11 | **Đóng góp cho dự án/đội nhóm** | Hiệu suất công việc, ý tưởng đổi mới, sự công nhận từ đội nhóm | ✅ | ☐ | ☐ |
+| 12 | **Tổng thể** | Đánh giá chung toàn bộ thời gian thực tập | ✅ | ☐ | ☐ |
 
+### Các Khía Cạnh Cần Cải Thiện
 
-| STT | Tiêu chí                            | Mô tả                                                                                            | Tốt | Khá | Trung bình |
-| --- | ----------------------------------- | ------------------------------------------------------------------------------------------------ | --- | --- | ---------- |
-| 1   | **Kiến thức và kỹ năng chuyên môn** | Hiểu biết về ngành, áp dụng kiến thức vào thực tế, kỹ năng sử dụng công cụ, chất lượng công việc | ✅   | ☐   | ☐          |
-| 2   | **Khả năng học hỏi**                | Tiếp thu kiến thức mới, học hỏi nhanh                                                            | ☐   | ✅   | ☐          |
-| 3   | **Chủ động**                        | Tự tìm hiểu, nhận nhiệm vụ mà không chờ chỉ dẫn                                                  | ✅   | ☐   | ☐          |
-| 4   | **Tinh thần trách nhiệm**           | Hoàn thành công việc đúng hạn, đảm bảo chất lượng                                                | ✅   | ☐   | ☐          |
-| 5   | **Kỷ luật**                         | Tuân thủ giờ giấc, nội quy, quy trình làm việc                                                   | ☐   | ☐   | ✅          |
-| 6   | **Tính cầu tiến**                   | Sẵn sàng nhận feedback và cải thiện bản thân                                                     | ☐   | ✅   | ☐          |
-| 7   | **Giao tiếp**                       | Trình bày ý tưởng, báo cáo công việc rõ ràng                                                     | ☐   | ✅   | ☐          |
-| 8   | **Hợp tác nhóm**                    | Làm việc hiệu quả với đồng nghiệp, tham gia nhóm                                                 | ✅   | ☐   | ☐          |
-| 9   | **Ứng xử chuyên nghiệp**            | Tôn trọng đồng nghiệp, đối tác, môi trường làm việc                                              | ✅   | ☐   | ☐          |
-| 10  | **Tư duy giải quyết vấn đề**        | Nhận diện vấn đề, đề xuất giải pháp, sáng tạo                                                    | ☐   | ✅   | ☐          |
-| 11  | **Đóng góp vào dự án/tổ chức**      | Hiệu quả công việc, sáng kiến cải tiến, ghi nhận từ team                                         | ✅   | ☐   | ☐          |
-| 12  | **Tổng thể**                        | Đánh giá chung về toàn bộ quá trình thực tập                                                     | ✅   | ☐   | ☐          |
-
-### Cần cải thiện
-
-* Nâng cao tính kỹ luật, chấp hành nghiêm chỉnh nội quy của công ty hoặc bất kỳ trong một tổ chức nào
-* Cải thiện trong cách tư duy giải quyết vấn đề
-* Học cách giao tiếp tốt hơn trong giao tiếp hằng ngày và trong công việc, xử lý tình huống
+* **Tăng cường kỷ luật và tuân thủ nghiêm ngặt các quy tắc và quy định của công ty hoặc bất kỳ tổ chức nào:** Tập trung vào quản lý thời gian trong các nhiệm vụ phức tạp và tuân thủ chặt chẽ các tiêu chuẩn về tài liệu nội bộ.
+* **Cải thiện tư duy giải quyết vấn đề:** Nâng cao khả năng tự mình cô lập và gỡ lỗi (debug) các vấn đề tích hợp phức tạp trong môi trường Serverless và Cloud trước khi tìm kiếm sự hỗ trợ.
+* **Nâng cao kỹ năng giao tiếp trong cả tương tác hàng ngày và bối cảnh chuyên môn, bao gồm việc xử lý tình huống hiệu quả:** Thực hành cách cấu trúc các báo cáo kỹ thuật và trình bày rõ ràng các quyết định kiến trúc phức tạp trong các cuộc họp nhóm.
